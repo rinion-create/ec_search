@@ -1,0 +1,11 @@
+{
+ "languages": [
+  "EN",
+  "DE"
+ ],
+ "invalid_values": {
+  "0": [
+   "Why - Exclude from Ecs"
+  ]
+ }
+}

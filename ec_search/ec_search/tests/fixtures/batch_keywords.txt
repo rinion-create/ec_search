@@ -1,0 +1,402 @@
+ACARS
+ADS-B
+Air Data
+Airframe Icing
+Airprox
+Airworthiness directive
+Alpha Floor
+Alternate Diversion
+Altimeter
+Altimeter Setting
+Altitude Bust
+Altitude Deviation
+Altitude Discrepancy
+Altitude Miscompare
+Animal on Runway
+Anti-Icing
+Antiskid
+Approach Briefing
+APU
+APU Bleed
+APU fault
+Ash Cloud
+ATC
+ATC communication
+ATC communication failure
+ATC Instruction
+Auto Throttle
+Auto Thrust
+Autoland
+Autopilot
+Autopilot disconnect
+Avionics
+Avionics fault
+Balance
+Balked Landing
+Baro Setting
+Barometric Reference
+Battery Fire
+Battery Smoke
+Bird ingestion
+Bird strike
+Bleed Air
+Bleed Fault
+Bomb threat
+Brace command
+Brake
+Brake failure
+Brake Overheat
+Brake Temperature
+Cabin Altitude
+Cabin Crew Injury
+Cabin depressurisation
+Cabin Pressure
+Cargo Door
+Cargo fire detection
+Cat III Approach
+CB
+CDL Item
+CFIT
+Circling Approach
+Clear Air Turbulence
+Clearance Deviation
+Clearance Readback
+Cold Weather Operations
+Communication
+Communication breakdown
+Component Replacement
+Configuration Warning
+Contaminated Meal
+Contaminated runway
+Corrosion finding
+CPDLC
+Crew incapacitation
+Crew injury
+Crew Rest
+CRM
+CRM failure
+Crosswind Limit
+Cyber Attack
+Cybersecurity
+Dangerous Goods
+Dangerous goods incident
+Datalink
+De-Icing
+Decision Height
+Decision Making
+Deferred Defect
+Defibrillator use
+DG
+Display
+Disruptive passenger
+Distraction
+Diversion
+Door
+Door Arming
+Door Disarming
+Door malfunction
+Downdraft
+Drift Down
+Driftdown Procedure
+Drone
+Drone Sighting
+Duplicate Inspection
+ECAM
+EGPWS
+EICAS
+Electrical
+Electrical failure
+Electronic Device Fire
+Emergency descent
+Emergency Exit
+Emergency landing
+Engine
+Engine Fire
+Engine flameout
+Engine Oil Leak
+Engine Relight
+Engine Shutdown
+Engine Stall
+Engine surge
+Engine Vibration
+Evacuation
+Fatigue
+Fatigue crack
+Fire
+Fire Warning
+Firm Landing
+FL Conversion
+Flap asymmetry
+Flight control defect
+Flight Controls
+Flight Director
+FMS
+FOD
+FOD Damage
+FOD on runway
+Foreign object damage
+Forgotten tool
+Freezing Level
+Freezing Rain
+Frequency
+Frequency Congestion
+Frozen Contamination
+Fuel contamination
+Fuel Crossfeed
+Fuel dumping
+Fuel Emergency
+Fuel Exhaustion
+Fuel imbalance
+Fuel Jettison
+Fuel leak
+Fuel Quantity
+Fuel Transfer
+Fuel Uplift
+Fumes
+Fuselage Damage
+Galley equipment
+Galley equipment failure
+Galley fire
+Gate Return
+Gear Asymmetry
+Gear Retraction
+Gear Warning
+Generator
+GNSS
+GNSS Interference
+GNSS Jamming
+GNSS Spoofing
+Go Around
+Go Around Inhibit
+Go-around
+GPS
+GPS Degradation
+GPS Jamming
+GPS Loss
+GPS Spoofing
+GPWS
+GPWS/TAWS alert
+Ground collision
+Ground damage
+Ground Equipment
+Ground Handling
+Ground Power
+Hail
+Hard landing
+Hazardous material
+Heading Deviation
+Hijack
+Hold Short
+Holdover Time
+Human factors
+Hydraulic
+Hydraulic Contamination
+Hydraulic failure
+Hydraulic leak
+Ice Accretion
+Icing
+IFE system
+IFE system fault
+ILS deviation
+Incorrect part installation
+Incorrect QNH
+Incorrect V-Speed
+Infant on Board
+Interference
+IRS
+Jamming
+Jet Blast
+Landing gear
+Landing gear malfunction
+Landing Performance
+Language
+Laser
+Laser Attack
+Laser Illumination
+Laser Strike
+Lateral Deviation
+Level Bust
+Life Vest
+Lightning strike
+Lithium Battery
+Lithium Battery Fire
+Lithium Battery Overheat
+Loading
+Loadsheet
+Long Landing
+Loss of control
+Loss of Separation
+Low visibility
+Maintenance
+Maintenance error
+Marshalling
+Master Caution
+Master Warning
+Mayday
+Medical emergency
+Medical Kit
+MEL Item
+Microburst
+Minimum Fuel
+Mode S
+Mountain Wave
+Navigation
+Navigation error
+Navigation Interference
+Near Midair Collision
+Near miss
+Nose Gear
+Oceanic Track
+Odour
+Oil Pressure
+Oil Quantity
+Oil Temperature
+Overhead bin
+Overhead bin incident
+Overspeed
+Oxygen Bottle
+Oxygen mask deployment
+Oxygen System
+Oxygen system fault
+Pack Off
+Pack Trip
+Pan Pan
+Pan-Pan
+Part Number
+Passenger incapacitation
+Passenger Injury
+PED Fire
+Performance Calculation
+Pitot Ice
+Poor Braking Action
+Position
+Position Report
+Precautionary landing
+Pressurisation loss
+Pressurisation seal
+Pressurisation seal failure
+Pressurization
+Procedural
+Pushback
+Pushback Instruction
+QNH
+QNH Setting
+Radio
+Ram Air Turbine
+Ramp Incident
+Rapid Decompression
+RAT Deployment
+Readback
+Refuelling
+Rejected Takeoff
+Residual Ice
+Return to Airport
+Reverser Unlock
+RNAV
+RNP
+Runway Condition
+Runway confusion
+Runway contamination
+Runway excursion
+Runway incursion
+Sabotage
+Seal Replacement
+Seat
+Seat malfunction
+Security Threat
+SELCAL
+Service bulletin deviation
+Severe Icing
+Severe turbulence
+Short Landing
+Sick Passenger
+Single Engine Landing
+Situational Awareness
+Situational awareness loss
+Slide deployment
+Slide Inflation
+Slippery Runway
+Slow Decompression
+Smoke
+Smoke Goggles
+Smoke in cabin
+Smoke Warning
+Smoke/fume event
+Snow Contamination
+SOP Deviation
+Speed Deviation
+Speedbrake
+Spillage
+Spillage (hazardous)
+Spoiler
+Spoiler malfunction
+Spoofing
+Squawk
+SSR
+Stabilisation Height
+Stall Protection
+Stall warning
+Stand Allocation
+Static Discharge
+Stick Pusher
+Stretcher Patient
+Structural deformation
+Tail Strike
+Tailstrike
+Tailwind Limit
+Takeoff Performance
+Taxiway Excursion
+TCAS
+TCAS RA
+TCAS TA
+TCAS Warning
+Tech Log
+TEM
+Terrain Alert
+Terrain Warning
+Threats or assault
+Thrust Reverser
+Thunderstorm
+Tool left on aircraft
+Torque Check
+Tow Bar
+Towing Damage
+Track Deviation
+Transition Altitude
+Transition Level
+Transponder
+Trim
+Turbulence
+Turbulence injury
+Unauthorized UAV
+Uncontained engine
+Uncontained engine failure
+Unruly passenger
+Unstabilised approach
+Unstable Approach
+Vertical Deviation
+Volcanic Activity
+Volcanic Ash
+Wake Turbulence
+Wake turbulence encounter
+Weight
+Weight & balance discrepancy
+Weight and Balance
+Weight Balance
+Wildlife Strike
+Wind Shear Alert
+Windshear
+Wing Strike
+Workload
+Wrong Approach
+Wrong Clearance
+Wrong Flex Temperature
+Wrong Frequency
+Wrong Part
+Wrong QNH
+Wrong Runway
+Wrong SID
+Wrong STAR
+Wrong Takeoff Data
+Wrong Taxiway
+Wrong Waypoint

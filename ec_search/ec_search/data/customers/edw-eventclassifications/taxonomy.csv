@@ -1,0 +1,1679 @@
+node_key,Kind of Report,Area of Occurrence,Type of Occurrence,Event Classification
+EC-72dff9815d,Flight Crew,Flight Operations,ACARS,Datalink u/s
+EC-6ec8199acb,Flight Crew,Flight Operations,ACARS,Fuel MSG error MSG or could not be sent
+EC-8ff25c3748,Flight Crew,Flight Operations,ACARS,Fuel MSG not received by ground ops
+EC-f75a466f82,Flight Crew,Flight Operations,Activation of any flight envelope protection,Activation of any flight envelope protection #
+EC-02c2b17a51,Flight Crew,Flight Operations,Aircraft mobile,Aircraft mobile
+EC-5eaeb79bae,Flight Crew,Flight Operations,Aircraft upset/inappropriate airspeed,Aircraft upset/inappropriate airspeed #
+EC-9b7d89c1af,Flight Crew,Flight Operations,Alcohol Inspection,Alcohol Inspection
+EC-680f594aa0,Flight Crew,Flight Operations,Altimeter error,RVSM height-keeping error #
+EC-c8cc3bad63,Flight Crew,Flight Operations,Approach below published min with inadequate visual references,Approach below published min with inadequate visual references #
+EC-4031d3c80c,Flight Crew,Flight Operations,Autoland unsatisfactory,Manual intervention
+EC-2cb26398d5,Flight Crew,Flight Operations,"Breakdown in communication between flight crew, cabin crew or ground crew (handling, engineering) technical or CRM reason","Breakdown in communication between flight crew, cabin crew or ground crew (handling, engineering) technical or CRM reason"
+EC-890fb4effb,Flight Crew,Flight Operations,Communication,PBCS non adherence
+EC-5607d423cc,Flight Crew,Flight Operations,Conflicting instructions from different ATS,Conflicting instructions from different ATS #
+EC-17da179ea6,Flight Crew,Flight Operations,Contaminated air (cockpit/passenger compartment),Contaminated air (cockpit/passenger compartment) #
+EC-6ab3a2e18c,Flight Crew,Flight Operations,Dangerous goods incident,Dangerous goods incident #
+EC-3f65c0722b,Flight Crew,Flight Operations,Descent below DH or MDA without required visual reference,Descent below DH or MDA without required visual reference #
+EC-627f0de01d,Flight Crew,Flight Operations,Deviation from ATC instruction,Deviation from ATC instruction #
+EC-cbde99311a,Flight Crew,Flight Operations,Deviation from ATC instruction,WX avoidance according published contingency procedure #
+EC-c5189311b0,Flight Crew,Flight Operations,Deviation from track greater than 2 x RNP value or 10 NM (whichever is lower),Deviation from track greater than 2 x RNP value or 10 NM (whichever is lower) #
+EC-25e0909b5a,Flight Crew,Flight Operations,Documentation,ALPM
+EC-d2ed4cf2a8,Flight Crew,Flight Operations,Documentation,Bomb Search Checklist
+EC-4b63aaf552,Flight Crew,Flight Operations,Documentation,CCI / Airport Briefing Tool
+EC-e1e1ea2b06,Flight Crew,Flight Operations,Documentation,Cockpit Inventarliste
+EC-6c67713ac3,Flight Crew,Flight Operations,Documentation,CSPM
+EC-6c29e15752,Flight Crew,Flight Operations,Documentation,CTM
+EC-79c05d30c3,Flight Crew,Flight Operations,Documentation,DAM
+EC-4950fa6020,Flight Crew,Flight Operations,Documentation,DG QRG
+EC-c0c0351a5f,Flight Crew,Flight Operations,Documentation,EFB PPM
+EC-a96fe10422,Flight Crew,Flight Operations,Documentation,EFB PPM Appendix
+EC-f7b57e7138,Flight Crew,Flight Operations,Documentation,FCOM
+EC-0582dd01d5,Flight Crew,Flight Operations,Documentation,FCTM
+EC-c2ed906945,Flight Crew,Flight Operations,Documentation,FOSI
+EC-04b284c034,Flight Crew,Flight Operations,Documentation,FOTI
+EC-6fd6e27d02,Flight Crew,Flight Operations,Documentation,FS+ Documentation
+EC-7c86fc56e8,Flight Crew,Flight Operations,Documentation,Layover
+EC-5c34672b9a,Flight Crew,Flight Operations,Documentation,LIDO
+EC-e35987f2d8,Flight Crew,Flight Operations,Documentation,LSPM
+EC-7a9d69c263,Flight Crew,Flight Operations,Documentation,MEL
+EC-f6504143c6,Flight Crew,Flight Operations,Documentation,Memo
+EC-1842407a03,Flight Crew,Flight Operations,Documentation,Normal Checklist
+EC-5a639a4547,Flight Crew,Flight Operations,Documentation,NOTAM
+EC-f973d88d75,Flight Crew,Flight Operations,Documentation,OM A
+EC-cc7b6b95f1,Flight Crew,Flight Operations,Documentation,OM A Appendix
+EC-6f4ccd9de7,Flight Crew,Flight Operations,Documentation,OM B
+EC-a41ecbd2be,Flight Crew,Flight Operations,Documentation,OM B Appendix
+EC-14fe0ad260,Flight Crew,Flight Operations,Documentation,OM C
+EC-14f0f62d2c,Flight Crew,Flight Operations,Documentation,OM C Appendix
+EC-906e88f9eb,Flight Crew,Flight Operations,Documentation,OM D
+EC-ec7a11b858,Flight Crew,Flight Operations,Documentation,Other
+EC-c8a8fed792,Flight Crew,Flight Operations,Documentation,Planned Emergency Preparation / Evacuation Checklist
+EC-c3130504a1,Flight Crew,Flight Operations,Documentation,QRH
+EC-d9bd40cf45,Flight Crew,Flight Operations,Documentation,SOP
+EC-294117cdc7,Flight Crew,Flight Operations,Documentation,SSI
+EC-052b0a4aa3,Flight Crew,Flight Operations,Documentation,Technical Training Manual Pilot Preflight Check
+EC-00ee1ce035,Flight Crew,Flight Operations,Documentation,Uniformreglement
+EC-ab48ef4acd,Flight Crew,Flight Operations,Emergency declared on ATC,Emergency declared on ATC #
+EC-7614562382,Flight Crew,Flight Operations,Epidemic,Covid-19
+EC-21b9a2836a,Flight Crew,Flight Operations,Exceedance of aircraft flight manual limitation,Exceedance of aircraft flight manual limitation #
+EC-bcbe4e10ce,Flight Crew,Flight Operations,"Exceedances during PBN Approach (e.g. RNP, RNP AR, RNP LPV, etc.)","Loss of integrity, e.g. RAIM function, whereas integrity was predicted to be available during preflight planning #"
+EC-08a9167496,Flight Crew,Flight Operations,"Exceedances during PBN Approach (e.g. RNP, RNP AR, RNP LPV, etc.)",Significant misleading information without a failure warning #
+EC-da68626681,Flight Crew,Flight Operations,"Exceedances during PBN Approach (e.g. RNP, RNP AR, RNP LPV, etc.)",Significant navigation errors attributed to incorrect data or a database coding error #
+EC-e53b17fc9e,Flight Crew,Flight Operations,"Exceedances during PBN Approach (e.g. RNP, RNP AR, RNP LPV, etc.)",Total loss or multiple navigation equipment failure #
+EC-5266f147da,Flight Crew,Flight Operations,"Exceedances during PBN Approach (e.g. RNP, RNP AR, RNP LPV, etc.)",Unexpected deviations in lateral/vertical flight path not caused by flight crew input or erroneous operation of equipment #
+EC-abe040a83b,Flight Crew,Flight Operations,Fatigue Report,Fatigue Report #
+EC-da84066c1e,Flight Crew,Flight Operations,Fatigue Report,Inflight Fatigue Report
+EC-d049c2c7fb,Flight Crew,Flight Operations,FDM Info,FDM Info
+EC-d87f316ac2,Flight Crew,Flight Operations,FDM Request,FDM Request
+EC-a649975d66,Flight Crew,Flight Operations,Flight Deck Checklist,Flight Deck Checklist
+EC-7ba034538c,Flight Crew,Flight Operations,Flight operated through Security Restricted Airspace or a No-fly Zone,Flight operated through Security Restricted Airspace or a No-fly Zone
+EC-ba2d27bd2a,Flight Crew,Flight Operations,Flight Time Limitation,Duty and Flight Time limitation violation #
+EC-d2ed5c2865,Flight Crew,Flight Operations,Flight Time Limitation,Duty Time Report GAV Limit
+EC-bec475c8ef,Flight Crew,Flight Operations,Flight Time Limitation,Extension of post flight duty period
+EC-c2cdcc2d36,Flight Crew,Flight Operations,Flight Time Limitation,Reduced Rest at Outstation #
+EC-9ab33c888a,Flight Crew,Flight Operations,Flight Time Limitation,Rest Period Violation #
+EC-77a29e3ea9,Flight Crew,Flight Operations,Flight Time Limitation,Use of CMD discretion #
+EC-f9c0e7234d,Flight Crew,Flight Operations,Flightplanning,ATC Missmatch
+EC-fb2c0df0f6,Flight Crew,Flight Operations,Flightplanning,Call Sign
+EC-9599a30b07,Flight Crew,Flight Operations,Flightplanning,Crew Briefing
+EC-da3be42428,Flight Crew,Flight Operations,Flightplanning,Decompression procedure
+EC-009cbb64cb,Flight Crew,Flight Operations,Flightplanning,eFM
+EC-9c28243b02,Flight Crew,Flight Operations,Flightplanning,ETOPS
+EC-0542b49c7d,Flight Crew,Flight Operations,Flightplanning,Flightplanning
+EC-61d0be4d52,Flight Crew,Flight Operations,Flightplanning,FPM
+EC-0a2cc5e951,Flight Crew,Flight Operations,Flightplanning,Inadequate/incorrect use of Standard Operation Procedure (SOP)
+EC-215dcb9b27,Flight Crew,Flight Operations,Flightplanning,Intranet / SMS
+EC-028173013c,Flight Crew,Flight Operations,Flightplanning,Miscellaneous
+EC-9c7cca6ba9,Flight Crew,Flight Operations,Flightplanning,OFP / Documentation
+EC-baa9c5b90b,Flight Crew,Flight Operations,Flightplanning,Overflight Security / Safety Restriction
+EC-7a8e287632,Flight Crew,Flight Operations,Flightplanning,Space Weather
+EC-598b6f91eb,Flight Crew,Flight Operations,Flypad App,Crew
+EC-cdb3be0a47,Flight Crew,Flight Operations,Flypad App,Destination
+EC-1347ee851d,Flight Crew,Flight Operations,Flypad App,Flight
+EC-e9d90b1cd0,Flight Crew,Flight Operations,Flypad App,Guest
+EC-7db02271b5,Flight Crew,Flight Operations,Flypad App,Layover
+EC-ef2b024ffb,Flight Crew,Flight Operations,Flypad App,Meal
+EC-ba014867eb,Flight Crew,Flight Operations,Flypad App,Notes
+EC-4945085919,Flight Crew,Flight Operations,Flypad App,Schedule
+EC-5816b918e5,Flight Crew,Flight Operations,Flypad App,Seatmap
+EC-3b322fbeed,Flight Crew,Flight Operations,Flypad App,SSI
+EC-f92cceb9fb,Flight Crew,Flight Operations,Flypad App,TOI
+EC-7ab84030fd,Flight Crew,Flight Operations,Forced landings,Forced landings #
+EC-cf3700bf3b,Flight Crew,Flight Operations,Foreign loose objects in the cockpit,Foreign loose objects in the cockpit
+EC-7363aab30e,Flight Crew,Flight Operations,Forms (PLC passenger location cards / EU261 Passagierrecht Formular),Forms (PLC passenger location cards / EU261 Passagierrecht Formular)
+EC-4e85df84d3,Flight Crew,Flight Operations,Fuel quantity below final reserve,Fuel quantity below final reserve #
+EC-bd39a426ea,Flight Crew,Flight Operations,GNSS Occurrence Report,GNSS Occurrence Report #
+EC-5cd264d0f6,Flight Crew,Flight Operations,Go around,Go around due to ATC; other (please specify)
+EC-c4b3dc77c0,Flight Crew,Flight Operations,Go around,Go around due to ATC: inadequate separation
+EC-a1e725d6ec,Flight Crew,Flight Operations,Go around,Go around due to ATC: runway blocked by aircraft
+EC-a6fbcc3e4b,Flight Crew,Flight Operations,Go around,Go around due to ATC: runway blocked by animal/ object
+EC-3179173519,Flight Crew,Flight Operations,Go around,Go around due to autoland unsatisfactory: aircraft equipment
+EC-1ee0225f1d,Flight Crew,Flight Operations,Go around,Go around due to autoland unsatisfactory: ATC instruction
+EC-ee7debd92a,Flight Crew,Flight Operations,Go around,Go around due to autoland unsatisfactory: ground equipment
+EC-f50498787a,Flight Crew,Flight Operations,Go around,Go around due to autoland unsatisfactory: other (please specify)
+EC-23e803e0b1,Flight Crew,Flight Operations,Go around,Go around due to environment: drone sighting
+EC-fd32adc1b8,Flight Crew,Flight Operations,Go around,Go around due to environment: insufficient visual references
+EC-c1436d90dd,Flight Crew,Flight Operations,Go around,Go around due to environment: other (please specify)
+EC-21b8fda6d5,Flight Crew,Flight Operations,Go around,Go around due to environment: TS or +RA over rwy
+EC-559bb2f517,Flight Crew,Flight Operations,Go around,Go around due to environment: wake turbulences
+EC-c21aba3e84,Flight Crew,Flight Operations,Go around,Go around due to environment: wind out of aircraft limit
+EC-0f28f22ed8,Flight Crew,Flight Operations,Go around,Go around due to environment: wind out of airport limit
+EC-cfaef2ddbd,Flight Crew,Flight Operations,Go around,Go around due to environment: windshear
+EC-4c332ad100,Flight Crew,Flight Operations,Go around,Go around due to other (please specify)
+EC-0790fd212a,Flight Crew,Flight Operations,Go around,Go around due to technical malfunction
+EC-c5beae8c01,Flight Crew,Flight Operations,Go around,Go around due to unstabilised: destabilisation
+EC-6b5bbd0f68,Flight Crew,Flight Operations,Go around,Go around due to unstabilised: long landing risk
+EC-ef47f70198,Flight Crew,Flight Operations,Go around,Go around due to unstabilised: other (please specify)
+EC-f88b47ce07,Flight Crew,Flight Operations,Go around,Go around due to unstabilised: turbulence induced
+EC-9a9f844691,Flight Crew,Flight Operations,Go around,Go around due to unstabilised: unstabilized approach
+EC-89dde0bf29,Flight Crew,Flight Operations,GPWS activation,GPWS caution
+EC-ff004cadd1,Flight Crew,Flight Operations,GPWS activation,GPWS warning #
+EC-e5404fe792,Flight Crew,Flight Operations,Ground collision,Ground collision #
+EC-5744a36084,Flight Crew,Flight Operations,Human interventions,"Flight deck design, operating procedure or training"
+EC-3ce2ed3221,Flight Crew,Flight Operations,"Inability to achieve required/expected performance during T/O, G/A or LDG","Inability to achieve required/expected performance during T/O, G/A or LDG #"
+EC-49008b172f,Flight Crew,Flight Operations,Inadequate/incorrect use of emergency procedure,Inadequate/incorrect use of emergency procedure #
+EC-85c63fa588,Flight Crew,Flight Operations,Inadequate/incorrect use of Standard Operation Procedure (SOP),Inadequate/ incorrect use of Standard Operation Procedure (SOP) #
+EC-bf5e571262,Flight Crew,Flight Operations,Inadvertent activation of Emergency Locator Transmitter (ELT),Inadvertent automatic activation of ELT
+EC-866ecd1fa2,Flight Crew,Flight Operations,Inadvertent activation of Emergency Locator Transmitter (ELT),Inadvertent manual activation of ELT
+EC-620d2615a8,Flight Crew,Flight Operations,Inadvertent Slide Deployment,Inadvertent Slide Deployment #
+EC-cf74388994,Flight Crew,Flight Operations,Incorrect ALT setting,Incorrect ALT setting #
+EC-60a9b26a1a,Flight Crew,Flight Operations,Incorrect configuration setting,Incorrect configuration setting #
+EC-5c06bfbe9b,Flight Crew,Flight Operations,Information Security,Abnormal behaviour #
+EC-67b04f2d1b,Flight Crew,Flight Operations,Information Security,ACARS hacking #
+EC-e6382e5c37,Flight Crew,Flight Operations,Information Security,Compromised user account
+EC-6ddaeb4b3e,Flight Crew,Flight Operations,Information Security,CPDCL hacking #
+EC-cae7be4f40,Flight Crew,Flight Operations,Information Security,Data breach #
+EC-5b9a661854,Flight Crew,Flight Operations,Information Security,Distributed-Denial-of-Service (DDoS) #
+EC-74df14d75b,Flight Crew,Flight Operations,Information Security,Failed security controls
+EC-56140a4312,Flight Crew,Flight Operations,Information Security,FMS tampering #
+EC-7f05a22bd8,Flight Crew,Flight Operations,Information Security,In-Flight Entertainment System (IFE) breach #
+EC-6092011973,Flight Crew,Flight Operations,Information Security,Insider Threat
+EC-9903399078,Flight Crew,Flight Operations,Information Security,Loss or theft of device
+EC-5a68d8212e,Flight Crew,Flight Operations,Information Security,Maintenance System Compromise #
+EC-a83ae1ac68,Flight Crew,Flight Operations,Information Security,Malware infection #
+EC-2a1be95ed0,Flight Crew,Flight Operations,Information Security,Misconfiguration/Human Error
+EC-edad654028,Flight Crew,Flight Operations,Information Security,Phishing attack
+EC-f3c8b191cf,Flight Crew,Flight Operations,Information Security,Policy violations
+EC-c76d9ee666,Flight Crew,Flight Operations,Information Security,Remote Hijacking #
+EC-af38b891ea,Flight Crew,Flight Operations,Information Security,Social engineering
+EC-128791f9d4,Flight Crew,Flight Operations,Information Security,Supply Chain Attacks #
+EC-ad94943ca7,Flight Crew,Flight Operations,Information Security,Unauthorized access
+EC-5ca2ee7781,Flight Crew,Flight Operations,Information Security,Unlawful modification
+EC-a35fe2c530,Flight Crew,Flight Operations,Information Security,Vulnerabilities
+EC-028787467d,Flight Crew,Flight Operations,Landing on an airport other than the destination,Diversion
+EC-613464b407,Flight Crew,Flight Operations,Landing on an airport other than the destination,Planned Fuel Stop due to performance
+EC-2bd1bbdda8,Flight Crew,Flight Operations,Landing on an airport other than the destination,Precautionary landing #
+EC-c41fec389b,Flight Crew,Flight Operations,Level bust,Level bust #
+EC-c87f853ba3,Flight Crew,Flight Operations,LIDO,FMS
+EC-c9b1ca030d,Flight Crew,Flight Operations,Loss of ATC communication,Loss of ATC communication #
+EC-111ab92dfd,Flight Crew,Flight Operations,Loss of Control,Loss of Control #
+EC-c5531f0470,Flight Crew,Flight Operations,Loss of SA,Loss of SA #
+EC-4222d909e1,Flight Crew,Flight Operations,Mayday Fuel Declared,Mayday Fuel Declared #
+EC-47f69da91d,Flight Crew,Flight Operations,Minimum Fuel Advisory to OCC,Minimum Fuel Advisory to OCC
+EC-00b4b61aed,Flight Crew,Flight Operations,Minimum Fuel Declared,Minimum Fuel Declared #
+EC-cd680a9075,Flight Crew,Flight Operations,Miscellaneous,Miscellaneous
+EC-a244d698ed,Flight Crew,Flight Operations,Misinterpretation of automation mode/flight deck information,Misinterpretation of automation mode/flight deck information #
+EC-da0d97223f,Flight Crew,Flight Operations,Misinterpretation of R/T communication endangering the flight,Misinterpretation of R/T communication endangering the flight #
+EC-79fd7422f9,Flight Crew,Flight Operations,Navigation Error Investigation NAT-HLA,Navigation Error Investigation NAT-HLA
+EC-fa610ba920,Flight Crew,Flight Operations,Operation below the minimum certified crew complement,Operation below the minimum certified crew complement #
+EC-e603744e1b,Flight Crew,Flight Operations,Overspeed warning,Overspeed warning
+EC-d93dded814,Flight Crew,Flight Operations,Planning/ Licensing,Combination of OML / > 60 years of age #
+EC-fbdf5343a5,Flight Crew,Flight Operations,Planning/ Licensing,License #
+EC-5cef31f493,Flight Crew,Flight Operations,Planning/ Licensing,Line Check #
+EC-cf89b5bee3,Flight Crew,Flight Operations,Planning/ Licensing,Medical #
+EC-4be6a8f666,Flight Crew,Flight Operations,Planning/ Licensing,Two inexperienced FCM #
+EC-2242d5ff80,Flight Crew,Flight Operations,Queries about Procedures,Emergency Prodedures
+EC-8d1ef99e31,Flight Crew,Flight Operations,Queries about Procedures,Standard Operating Procedures
+EC-1ef33282d6,Flight Crew,Flight Operations,RNP AR Approach satisfactory,RNP AR Approach satisfactory
+EC-264bacd180,Flight Crew,Flight Operations,SAFA Inspection remark,SAFA Inspection remark
+EC-d66c62c708,Flight Crew,Flight Operations,SafetyMailer,Questions and Feedbacks
+EC-0b23554903,Flight Crew,Flight Operations,SafetyMailer,Request SafetyMailer
+EC-db0fbbd0ca,Flight Crew,Flight Operations,Short/long landing,Short/long landing #
+EC-a155351458,Flight Crew,Flight Operations,Tail- or wingtip strike,Tail- or wingtip strike #
+EC-39b7aeaa88,Flight Crew,Flight Operations,Take-off or landing incidents,Hard LDG #
+EC-be1f92472e,Flight Crew,Flight Operations,Take-off or landing incidents,"Landings or attempted landings on a closed, occupied or incorrect runway"
+EC-b310d03975,Flight Crew,Flight Operations,Take-off or landing incidents,Rejected Take-off #
+EC-153eef7736,Flight Crew,Flight Operations,Taxiway or runway excursion,Taxiway or runway excursion #
+EC-e2ac253279,Flight Crew,Flight Operations,Taxiway or runway incursion,Taxiway or runway incursion #
+EC-c38ceb3c7f,Flight Crew,Flight Operations,TCAS RA,TCAS RA #
+EC-4bf3215274,Flight Crew,Flight Operations,TCAS TA,TCAS TA
+EC-f4f25ab3ce,Flight Crew,Flight Operations,Unintentional release of cargo/externally carried equipment,Unintentional release of cargo/externally carried equipment #
+EC-589b832441,Flight Crew,Flight Operations,Unsafe ATC clearance,Unsafe ATC clearance #
+EC-7fe7e8da2f,Flight Crew,Flight Operations,Unstabilised approach,Unstabilised approach #
+EC-014ca1967b,Flight Crew,Flight Operations,Use of crew oxy system by crew,Use of crew oxy system by crew #
+EC-3a64b7b748,Flight Crew,Flight Operations,Use of emergency equipment/non-normal procedure affecting in-flight or landing PERF,Use of emergency equipment/non-normal procedure affecting in-flight or landing PERF #
+EC-c91165fd55,Flight Crew,Flight Operations,ZRH Slot Violation,Arrival earlier than STA -15min
+EC-4d6c5d408a,Flight Crew,Technical,Aircraft general,Placards and markings
+EC-5527ebef6d,Flight Crew,Technical,Aircraft systems,ACARS
+EC-9aa3fec984,Flight Crew,Technical,Aircraft systems,Air cond system / temperature
+EC-c14fa64c45,Flight Crew,Technical,Aircraft systems,Air conditioning
+EC-c1d1d5ee91,Flight Crew,Technical,Aircraft systems,Airborne auxiliary power
+EC-602025305e,Flight Crew,Technical,Aircraft systems,Auto flight
+EC-02c671d5c1,Flight Crew,Technical,Aircraft systems,Both ELBs u/s
+EC-bcd01e0a18,Flight Crew,Technical,Aircraft systems,Cargo loading
+EC-ad0fcd6597,Flight Crew,Technical,Aircraft systems,Cockpit ELBs u/s
+EC-1bba0f3b8b,Flight Crew,Technical,Aircraft systems,Communications
+EC-24a071aa1c,Flight Crew,Technical,Aircraft systems,ELB miscellaneous issues
+EC-6db33b9317,Flight Crew,Technical,Aircraft systems,ELB No Sync
+EC-3a4b972902,Flight Crew,Technical,Aircraft systems,Electrical power
+EC-a81cdcfc8a,Flight Crew,Technical,Aircraft systems,Fire and/or Explosion #
+EC-3dbf6ead2c,Flight Crew,Technical,Aircraft systems,Fire protection
+EC-47359ac5e0,Flight Crew,Technical,Aircraft systems,Flight control problem #
+EC-ddfdb18715,Flight Crew,Technical,Aircraft systems,Flight controls
+EC-7d451717f7,Flight Crew,Technical,Aircraft systems,Fuel
+EC-378aa83a2d,Flight Crew,Technical,Aircraft systems,Fuel leakage resulting in fire hazard #
+EC-3df0cdcc62,Flight Crew,Technical,Aircraft systems,Hydraulic power
+EC-d52ac856d7,Flight Crew,Technical,Aircraft systems,Ice and rain protection
+EC-abccd3552a,Flight Crew,Technical,Aircraft systems,Indicating/recording systems
+EC-0926c7bdf9,Flight Crew,Technical,Aircraft systems,Landing gear
+EC-89eba46142,Flight Crew,Technical,Aircraft systems,Lights
+EC-3705857801,Flight Crew,Technical,Aircraft systems,Loss of a major system #
+EC-4d6538d379,Flight Crew,Technical,Aircraft systems,Loss of fuel indication
+EC-a8e808092c,Flight Crew,Technical,Aircraft systems,Loss of redundancy of a major system #
+EC-aa24539ea4,Flight Crew,Technical,Aircraft systems,Major fuel system malfunctions #
+EC-72fa11a635,Flight Crew,Technical,Aircraft systems,Major indication system malfunction #
+EC-5edea56a56,Flight Crew,Technical,Aircraft systems,Navigation
+EC-cd09667bf7,Flight Crew,Technical,Aircraft systems,Oxygen
+EC-6408c1c89f,Flight Crew,Technical,Aircraft systems,Pneumatic
+EC-5a0c8468a7,Flight Crew,Technical,Aircraft systems,Smell / toxic or non-toxic fumes in Cargo Compartment #
+EC-f4b121732d,Flight Crew,Technical,Aircraft systems,Smell / toxic or non-toxic fumes in Cockpit/Galley/Cabin/Crewbunk #
+EC-1324b7012f,Flight Crew,Technical,Aircraft systems,Smoke in Cargo Compartment #
+EC-6ce3255302,Flight Crew,Technical,Aircraft systems,Smoke in Cockpit/Galley/Cabin/Crewbunk #
+EC-c42e8a0cbb,Flight Crew,Technical,Aircraft systems,Uncontrollable cabin pressure #
+EC-3c35249478,Flight Crew,Technical,Aircraft systems,Unreliable fuel indication
+EC-f593cddfa5,Flight Crew,Technical,Aircraft systems,Water system
+EC-e773290964,Flight Crew,Technical,Aircraft systems,Water/waste
+EC-14d50d7322,Flight Crew,Technical,Cabin,Crew Rest
+EC-3bc08add0b,Flight Crew,Technical,Cabin,Doors
+EC-c35a2d455f,Flight Crew,Technical,Cabin,"Failure of an emergency system or equipment (e.g. door, slide, emergency lighting) #"
+EC-0f71d631c3,Flight Crew,Technical,Cabin,IFE (Inflight Entertainment) Content A320
+EC-4ba8d55a11,Flight Crew,Technical,Cabin,IFE (Inflight Entertainment) Content A340
+EC-1af7555d52,Flight Crew,Technical,Cabin,IFE (Inflight Entertainment) Content A350
+EC-47114fd939,Flight Crew,Technical,Cabin,Lavatory false smoke warning
+EC-c363eff3fc,Flight Crew,Technical,Cabin,Missing Equipment
+EC-a07451362c,Flight Crew,Technical,Human factor,Maintenance performance
+EC-12655a0f32,Flight Crew,Technical,Human factor,Maintenance staff behaviour
+EC-6f6bca9da8,Flight Crew,Technical,Maintenance activities,Error Administrativ Maintenance
+EC-51abd738b0,Flight Crew,Technical,Maintenance activities,Error Base Maintenance
+EC-1408845dd4,Flight Crew,Technical,Maintenance activities,Error Line Maintenance abroad
+EC-95adebe924,Flight Crew,Technical,Maintenance activities,Error Line Maintenance ZRH
+EC-b8afa7dc26,Flight Crew,Technical,Miscellaneous,Miscellaneous
+EC-1d45342d83,Flight Crew,Technical,Power plant,Aircraft structural failure or engine disintegration #
+EC-5298ee0635,Flight Crew,Technical,Power plant,APU
+EC-1d2f0ad9a3,Flight Crew,Technical,Power plant,Engine
+EC-94c622f338,Flight Crew,Technical,Power plant,Engine operation limitation exceedance #
+EC-1498191a42,Flight Crew,Technical,Power plant,"Failure or malfunction of any major part of an engine, powerplant, APU #"
+EC-86656ff5e0,Flight Crew,Technical,Power plant,"Flameout, in-flight shutdown of any engine or APU when operationally required (ETOPS, MEL) #"
+EC-af8377286c,Flight Crew,Technical,Power plant,Powerplant control malfunction #
+EC-2932cf23aa,Flight Crew,Technical,Structure,Aircraft structural failure or engine disintegration #
+EC-beb8390cde,Flight Crew,Technical,Structure,Cargo compartments
+EC-528e2b7547,Flight Crew,Technical,Structure,Doors
+EC-77c77c243b,Flight Crew,Technical,Structure,Fuselage
+EC-dd5997550e,Flight Crew,Technical,Structure,Nacelles/pylons
+EC-be2c25c6ee,Flight Crew,Technical,Structure,Stabilizers
+EC-85da39d136,Flight Crew,Technical,Structure,Windows and canopies
+EC-a107980ada,Flight Crew,Technical,Structure,Wings
+EC-6be5748034,Flight Crew,Environment and Meteo,General weather condition on ground,General weather condition on ground
+EC-f4493a9db8,Flight Crew,Environment and Meteo,Hail encountered resulting in damage to the aircraft,Hail encountered resulting in damage to the aircraft #
+EC-64e7aa1959,Flight Crew,Environment and Meteo,"Icing encountered resulting in handling difficulties, damage to the aircraft or malfunction of any essential system","Icing encountered resulting in handling difficulties, damage to the aircraft or malfunction of any essential system #"
+EC-38a0362742,Flight Crew,Environment and Meteo,"Interference from ground (e.g. laser beam blinding, UAS, fireworks, etc.)","Interference from ground (e.g. laser beam blinding, UAS, fireworks, etc.) #"
+EC-d3851469a1,Flight Crew,Environment and Meteo,Lightning strike,Lightning strike #
+EC-f0aedd99e4,Flight Crew,Environment and Meteo,Miscellaneous,Miscellaneous
+EC-f84e17d15e,Flight Crew,Environment and Meteo,Severe turbulence,Severe turbulence #
+EC-e541398f5d,Flight Crew,Environment and Meteo,Suspected electromagnetic interference,PED interference #
+EC-d2c9fb9288,Flight Crew,Environment and Meteo,Suspected electromagnetic interference,Suspected electromagnetic interference
+EC-ff8db0de21,Flight Crew,Environment and Meteo,Unexpected poor RWY conditions,Unexpected poor RWY conditions #
+EC-06527285d4,Flight Crew,Environment and Meteo,Unlawful interference,VHF interference
+EC-16b4874e36,Flight Crew,Environment and Meteo,Volcanic ash,Volcanic ash #
+EC-b9498d13a0,Flight Crew,Environment and Meteo,Wake Turbulence,Wake Turbulence #
+EC-1f2fb09845,Flight Crew,Environment and Meteo,Wildlife strike (incl. birdstrike),Near birdstrike
+EC-daa014d822,Flight Crew,Environment and Meteo,Wildlife strike (incl. birdstrike),Near wildlife strike
+EC-2fa6281b99,Flight Crew,Environment and Meteo,Wildlife strike (incl. birdstrike),Wildlife strike (incl. birdstrike) #
+EC-2857c098b8,Flight Crew,Environment and Meteo,Windshear/thunderstorm encounter,Windshear/thunderstorm encounter #
+EC-749632fa30,Flight Crew,Security,Access Control,Access rules not accepted/Unauthorized aircraft access
+EC-91558c9e0b,Flight Crew,Security,Access Control,No/Not-valid identification card
+EC-f606a30f55,Flight Crew,Security,Aircraft Protection,Aircraft not secured
+EC-238b477503,Flight Crew,Security,Airport Security,Infrastructure
+EC-803a8dbff2,Flight Crew,Security,Bomb threat,Bomb threat in flight #
+EC-2d6e7327f0,Flight Crew,Security,Bomb threat,Bomb threat on ground #
+EC-2b8b3b6114,Flight Crew,Security,Catering & Inflight-supplies,Sealing
+EC-db939a3d8b,Flight Crew,Security,Criminal Acts,Illegal substance (drugs)
+EC-f55d303d31,Flight Crew,Security,DEPO,DEPA Inadequate/Missing Procedures or Documentation
+EC-ab16b7ad68,Flight Crew,Security,DEPO,DEPA offloaded
+EC-786f0b7570,Flight Crew,Security,DEPO,DEPU Inadequate/Missing Procedures or Documentation
+EC-1d8984393b,Flight Crew,Security,DEPO,DEPU offloaded
+EC-1e12331dec,Flight Crew,Security,DEPO,DEPU pick-up
+EC-beb6fe38ea,Flight Crew,Security,Discovery of stowaway,Discovery of stowaway #
+EC-9d4cb6e67d,Flight Crew,Security,Flight Deck Door/Security,Procedures
+EC-f4db9024be,Flight Crew,Security,Flying Foxes,Procedures & Documentation
+EC-20bc99f583,Flight Crew,Security,Flying Foxes,Uniform and Behaviour
+EC-5adea2b3e2,Flight Crew,Security,Foxes,Behaviour
+EC-1db05a212d,Flight Crew,Security,Foxes,Procedures & Documentation
+EC-aa017c2964,Flight Crew,Security,Hijack,Hijack in flight #
+EC-8103362987,Flight Crew,Security,Hold Baggage Reconciliation,Guest Count / Head Count
+EC-5a50d4cc01,Flight Crew,Security,Hold Baggage Reconciliation,No-show or offloaded passenger bag not off-loaded
+EC-7a9932a8f0,Flight Crew,Security,In-flight Incident,Military activity
+EC-1fe785f73f,Flight Crew,Security,In-flight Incident,"Other substance or object - CBR (chemical, biological, radioactive) in flight"
+EC-1814ef3f56,Flight Crew,Security,In-flight Incident,Surface-to-air-missiles
+EC-22f639be17,Flight Crew,Security,Layover security,Crew Transfer - Security
+EC-6283dce28e,Flight Crew,Security,Layover security,Hotel security
+EC-469a4b9145,Flight Crew,Security,Layover security,Incident
+EC-1bda4568d5,Flight Crew,Security,Layover security,Risk Info / Security Level (Layover Security)
+EC-7fb1af6ba1,Flight Crew,Security,Layover security,Security App / Layoverinformation Flypad
+EC-1ef86c0404,Flight Crew,Security,Passenger and Cabin Baggage Screening,Prohobited Articles / Screening Deficiencies
+EC-d9349ff351,Flight Crew,Security,Security breaches ground handling / airports,Badge not valid/not readable
+EC-7381d4d618,Flight Crew,Security,Security breaches ground handling / airports,Pax left via bridge stairs
+EC-5986af5484,Flight Crew,Security,Security Search,Deficient aircraft security search
+EC-8a7b36d37d,Flight Crew,Security,Security Search,Information SSI/Flypad
+EC-944acce181,Flight Crew,Security,Security Search,ISS
+EC-1f6090edeb,Flight Crew,Security,Security Search,Operational Issue
+EC-231881a350,Flight Crew,Security,Security Search,Prohibited object found
+EC-3fb23589ef,Flight Crew,Security,Security Search,Suspicious object found
+EC-be0127f86b,Flight Crew,Security,Security Search,TSA Search
+EC-62e2fd2f3d,Flight Crew,Security,Staff and Crew Sreening,Prohobited Articles / Screening Deficiencies
+EC-6d1096e781,Flight Crew,Security,Stolen goods (foreign station),Stolen goods (foreign station)
+EC-b1f7211781,Flight Crew,Security,Tigers,Flypad
+EC-0765eb3f1a,Flight Crew,Security,Tigers,Hotel Issues
+EC-f46dddf17b,Flight Crew,Security,Tigers,Procedures & Documentation
+EC-f46ef3f5a7,Flight Crew,Security,Tigers,Tiger handling of station / Descrection of TIG by station
+EC-2e6790330f,Flight Crew,Security,Tigers,Uniform and Behaviour
+EC-dbf7191afb,Flight Crew,Security,Tigers/Flying Foxes,GenDec Issues
+EC-848d8cf6fe,Flight Crew,Security,Tigers/Flying Foxes,Seating/Ticket Issues
+EC-32bcf25339,Flight Crew,Security,Unauthorized weapons,"Undeclared firearms, ammunition, explosives or weapons discovered in cabin"
+EC-a2cc25025b,Flight Crew,Security,Unauthorized weapons,"Undeclared firearms, ammunition, explosives or weapons discovered in hold"
+EC-07bf161f8a,Flight Crew,Security,Unruly Passenger,Unruly Category 1
+EC-04d5d068b7,Flight Crew,Security,Unruly Passenger,Unruly Category 2 PDR #
+EC-9055bd3ced,Flight Crew,Security,Unruly Passenger,Unruly Category 3 PDR #
+EC-4b772fa7b6,Flight Crew,Security,Unruly Passenger,Unruly Offload before DEP
+EC-ff8d547e9e,Flight Crew,Security,Weapons,Handling
+EC-27767c09ee,Flight Crew,Crew & Passengers,CHFR,CHFR
+EC-0c69bdc4fb,Flight Crew,Crew & Passengers,Miscellaneous,Miscellaneous
+EC-62f8bb9ebb,Flight Crew,Crew & Passengers,Oxygen / Wenoll / POC / CPAP,Failure load
+EC-595b89079b,Flight Crew,Crew & Passengers,Oxygen / Wenoll / POC / CPAP,Missing Technical or Medical Clearance
+EC-73478a24bb,Flight Crew,Crew & Passengers,Seat issues,Distribution of vacant jump seat on flight deck and cabin
+EC-b8c922c6df,Flight Crew,Crew & Passengers,Stretcher (STCR),Stretcher (STCR)
+EC-4879db9f55,Flight Crew,Crew & Passengers,Uniform / Crewbags,Uniform / Crewbags
+EC-06409f8d17,Flight Crew,Ground OPS,Aircraft Access,Slippery Stair
+EC-fa1d4920ae,Flight Crew,Ground OPS,Cargo,Cargo
+EC-42d632ae45,Flight Crew,Ground OPS,Crew Control,Miscellaneous
+EC-279712678e,Flight Crew,Ground OPS,"Crew luggage (lost / damaged, late delivery)","Crew luggage (lost / damaged, late delivery)"
+EC-baf658965a,Flight Crew,Ground OPS,Crewhotel,Checkin/Checkout Procedures
+EC-181df18622,Flight Crew,Ground OPS,Crewhotel,Cleanliness
+EC-b8ba388d11,Flight Crew,Ground OPS,Crewhotel,Defects (Electro)
+EC-05c4e6317a,Flight Crew,Ground OPS,Crewhotel,Emergency Exits
+EC-36b30658e7,Flight Crew,Ground OPS,Crewhotel,Gastro
+EC-5bf7e7286e,Flight Crew,Ground OPS,Crewhotel,Insect
+EC-ca6f144354,Flight Crew,Ground OPS,Crewhotel,Location / Area
+EC-97b87732bc,Flight Crew,Ground OPS,Crewhotel,Miscellaneous
+EC-ee22149ec8,Flight Crew,Ground OPS,Crewhotel,Noise
+EC-2edf02e991,Flight Crew,Ground OPS,Crewhotel,Positive Feedback
+EC-f78234690c,Flight Crew,Ground OPS,Crewhotel,Safety / Security
+EC-f1ad95cf3d,Flight Crew,Ground OPS,Crewhotel,Wake-up call
+EC-0d0ac98ab7,Flight Crew,Ground OPS,Delay,Animals (PETC/AVIH)
+EC-d0c25d8e1a,Flight Crew,Ground OPS,Delay,Carry-on Baggage / Cabin Baggage
+EC-6dd5d6e042,Flight Crew,Ground OPS,Delay,Check-in & Gate Handling outstations
+EC-f527a1d66d,Flight Crew,Ground OPS,Delay,Check-in & Gate Handling ZRH/GVA
+EC-aedacf4b8c,Flight Crew,Ground OPS,Delay,Cleaning Outstations
+EC-acf80eb19e,Flight Crew,Ground OPS,Delay,De-icing planning
+EC-50048a5421,Flight Crew,Ground OPS,Delay,De-Icing Service Performance
+EC-fa2c29da8c,Flight Crew,Ground OPS,Delay,Fuelling Service Performance
+EC-c6c8d1b3f7,Flight Crew,Ground OPS,Delay,Others
+EC-d565d1a62a,Flight Crew,Ground OPS,Delay,PAX List
+EC-9629919df2,Flight Crew,Ground OPS,Delay,Potable Water Service performance
+EC-8e56f8218c,Flight Crew,Ground OPS,Delay,Pushback/Towing
+EC-c989ec5083,Flight Crew,Ground OPS,Delay,Ramp & Baggage Handling Outstations
+EC-9933e268ed,Flight Crew,Ground OPS,Delay,Ramp & Baggage Handling ZRH/GVA
+EC-08e71dc2f0,Flight Crew,Ground OPS,Delay,Transfer
+EC-e51dddd01a,Flight Crew,Ground OPS,Delay,Waste Water Service performance
+EC-0df7928987,Flight Crew,Ground OPS,Delay,Weight and balance
+EC-6f54a8ea86,Flight Crew,Ground OPS,Foreign object damage,Foreign object damage #
+EC-f4e824bcd2,Flight Crew,Ground OPS,Ground collision,Ground collision #
+EC-4b9aaa2bde,Flight Crew,Ground OPS,Ground damage,Ground damage
+EC-cd2c2cdd6b,Flight Crew,Ground OPS,Groundhandling,Animals (PETC/AVIH)
+EC-2d72c8eff5,Flight Crew,Ground OPS,Groundhandling,Carry-on Baggage / Cabin Baggage
+EC-b1b356b6f9,Flight Crew,Ground OPS,Groundhandling,Check-in & Gate Handling outstations
+EC-0e113e4779,Flight Crew,Ground OPS,Groundhandling,Check-in & Gate Handling ZRH/GVA
+EC-62f8b4f842,Flight Crew,Ground OPS,Groundhandling,Cleaning Outstations
+EC-bacb969ac2,Flight Crew,Ground OPS,Groundhandling,De-Icing fluid value
+EC-ec6d556218,Flight Crew,Ground OPS,Groundhandling,De-icing planning
+EC-b5d863c9fe,Flight Crew,Ground OPS,Groundhandling,De-Icing Service Performance
+EC-11e5ec6157,Flight Crew,Ground OPS,Groundhandling,Foreign Object Debris
+EC-859a455586,Flight Crew,Ground OPS,Groundhandling,Fuel Leaking/spillage #
+EC-90bd3d4e0a,Flight Crew,Ground OPS,Groundhandling,Fuel pressure
+EC-f40fd821f1,Flight Crew,Ground OPS,Groundhandling,Fuelling Service Performance
+EC-8e08ca74fb,Flight Crew,Ground OPS,Groundhandling,Fuelling Service Restrictions
+EC-4c31d27ccb,Flight Crew,Ground OPS,Groundhandling,Ground Equipment
+EC-77e460ddfb,Flight Crew,Ground OPS,Groundhandling,Incorrect/contaminated fuel #
+EC-643c6b60b4,Flight Crew,Ground OPS,Groundhandling,"Missing, incorrect or inadequate de-icing/anti-icing #"
+EC-ed8c3f5bf0,Flight Crew,Ground OPS,Groundhandling,Parking Stand
+EC-1856b82d09,Flight Crew,Ground OPS,Groundhandling,PAX List
+EC-61b2090620,Flight Crew,Ground OPS,Groundhandling,Potable Water Bad smell
+EC-049704d4e3,Flight Crew,Ground OPS,Groundhandling,Potable Water Service performance
+EC-fa28caac4c,Flight Crew,Ground OPS,Groundhandling,Potable Water Soiled
+EC-37665b0e6b,Flight Crew,Ground OPS,Groundhandling,PRM Service
+EC-8c698f3cb1,Flight Crew,Ground OPS,Groundhandling,Pushback/Towing
+EC-228afd5f47,Flight Crew,Ground OPS,Groundhandling,Ramp & Baggage Handling Outstations
+EC-f3d609b96e,Flight Crew,Ground OPS,Groundhandling,Ramp & Baggage Handling ZRH/GVA
+EC-15590a290e,Flight Crew,Ground OPS,Groundhandling,Right of Way Violation (Vortrittsmissachtung)
+EC-0c4c89352b,Flight Crew,Ground OPS,Groundhandling,Transfer
+EC-9dceb750bf,Flight Crew,Ground OPS,Groundhandling,Waste Water Service performance
+EC-ad414aaf74,Flight Crew,Ground OPS,Groundhandling,Wrong selection of fuel
+EC-8fc00f26e6,Flight Crew,Ground OPS,Human Trafficking,Human Trafficking
+EC-e6da8562ce,Flight Crew,Ground OPS,INAD,INAD
+EC-bae1235f93,Flight Crew,Ground OPS,Jet blast from own aircraft causing damage or injury,Jet blast from own aircraft causing damage or injury #
+EC-f308641865,Flight Crew,Ground OPS,Miscellaneous,Miscellaneous
+EC-41191ea3df,Flight Crew,Ground OPS,Operations Control,ATC Slot
+EC-73504bd9af,Flight Crew,Ground OPS,Operations Control,Communication
+EC-c8ffa435ca,Flight Crew,Ground OPS,Operations Control,Miscellaneous
+EC-b47c20f4dc,Flight Crew,Ground OPS,PED / Lithium battery,Unauthorized device in carry-on baggage
+EC-239ab89875,Flight Crew,Ground OPS,Transfer,Driver
+EC-424a03a865,Flight Crew,Ground OPS,Transfer,Luggage stowage
+EC-f569d9a734,Flight Crew,Ground OPS,Transfer,Miscellaneous
+EC-e37a1dd512,Flight Crew,Ground OPS,Transfer,Pickup/Transfer Time
+EC-78f47f942e,Flight Crew,Ground OPS,Transfer,Punctuality
+EC-f818479ae6,Flight Crew,Ground OPS,Transfer,Vehicle condition
+EC-ec83471457,Flight Crew,Ground OPS,Weight & Balance,DOM/DOI Differences on Loadsheet
+EC-f7661765e5,Flight Crew,Ground OPS,Weight & Balance,Ground Stability #
+EC-9863d3ba0d,Flight Crew,Ground OPS,Weight & Balance,Miscellaneous
+EC-162cd66b64,Flight Crew,Ground OPS,Weight & Balance,Wrong Loadsheet #
+EC-5121a6f700,Flight Crew,Ground OPS,Weight & Balance,Wrong/Inadequate Loading #
+EC-a00ebaca6e,Flight Crew,Medical,Crew member incapacitation entire flight,Burn #
+EC-c3e7223ed5,Flight Crew,Medical,Crew member incapacitation entire flight,Circulatory (-collapse) #
+EC-64b4e3a57e,Flight Crew,Medical,Crew member incapacitation entire flight,"Gastro intestinal problems (diarrhoea, vomiting) #"
+EC-494efa7758,Flight Crew,Medical,Crew member incapacitation entire flight,Heart #
+EC-8609c23346,Flight Crew,Medical,Crew member incapacitation entire flight,Influenza #
+EC-cb2195733e,Flight Crew,Medical,Crew member incapacitation entire flight,Injury #
+EC-457cb018ef,Flight Crew,Medical,Crew member incapacitation entire flight,Other #
+EC-63912e7b34,Flight Crew,Medical,Crew member incapacitation entire flight,Pain #
+EC-64db286556,Flight Crew,Medical,Crew member incapacitation part of flight,Burn #
+EC-f32ea90677,Flight Crew,Medical,Crew member incapacitation part of flight,Circulatory (-collapse) #
+EC-11fec19db0,Flight Crew,Medical,Crew member incapacitation part of flight,"Gastro intestinal problems (diarrhoea, vomiting) #"
+EC-d171ea8814,Flight Crew,Medical,Crew member incapacitation part of flight,Heart #
+EC-6dcbeca4b6,Flight Crew,Medical,Crew member incapacitation part of flight,Influenza #
+EC-add8b0c835,Flight Crew,Medical,Crew member incapacitation part of flight,Injury #
+EC-0f7ff24655,Flight Crew,Medical,Crew member incapacitation part of flight,Injury due to turbulence #
+EC-22dc6136f0,Flight Crew,Medical,Crew member incapacitation part of flight,Other #
+EC-6c232a4ffc,Flight Crew,Medical,Crew member incapacitation part of flight,Pain #
+EC-12cb3fb08d,Flight Crew,Medical,Crew member inflight / not incapacitated,Burn
+EC-555abc49b2,Flight Crew,Medical,Crew member inflight / not incapacitated,Circulatory (-collapse)
+EC-426ca2ae6c,Flight Crew,Medical,Crew member inflight / not incapacitated,"Gastro intestinal problems (diarrhoea, vomiting)"
+EC-0913a3f031,Flight Crew,Medical,Crew member inflight / not incapacitated,Heart
+EC-aeac954084,Flight Crew,Medical,Crew member inflight / not incapacitated,Influenza
+EC-e55c9c5857,Flight Crew,Medical,Crew member inflight / not incapacitated,Injury
+EC-5b87d840c6,Flight Crew,Medical,Crew member inflight / not incapacitated,Injury due to turbulence
+EC-66598785c5,Flight Crew,Medical,Crew member inflight / not incapacitated,Other
+EC-28234f6433,Flight Crew,Medical,Crew member inflight / not incapacitated,Pain
+EC-d5f156557c,Flight Crew,Medical,Crew member layover,Burn
+EC-938547719b,Flight Crew,Medical,Crew member layover,Circulatory (-collapse)
+EC-0dab4c7aa0,Flight Crew,Medical,Crew member layover,"Gastro intestinal problems (diarrhoea, vomiting)"
+EC-56971d9b5b,Flight Crew,Medical,Crew member layover,Heart
+EC-dc256b71e3,Flight Crew,Medical,Crew member layover,Influenza
+EC-4260e13610,Flight Crew,Medical,Crew member layover,Injury
+EC-e5b6adf72d,Flight Crew,Medical,Crew member layover,Other
+EC-31ba9bef51,Flight Crew,Medical,Crew member layover,Pain
+EC-e6430b8af8,Flight Crew,Medical,Crew member post inbound flight,Burn
+EC-1ef07b399c,Flight Crew,Medical,Crew member post inbound flight,Circulatory (-collapse)
+EC-2629157321,Flight Crew,Medical,Crew member post inbound flight,"Gastro intestinal problems (diarrhoea, vomiting)"
+EC-2ab2ae1b66,Flight Crew,Medical,Crew member post inbound flight,Heart
+EC-252745733f,Flight Crew,Medical,Crew member post inbound flight,Influenza
+EC-43b7742b73,Flight Crew,Medical,Crew member post inbound flight,Injury
+EC-6d020574ab,Flight Crew,Medical,Crew member post inbound flight,Other
+EC-3e9899a6f0,Flight Crew,Medical,Crew member post inbound flight,Pain
+EC-8a4836da99,Flight Crew,Medical,Passenger,Allergy
+EC-f8e6124c89,Flight Crew,Medical,Passenger,Asthma/Breathing problems
+EC-09b7feb7dc,Flight Crew,Medical,Passenger,Burn
+EC-ec28e9087f,Flight Crew,Medical,Passenger,Circulatory (-collapse)
+EC-36572629fe,Flight Crew,Medical,Passenger,Diabetes
+EC-184d427d7a,Flight Crew,Medical,Passenger,"Gastro intestinal problems (diarrhoea, vomiting)"
+EC-8e142f01da,Flight Crew,Medical,Passenger,Heart
+EC-49c73d82b4,Flight Crew,Medical,Passenger,Injury
+EC-6aa0a0c803,Flight Crew,Medical,Passenger,Injury due to turbulence
+EC-c2ef536912,Flight Crew,Medical,Passenger,Miscellaneous pain
+EC-6ac020b1e7,Flight Crew,Medical,Passenger,Other
+EC-a86271b23d,Flight Crew,Medical,Passenger,"Poisoning (Alcohol, Drugs)"
+EC-54fe85c03b,Flight Crew,Medical,Passenger,Pregnancy
+EC-65d5d66990,Flight Crew,Medical,Passenger,Psychic/Fear of flying/Hyperventilation
+EC-0aed91aff4,Flight Crew,Medical,Passenger,Seizure/Epilepsy
+EC-d99d8d6367,Flight Crew,Medical,Passenger,Stroke (Schlaganfall)
+EC-eefdeae51d,Flight Crew,Medical,Passenger,Thrombose
+EC-a745ef7457,Flight Crew,"Catering, Service, Equipment",Feedback,Others
+EC-634cee60d4,Flight Crew,"Catering, Service, Equipment",Feedback,PAX
+EC-74db502612,Flight Crew,Survey,Survey,Survey
+EC-80fda98792,Flight Crew,AFI FIR,Flight Plan,DAAA - Alger ACC
+EC-987c7adf9b,Flight Crew,AFI FIR,Flight Plan,DGAC - Accra ACC
+EC-1caab355c0,Flight Crew,AFI FIR,Flight Plan,DIII - Abidjan ACC
+EC-03998799ea,Flight Crew,AFI FIR,Flight Plan,DNKK - Kano ACC
+EC-6d687a83d8,Flight Crew,AFI FIR,Flight Plan,DRRR - Niamey ACC
+EC-5bac58df63,Flight Crew,AFI FIR,Flight Plan,DTTC - Tunis ACC
+EC-6919682085,Flight Crew,AFI FIR,Flight Plan,FABL - Bloemfontein ACC
+EC-c1c6feb781,Flight Crew,AFI FIR,Flight Plan,FACA - Capetown ACC
+EC-cfe5ec1eb9,Flight Crew,AFI FIR,Flight Plan,FACT - Capetown ACC
+EC-8450b25f80,Flight Crew,AFI FIR,Flight Plan,FADN - Durban ACC
+EC-262bd83dba,Flight Crew,AFI FIR,Flight Plan,FAJO - Johannesburg Oceanic ACC
+EC-216fac49f9,Flight Crew,AFI FIR,Flight Plan,FAPX - Port Elizabeth ACC
+EC-b84481c143,Flight Crew,AFI FIR,Flight Plan,FBGR - Gaborone ACC
+EC-8be8473815,Flight Crew,AFI FIR,Flight Plan,FCCC - Brazzaville ACC
+EC-64375a03aa,Flight Crew,AFI FIR,Flight Plan,FIMM - Mauritius ACC
+EC-90d66e3ac0,Flight Crew,AFI FIR,Flight Plan,FKKK - Douala ACC
+EC-04c60aac01,Flight Crew,AFI FIR,Flight Plan,FLFI - Lusaka ACC
+EC-ca25ccceef,Flight Crew,AFI FIR,Flight Plan,FMCX - Comoros ACC
+EC-b21ab34027,Flight Crew,AFI FIR,Flight Plan,FMMM - Antananarivo ACC
+EC-f5630d20ff,Flight Crew,AFI FIR,Flight Plan,FNAN - Luanda ACC
+EC-c702fba18b,Flight Crew,AFI FIR,Flight Plan,FOOO - Libreville ACC
+EC-cd3e49aa3d,Flight Crew,AFI FIR,Flight Plan,FQBE - Beira ACC
+EC-6b4314c60a,Flight Crew,AFI FIR,Flight Plan,FSSS - Seychelles ACC
+EC-ad991ccbe1,Flight Crew,AFI FIR,Flight Plan,FTTT - N'Djamena ACC
+EC-1f88f407d9,Flight Crew,AFI FIR,Flight Plan,FVHF - Harare ACC
+EC-80c6702912,Flight Crew,AFI FIR,Flight Plan,FWLL - Lilongwe ACC
+EC-c71dd36954,Flight Crew,AFI FIR,Flight Plan,FYWH - Windhoek ACC
+EC-7ba5ec224b,Flight Crew,AFI FIR,Flight Plan,FZZA - Kinshasa ACC
+EC-6c07fd1e44,Flight Crew,AFI FIR,Flight Plan,GLRX - Roberts ACC
+EC-2567f85131,Flight Crew,AFI FIR,Flight Plan,GMMM - Casablanca ACC
+EC-b56d440962,Flight Crew,AFI FIR,Flight Plan,GOOO - Dakar Oceanic ACC
+EC-a9f31d777e,Flight Crew,AFI FIR,Flight Plan,GVSC - Sal Oceanic ACC
+EC-31be4f41c8,Flight Crew,AFI FIR,Flight Plan,HAAA - Addis Ababa ACC
+EC-702262b9f6,Flight Crew,AFI FIR,Flight Plan,HBBA - Bujumbura ACC
+EC-a54eb33c30,Flight Crew,AFI FIR,Flight Plan,HCSM - Mogadishu ACC
+EC-7336579b1f,Flight Crew,AFI FIR,Flight Plan,HECC - Cairo ACC
+EC-4c4c83df8d,Flight Crew,AFI FIR,Flight Plan,HHAA - Asmara ACC
+EC-e475babddc,Flight Crew,AFI FIR,Flight Plan,HKNA - Nairobi ACC
+EC-0be3da4612,Flight Crew,AFI FIR,Flight Plan,HLLL - Tripoli ACC
+EC-5036430c02,Flight Crew,AFI FIR,Flight Plan,HRYR - Kigali ACC
+EC-77e87a070a,Flight Crew,AFI FIR,Flight Plan,HSSX - Khartoum ACC
+EC-f448199c9a,Flight Crew,AFI FIR,Flight Plan,HTDC - Dar Es Salaam ACC
+EC-c7a1bd47a6,Flight Crew,AFI FIR,Flight Plan,HUEC - Entebbe ACC
+EC-09899334ec,Flight Crew,Training,Human interventions,"Flight deck design, operating procedure or training"
+EC-234faa57ea,Flight Crew,Training,RGC,Day 1
+EC-636f4b5561,Flight Crew,Training,RGC,Day 2
+EC-7c26b4ebd8,Flight Crew,EFB,Airport Briefing,Miscellaneous
+EC-5e124a5529,Flight Crew,EFB,Airport Briefing,Performance
+EC-4c1163083e,Flight Crew,EFB,Airport Briefing,Sync issue
+EC-1bbc8b51bd,Flight Crew,EFB,Airport Briefing,U/S not resetable
+EC-4e657b2425,Flight Crew,EFB,Connectivity,No data connection possible
+EC-b6cb8fed73,Flight Crew,EFB,eFM,App not available inflight #
+EC-8962f1ce61,Flight Crew,EFB,eFM,Content appearance
+EC-9cae634d5b,Flight Crew,EFB,eFM,Data not available
+EC-448bc20e84,Flight Crew,EFB,eFM,Loadsheet/eSignature
+EC-21710a9e19,Flight Crew,EFB,eFM,Miscellaneous
+EC-c8448cdeb2,Flight Crew,EFB,eFM,Performance
+EC-6edb604bca,Flight Crew,EFB,eFM,Sync issue
+EC-8f71944779,Flight Crew,EFB,eFM,U/S inflight not resetable #
+EC-b189837012,Flight Crew,EFB,eFM,U/S resetable
+EC-2f1b091915,Flight Crew,EFB,FlightPulse,Efficiency
+EC-d60435f362,Flight Crew,EFB,FlightPulse,Safety
+EC-173bf81f62,Flight Crew,EFB,FlightPulse,Technical
+EC-311aa12b9a,Flight Crew,EFB,Flypad,Incorrect delay code entry
+EC-d39ce13cc1,Flight Crew,EFB,Flypad,Miscellaneous
+EC-93ed2be516,Flight Crew,EFB,Flypad,Performance
+EC-dfc911f78b,Flight Crew,EFB,Flypad,PF/PM
+EC-e2e6fe1624,Flight Crew,EFB,Flypad,Sync issue
+EC-d6801d80ac,Flight Crew,EFB,Flypad,U/S not resetable
+EC-4e6431667c,Flight Crew,EFB,FPO Cloud,Miscellaneous
+EC-1cd0877510,Flight Crew,EFB,FPO Cloud,Performance
+EC-999960c090,Flight Crew,EFB,FPO Cloud,Sync issue
+EC-f708c1cca9,Flight Crew,EFB,FPO Cloud,U/S not resetable
+EC-49ac201568,Flight Crew,EFB,FS+,App not available inflight #
+EC-d1b2f349d5,Flight Crew,EFB,FS+,Content appearance
+EC-87746ddc3e,Flight Crew,EFB,FS+,Data not available
+EC-540a77a2cc,Flight Crew,EFB,FS+,Miscellaneous
+EC-b252e87407,Flight Crew,EFB,FS+,Performance
+EC-b0aa2d2406,Flight Crew,EFB,FS+,Sync issue
+EC-f8ec46cddd,Flight Crew,EFB,FS+,U/S inflight not resetable #
+EC-703bdd6b0b,Flight Crew,EFB,FS+,U/S resetable
+EC-d2f0d403d8,Flight Crew,EFB,FS+,Wrong calculation #
+EC-a60030591d,Flight Crew,EFB,Hardware,Backup EFB used
+EC-1ef1a6474f,Flight Crew,EFB,Hardware,Battery
+EC-5f6678ceec,Flight Crew,EFB,Hardware,Case
+EC-dc9d0ce6e3,Flight Crew,EFB,Hardware,Display
+EC-c44070cc06,Flight Crew,EFB,Hardware,General Performance
+EC-3adc4c8bd7,Flight Crew,EFB,Hardware,Miscellaneous
+EC-c62cacef8d,Flight Crew,EFB,Hardware,Spare EFB used
+EC-c3c2d8fb46,Flight Crew,EFB,Hardware,U/S inflight not resetable #
+EC-c1a62f3da9,Flight Crew,EFB,Hardware,U/S resetable
+EC-19d3119aea,Flight Crew,EFB,Hub,Miscellaneous
+EC-371e76a931,Flight Crew,EFB,Hub,Performance
+EC-85dd2610ae,Flight Crew,EFB,Hub,Sync issue
+EC-9810ffb0a6,Flight Crew,EFB,Hub,U/S not resetable
+EC-b5ed48e443,Flight Crew,EFB,mPilot,App not available inflight #
+EC-c5411d934d,Flight Crew,EFB,mPilot,Content appearance
+EC-f8452dd2de,Flight Crew,EFB,mPilot,Data not available
+EC-3b14069ec4,Flight Crew,EFB,mPilot,Miscellaneous
+EC-395e90b844,Flight Crew,EFB,mPilot,Performance
+EC-2bc0f5fc2d,Flight Crew,EFB,mPilot,Sync issue
+EC-8c4683e91f,Flight Crew,EFB,mPilot,U/S inflight not resetable #
+EC-5889ae57ac,Flight Crew,EFB,mPilot,U/S resetable
+EC-86f0009de2,Flight Crew,EFB,Pegma,App not available inflight #
+EC-b450154003,Flight Crew,EFB,Pegma,Content appearance
+EC-4431cd01ca,Flight Crew,EFB,Pegma,Data not available
+EC-3d6b4f7f7e,Flight Crew,EFB,Pegma,Miscellaneous
+EC-d2c2eec4e2,Flight Crew,EFB,Pegma,Performance
+EC-2bc24f9d1a,Flight Crew,EFB,Pegma,Sync issue
+EC-b990b612c5,Flight Crew,EFB,Pegma,U/S inflight not resetable #
+EC-b0939fcedc,Flight Crew,EFB,Pegma,U/S resetable
+EC-422fb79c5b,Flight Crew,EFB,SafetyManager365,Miscellaneous
+EC-15d038e5ed,Flight Crew,EFB,SafetyManager365,Performance
+EC-1c464b4f10,Flight Crew,EFB,SafetyManager365,Sync issue
+EC-001736dd7d,Flight Crew,EFB,SafetyManager365,U/S not resetable
+EC-86fb765df0,Flight Crew,Safety,Confidential Cockpit,Confidential Cockpit
+EC-1de3267d29,Flight Crew,Service Provider,Information Security,System failure
+EC-b89dd23646,Cabin Crew,Flight Operations,Briefingroom OPC,Infrastructure
+EC-de5f3ec136,Cabin Crew,Flight Operations,Briefingroom OPC,Shortage
+EC-9db0cdd407,Cabin Crew,Flight Operations,Dangerous goods incident,Dangerous goods incident #
+EC-66d02b1842,Cabin Crew,Flight Operations,Delay,Boarding
+EC-0f1295d855,Cabin Crew,Flight Operations,Delay,Delay
+EC-608a39a121,Cabin Crew,Flight Operations,Delay,SiKo OPC
+EC-7d6a011eb2,Cabin Crew,Flight Operations,Disinsection,Cans collected at Destination
+EC-e11878b75d,Cabin Crew,Flight Operations,Disinsection,Disinsection Kit missing/incomplete
+EC-0bca2df531,Cabin Crew,Flight Operations,Disinsection,No disinsection cans loaded by caterer
+EC-2872b952c1,Cabin Crew,Flight Operations,Disinsection,PAX complaint disinsection
+EC-4d1214795f,Cabin Crew,Flight Operations,Documentation,Cabin Safety Equipment / Security Search Checklist
+EC-5460319d50,Cabin Crew,Flight Operations,Documentation,CSPM
+EC-38dc539262,Cabin Crew,Flight Operations,Documentation,CTM
+EC-3ed11d7099,Cabin Crew,Flight Operations,Documentation,FAK inventory list
+EC-e5172be462,Cabin Crew,Flight Operations,Documentation,FAM
+EC-d95fd00a98,Cabin Crew,Flight Operations,Documentation,Layover
+EC-b335214233,Cabin Crew,Flight Operations,Documentation,Memo
+EC-561891cbb0,Cabin Crew,Flight Operations,Documentation,OM A
+EC-6efabf8015,Cabin Crew,Flight Operations,Documentation,OM A Appendix
+EC-7beb8de7f1,Cabin Crew,Flight Operations,Documentation,Other
+EC-24ee818d44,Cabin Crew,Flight Operations,Documentation,Planned Emergency Preparation / Evacuation Checklist
+EC-b5d840cd42,Cabin Crew,Flight Operations,Documentation,Speech booklet
+EC-597daa9ec3,Cabin Crew,Flight Operations,Documentation,SSI
+EC-1e1810687e,Cabin Crew,Flight Operations,Documentation,TOI
+EC-77343c07e5,Cabin Crew,Flight Operations,Documentation,Uniformreglement
+EC-ce2d90451a,Cabin Crew,Flight Operations,Duty Time Report,Duty and Flight Time limitation violation #
+EC-4833d73d5d,Cabin Crew,Flight Operations,Duty Time Report,MFDP violation #
+EC-5cff40b698,Cabin Crew,Flight Operations,Duty Time Report,Rest Period Violation #
+EC-0fa96cdde4,Cabin Crew,Flight Operations,Epidemic,Covid-19
+EC-3ad657713a,Cabin Crew,Flight Operations,Fatigue Report,Fatigue Report
+EC-d624cc71e3,Cabin Crew,Flight Operations,Fatigue Report,Inflight Fatigue Report
+EC-c70afac99d,Cabin Crew,Flight Operations,Inadequate/incorrect use of emergency procedure,Inadequate/incorrect use of emergency procedure #
+EC-66cc8924d8,Cabin Crew,Flight Operations,Inadequate/incorrect use of Standard Operation Procedure (SOP),Controlled Rest Cabin
+EC-70b03685c2,Cabin Crew,Flight Operations,Inadequate/incorrect use of Standard Operation Procedure (SOP),Door Operation
+EC-3bbe459697,Cabin Crew,Flight Operations,Inadequate/incorrect use of Standard Operation Procedure (SOP),Miscellaneous
+EC-cb7a579614,Cabin Crew,Flight Operations,Inadequate/incorrect use of Standard Operation Procedure (SOP),Non-implementation of procedure changes (manual revisions)
+EC-ac6a78a5d7,Cabin Crew,Flight Operations,Inadequate/incorrect use of Standard Operation Procedure (SOP),Safety Demo/Film
+EC-52ed048844,Cabin Crew,Flight Operations,Inadvertent Slide Deployment,Inadvertent Slide Deployment #
+EC-900b2df6b1,Cabin Crew,Flight Operations,Inflight Rest,"Below Rotation Meeting agreement, >= Legal requirement"
+EC-0b8bbaaee8,Cabin Crew,Flight Operations,Information Security,Abnormal behaviour #
+EC-ae477625be,Cabin Crew,Flight Operations,Information Security,Compromised user account
+EC-6f5681269c,Cabin Crew,Flight Operations,Information Security,Data breach #
+EC-863ea5fc96,Cabin Crew,Flight Operations,Information Security,Distributed-Denial-of-Service (DDoS) #
+EC-62a78fd788,Cabin Crew,Flight Operations,Information Security,Failed security controls
+EC-28160b2471,Cabin Crew,Flight Operations,Information Security,In-Flight Entertainment System (IFE) breach #
+EC-3890515372,Cabin Crew,Flight Operations,Information Security,Insider Threat
+EC-5f748c3113,Cabin Crew,Flight Operations,Information Security,Loss or theft of device
+EC-3fd77ff360,Cabin Crew,Flight Operations,Information Security,Maintenance System Compromise #
+EC-159f5a2ea5,Cabin Crew,Flight Operations,Information Security,Malware infection #
+EC-5569128003,Cabin Crew,Flight Operations,Information Security,Misconfiguration/Human Error
+EC-1453b5cb2a,Cabin Crew,Flight Operations,Information Security,Phishing attack
+EC-9e7778c849,Cabin Crew,Flight Operations,Information Security,Policy violations
+EC-05e83d2b29,Cabin Crew,Flight Operations,Information Security,Remote Hijacking #
+EC-fd0b6440a9,Cabin Crew,Flight Operations,Information Security,Social engineering
+EC-eb356b3b35,Cabin Crew,Flight Operations,Information Security,Supply Chain Attacks #
+EC-967328cb9b,Cabin Crew,Flight Operations,Information Security,Unauthorized access
+EC-d75b64c2a2,Cabin Crew,Flight Operations,Information Security,Unlawful modification
+EC-3e78b8915a,Cabin Crew,Flight Operations,Information Security,Vulnerabilities
+EC-6fadfa1b40,Cabin Crew,Flight Operations,Miscellaneous,Miscellaneous
+EC-531f16ec12,Cabin Crew,Flight Operations,Miscellaneous,Rostering
+EC-5c32510d81,Cabin Crew,Flight Operations,Out of stock items,Aircraft Security Search Form
+EC-b13e15318a,Cabin Crew,Flight Operations,Out of stock items,Baggage labels
+EC-1fb4db95c3,Cabin Crew,Flight Operations,Out of stock items,Carry-on Baggage Flyer
+EC-81ec936d5f,Cabin Crew,Flight Operations,Out of stock items,Delivery at aircraft labels
+EC-b4c5837b6d,Cabin Crew,Flight Operations,Out of stock items,EU261 Passagierrecht Formular
+EC-af34ebde4a,Cabin Crew,Flight Operations,Out of stock items,Passenger Locator Card (PLC)
+EC-39ef04b6e2,Cabin Crew,Flight Operations,Out of stock items,Y-Max Factsheet A340
+EC-daa79d7a06,Cabin Crew,Flight Operations,PED / Lithium battery,Damage
+EC-620a9ebd10,Cabin Crew,Flight Operations,PED / Lithium battery,Fire #
+EC-7817d95f74,Cabin Crew,Flight Operations,PED / Lithium battery,Overheating
+EC-5ed59f161e,Cabin Crew,Flight Operations,PED / Lithium battery,Smoke #
+EC-98d28c9ebf,Cabin Crew,Flight Operations,PED / Lithium battery,Unauthorized use of device
+EC-ed6a72fea8,Cabin Crew,Flight Operations,Planning/ Licensing,License #
+EC-f79e7ea8f8,Cabin Crew,Flight Operations,Queries about Procedures,Emergency Prodedures
+EC-f47836e8fa,Cabin Crew,Flight Operations,Queries about Procedures,Standard Operating Procedures
+EC-bdb63f3e7a,Cabin Crew,Flight Operations,Safety Briefing Card,Dirty or damaged Safety Briefing Card
+EC-12947b5904,Cabin Crew,Flight Operations,Safety Briefing Card,Missing Safety Briefing Card
+EC-79cd6671cd,Cabin Crew,Flight Operations,Safety Briefing Card,Safety Briefing Card checked & found ok
+EC-32f4cc34cf,Cabin Crew,Flight Operations,Safety Briefing Card,Safety Briefing Card Incorrect Aircraft Type or Variant or Revision
+EC-f7d97fcb75,Cabin Crew,Flight Operations,Situation requiring the use of emergency equipment (e.g. the use of emergency oxygen) or emergency procedures,Situation requiring the use of emergency equipment (e.g. the use of emergency oxygen) or emergency procedures
+EC-881829db07,Cabin Crew,Flight Operations,Trolley incident,Trolley fallen over
+EC-94eed26105,Cabin Crew,Flight Operations,Use of crew oxy system by crew,Use of crew oxy system by crew #
+EC-7f27cf8bd8,Cabin Crew,Flight Operations,Use of emergency equipment/non-normal procedure affecting in-flight or landing PERF,Use of emergency equipment/non-normal procedure affecting in-flight or landing PERF #
+EC-9b29dc4cf9,Cabin Crew,Technical,Aircraft systems,Air cond system / temperature
+EC-8814b71d22,Cabin Crew,Technical,Aircraft systems,Cabin ELB u/s
+EC-f5ea4ae251,Cabin Crew,Technical,Aircraft systems,ELB miscellaneous issues
+EC-9ddd5f1466,Cabin Crew,Technical,Aircraft systems,Fire and/or Explosion #
+EC-9eac648d5e,Cabin Crew,Technical,Aircraft systems,Smell / toxic or non-toxic fumes in Cargo Compartment #
+EC-92db0ea051,Cabin Crew,Technical,Aircraft systems,Smell / toxic or non-toxic fumes in Cockpit/Galley/Cabin/Crewbunk #
+EC-f82c100698,Cabin Crew,Technical,Aircraft systems,Smoke in Cargo Compartment #
+EC-d65b9d8fb2,Cabin Crew,Technical,Aircraft systems,Smoke in Cockpit/Galley/Cabin/Crewbunk #
+EC-f7e8c53480,Cabin Crew,Technical,Aircraft systems,Water system
+EC-ff1029dfa4,Cabin Crew,Technical,Cabin,Bugs
+EC-324b6f0032,Cabin Crew,Technical,Cabin,Cabin equipment
+EC-540dab90e2,Cabin Crew,Technical,Cabin,Cabin Light
+EC-d65c2a77a0,Cabin Crew,Technical,Cabin,Coffee maker
+EC-a8d7aee1c9,Cabin Crew,Technical,Cabin,Crew Rest
+EC-36962a8e6a,Cabin Crew,Technical,Cabin,Doors
+EC-3f31e1318b,Cabin Crew,Technical,Cabin,"Failure of an emergency system or equipment (e.g. door, slide, emergency lighting) #"
+EC-080c290542,Cabin Crew,Technical,Cabin,Galley equipment
+EC-fa2c20ba50,Cabin Crew,Technical,Cabin,General appereance
+EC-7f42f70865,Cabin Crew,Technical,Cabin,Heating
+EC-09b9da2250,Cabin Crew,Technical,Cabin,IFE (Inflight Entertainment) Content A320
+EC-67dabef744,Cabin Crew,Technical,Cabin,IFE (Inflight Entertainment) Content A340
+EC-27406891a8,Cabin Crew,Technical,Cabin,IFE (Inflight Entertainment) Content A350
+EC-ec9a38fe83,Cabin Crew,Technical,Cabin,IFE (Inflight Entertainment) Functionality
+EC-54b30a0b8e,Cabin Crew,Technical,Cabin,Jumpseat
+EC-f682136c20,Cabin Crew,Technical,Cabin,Lavatory
+EC-486ca0a5e9,Cabin Crew,Technical,Cabin,Lavatory false smoke warning
+EC-3acf1dfcd3,Cabin Crew,Technical,Cabin,Missing Equipment
+EC-cdd6a48f72,Cabin Crew,Technical,Cabin,Oven
+EC-b41f182b2f,Cabin Crew,Technical,Cabin,Oven fire #
+EC-7a9ba72793,Cabin Crew,Technical,Cabin,Oven smell #
+EC-ccd692cc61,Cabin Crew,Technical,Cabin,Oven smoke #
+EC-e924e88f08,Cabin Crew,Technical,Cabin,Overhead bins
+EC-e7fe37822c,Cabin Crew,Technical,Cabin,Passenger Seat
+EC-4da5d5645d,Cabin Crew,Technical,Cabin,Passenger Service Units
+EC-f9f2cfb524,Cabin Crew,Technical,Cabin,Placards / Signs
+EC-ef89a5de83,Cabin Crew,Technical,Cabin,Prerecorded annoucements
+EC-50be74ca81,Cabin Crew,Technical,Human factor,Maintenance performance
+EC-ba5db90639,Cabin Crew,Technical,Human factor,Maintenance staff behaviour
+EC-ed6426c7b6,Cabin Crew,Technical,Maintenance activities,Error Administrativ Maintenance
+EC-19b3905d86,Cabin Crew,Technical,Maintenance activities,Error Base Maintenance
+EC-cec600eefa,Cabin Crew,Technical,Maintenance activities,Error Line Maintenance abroad
+EC-7154686d2d,Cabin Crew,Technical,Maintenance activities,Error Line Maintenance ZRH
+EC-9492812cd8,Cabin Crew,Technical,Miscellaneous,Miscellaneous
+EC-7beb9ebe89,Cabin Crew,Environment and Meteo,General weather condition on ground,General weather condition on ground
+EC-8d9eb55e50,Cabin Crew,Environment and Meteo,Miscellaneous,Miscellaneous
+EC-baa50b0472,Cabin Crew,Environment and Meteo,Turbulence,Turbulence
+EC-909c7d161d,Cabin Crew,Security,Access Control,Access rules not accepted/Unauthorized aircraft access
+EC-285ea6b95a,Cabin Crew,Security,Access Control,No/Not-valid identification card
+EC-ca115e5475,Cabin Crew,Security,Aircraft Protection,Aircraft not secured
+EC-103af472a2,Cabin Crew,Security,Airport Security,Infrastructure
+EC-cf58965bff,Cabin Crew,Security,Bomb threat,Bomb threat in flight #
+EC-a8537aa603,Cabin Crew,Security,Bomb threat,Bomb threat on ground #
+EC-9a92733389,Cabin Crew,Security,Catering & Inflight-supplies,Prohibited Articles
+EC-725404b7e2,Cabin Crew,Security,Catering & Inflight-supplies,Sealing
+EC-46759a2561,Cabin Crew,Security,Criminal Acts,Illegal substance (drugs)
+EC-71eec7d2d7,Cabin Crew,Security,DEPO,DEPA Inadequate/Missing Procedures or Documentation
+EC-f6ee3279a3,Cabin Crew,Security,DEPO,DEPA offloaded
+EC-ee62ef64ab,Cabin Crew,Security,DEPO,DEPU Inadequate/Missing Procedures or Documentation
+EC-eeed6f6665,Cabin Crew,Security,DEPO,DEPU offloaded
+EC-de7ec0349b,Cabin Crew,Security,DEPO,DEPU pick-up
+EC-bc3c79a27f,Cabin Crew,Security,Discovery of stowaway,Discovery of stowaway #
+EC-cc1e90dfe9,Cabin Crew,Security,Flight Deck Door/Security,Procedures
+EC-bd44e3df67,Cabin Crew,Security,Flying Foxes,Procedures & Documentation
+EC-36818d327e,Cabin Crew,Security,Flying Foxes,Uniform and Behaviour
+EC-fac1b9a721,Cabin Crew,Security,Foxes,Behaviour
+EC-4a90096cc6,Cabin Crew,Security,Foxes,Procedures & Documentation
+EC-83c80a7c94,Cabin Crew,Security,Hijack,Hijack in flight #
+EC-607e792d2e,Cabin Crew,Security,Hold Baggage Reconciliation,Guest Count / Head Count
+EC-8c919035a5,Cabin Crew,Security,Hold Baggage Reconciliation,No-show or offloaded passenger bag not off-loaded
+EC-8a9e8164db,Cabin Crew,Security,In-flight Incident,Military activity
+EC-0f15b2cb63,Cabin Crew,Security,In-flight Incident,"Other substance or object - CBR (chemical, biological, radioactive) in flight"
+EC-a5ed3f0fb4,Cabin Crew,Security,In-flight Incident,Surface-to-air-missiles
+EC-632406d768,Cabin Crew,Security,Layover security,Crew Transfer - Security
+EC-101fd94667,Cabin Crew,Security,Layover security,Hotel security
+EC-d0888d80f5,Cabin Crew,Security,Layover security,Incident
+EC-cb2ddc3911,Cabin Crew,Security,Layover security,Risk Info / Security Level (Layover Security)
+EC-f70ce353c8,Cabin Crew,Security,Layover security,Security App / Layoverinformation Flypad
+EC-acdebd6726,Cabin Crew,Security,Passenger and Cabin Baggage Screening,Prohobited Articles / Screening Deficiencies
+EC-8472031e30,Cabin Crew,Security,Security breaches ground handling / airports,Badge not valid/not readable
+EC-247beac24e,Cabin Crew,Security,Security breaches ground handling / airports,Pax left via bridge stairs
+EC-a5c7210ec3,Cabin Crew,Security,Security Search,Deficient aircraft security search
+EC-37cc26aaf1,Cabin Crew,Security,Security Search,Information SSI/Flypad
+EC-2cd3ea5b10,Cabin Crew,Security,Security Search,ISS
+EC-70989c5627,Cabin Crew,Security,Security Search,Operational Issue
+EC-e312e20e36,Cabin Crew,Security,Security Search,Prohibited object found
+EC-607b992cd6,Cabin Crew,Security,Security Search,Suspicious object found
+EC-c05e29918e,Cabin Crew,Security,Security Search,TSA Search
+EC-5e85cbf654,Cabin Crew,Security,Staff and Crew Sreening,Prohobited Articles / Screening Deficiencies
+EC-0e7a6e560e,Cabin Crew,Security,Stolen goods (foreign station),Stolen goods (foreign station)
+EC-87c6531c69,Cabin Crew,Security,Tigers,Flypad
+EC-656850f056,Cabin Crew,Security,Tigers,Hotel Issues
+EC-1f33758f4c,Cabin Crew,Security,Tigers,Procedures & Documentation
+EC-eb5166c7f1,Cabin Crew,Security,Tigers,Tiger handling of station / Descrection of TIG by station
+EC-81496e284d,Cabin Crew,Security,Tigers,Uniform and Behaviour
+EC-40b5d52a4b,Cabin Crew,Security,Tigers/Flying Foxes,GenDec Issues
+EC-f40b05695a,Cabin Crew,Security,Tigers/Flying Foxes,Seating/Ticket Issues
+EC-97d4411b13,Cabin Crew,Security,Unauthorized weapons,"Undeclared firearms, ammunition, explosives or weapons discovered in cabin"
+EC-7ff6562201,Cabin Crew,Security,Unauthorized weapons,"Undeclared firearms, ammunition, explosives or weapons discovered in hold"
+EC-9411a4cfc5,Cabin Crew,Security,Unruly Passenger,Unruly Category 1
+EC-343f75328d,Cabin Crew,Security,Unruly Passenger,Unruly Category 2 PDR #
+EC-385591f27c,Cabin Crew,Security,Unruly Passenger,Unruly Category 3 PDR #
+EC-ed0e34d150,Cabin Crew,Security,Unruly Passenger,Unruly Offload before DEP
+EC-dce2188144,Cabin Crew,Security,Weapons,Handling
+EC-06929e7714,Cabin Crew,Crew & Passengers,CHFR,CHFR
+EC-2427c1a806,Cabin Crew,Crew & Passengers,Inflight Travel Accessories / Comfort Device,Fly Legs Up
+EC-44bfac8582,Cabin Crew,Crew & Passengers,Inflight Travel Accessories / Comfort Device,Fly ToT
+EC-4d9ed5b55e,Cabin Crew,Crew & Passengers,Inflight Travel Accessories / Comfort Device,Jet Kids Bed Box
+EC-600726e811,Cabin Crew,Crew & Passengers,Inflight Travel Accessories / Comfort Device,Knee Defender
+EC-3f3ca478c1,Cabin Crew,Crew & Passengers,Inflight Travel Accessories / Comfort Device,Luftkid
+EC-70218162c2,Cabin Crew,Crew & Passengers,Inflight Travel Accessories / Comfort Device,Other
+EC-6b002f78b3,Cabin Crew,Crew & Passengers,Inflight Travel Accessories / Comfort Device,Plane Pal
+EC-7ef637010c,Cabin Crew,Crew & Passengers,LX status client operational issues (HON SEN VIP),LX status client operational issues (HON SEN VIP)
+EC-610227e27e,Cabin Crew,Crew & Passengers,Miscellaneous,Beverage / Food Spill on PAX (Clothes stained)
+EC-f233db7376,Cabin Crew,Crew & Passengers,Miscellaneous,Cabin Condition
+EC-9535583768,Cabin Crew,Crew & Passengers,Miscellaneous,Galleyübergabe
+EC-a1806fb48d,Cabin Crew,Crew & Passengers,Miscellaneous,Miscellaneous
+EC-fd9db887cd,Cabin Crew,Crew & Passengers,Oxygen / Wenoll / POC / CPAP,Failure load
+EC-97688959fb,Cabin Crew,Crew & Passengers,Oxygen / Wenoll / POC / CPAP,Miscellaneous
+EC-94d09b89f9,Cabin Crew,Crew & Passengers,Oxygen / Wenoll / POC / CPAP,Missing Technical or Medical Clearance
+EC-4e29510639,Cabin Crew,Crew & Passengers,PAD,Behavior
+EC-99865af16c,Cabin Crew,Crew & Passengers,PAD,Dress code
+EC-41c6bbbb37,Cabin Crew,Crew & Passengers,PAD,Miscellaneous
+EC-08c0d3cf05,Cabin Crew,Crew & Passengers,PAX Complaint,Delay
+EC-a7e43e1822,Cabin Crew,Crew & Passengers,PAX Complaint,Disappointment about EDW Info
+EC-2563a88480,Cabin Crew,Crew & Passengers,PAX Complaint,General
+EC-8dde22e25c,Cabin Crew,Crew & Passengers,PED / Lithium battery,VR-PED
+EC-7497d8fd80,Cabin Crew,Crew & Passengers,PETC & service animal,PETC & service animal
+EC-20720c8cd4,Cabin Crew,Crew & Passengers,PRM,Handling ZRH/Outstation
+EC-0de53374ea,Cabin Crew,Crew & Passengers,PRM,Seating Issues
+EC-1538a1bb79,Cabin Crew,Crew & Passengers,PRM,WCHR/S/C / on board Wheelchair WCOB / Wheelchair
+EC-ee98606045,Cabin Crew,Crew & Passengers,Seat issues,Comfort
+EC-f7872ca47b,Cabin Crew,Crew & Passengers,Seat issues,Distribution of vacant jump seat on flight deck and cabin
+EC-fede3955ec,Cabin Crew,Crew & Passengers,Seat issues,Double seatings
+EC-cd070c9219,Cabin Crew,Crew & Passengers,Seat issues,Downgradings
+EC-c2ea752827,Cabin Crew,Crew & Passengers,Seat issues,Overbooking
+EC-74fad409dd,Cabin Crew,Crew & Passengers,Seat issues,Seat Reservation
+EC-bfd53dcc40,Cabin Crew,Crew & Passengers,Seat issues,Upgradings C-Class
+EC-6a6ca52dc5,Cabin Crew,Crew & Passengers,Seat issues,Upgradings Y-Max Class
+EC-e8756239de,Cabin Crew,Crew & Passengers,Stretcher (STCR),Stretcher (STCR)
+EC-0feb7714ba,Cabin Crew,Crew & Passengers,Unaccompanied Minors (UM),Unaccompanied Minors (UM)
+EC-879e1a3cb3,Cabin Crew,Crew & Passengers,Uniform / Crewbags,Uniform / Crewbags
+EC-07017a28e7,Cabin Crew,Ground OPS,Aircraft Access,Slippery Stair
+EC-46ef87ee49,Cabin Crew,Ground OPS,Crew Control,Miscellaneous
+EC-e5c08e4f61,Cabin Crew,Ground OPS,"Crew luggage (lost / damaged, late delivery)","Crew luggage (lost / damaged, late delivery)"
+EC-03131524ea,Cabin Crew,Ground OPS,Crewhotel,Checkin/Checkout Procedures
+EC-513bcc9b0b,Cabin Crew,Ground OPS,Crewhotel,Cleanliness
+EC-17248243b8,Cabin Crew,Ground OPS,Crewhotel,Defects (Electro)
+EC-ba402ca6a9,Cabin Crew,Ground OPS,Crewhotel,Emergency Exits
+EC-4679b0236b,Cabin Crew,Ground OPS,Crewhotel,Gastro
+EC-277d520c22,Cabin Crew,Ground OPS,Crewhotel,Insect
+EC-c422cd30ac,Cabin Crew,Ground OPS,Crewhotel,Location / Area
+EC-aef88fc068,Cabin Crew,Ground OPS,Crewhotel,Miscellaneous
+EC-9180f55fca,Cabin Crew,Ground OPS,Crewhotel,Noise
+EC-f19269bd50,Cabin Crew,Ground OPS,Crewhotel,Positive Feedback
+EC-4e6609c755,Cabin Crew,Ground OPS,Crewhotel,Safety / Security
+EC-e257f614d5,Cabin Crew,Ground OPS,Crewhotel,Wake-up call
+EC-05281b2a90,Cabin Crew,Ground OPS,Groundhandling,Animals (PETC/AVIH)
+EC-7aa693a956,Cabin Crew,Ground OPS,Groundhandling,Boarding
+EC-f03a0299bc,Cabin Crew,Ground OPS,Groundhandling,Carry-on Baggage / Cabin Baggage
+EC-82044919ed,Cabin Crew,Ground OPS,Groundhandling,Check-in & Gate Handling outstations
+EC-eb561168f5,Cabin Crew,Ground OPS,Groundhandling,Check-in & Gate Handling ZRH/GVA
+EC-9b5d38e88c,Cabin Crew,Ground OPS,Groundhandling,Cleaning (ISS) ZRH
+EC-f3d0f9ced2,Cabin Crew,Ground OPS,Groundhandling,Cleaning Outstations
+EC-7f19af9a8f,Cabin Crew,Ground OPS,Groundhandling,Fuelling Service Performance
+EC-d29197ec69,Cabin Crew,Ground OPS,Groundhandling,Fuelling Service Restrictions
+EC-0920367f9c,Cabin Crew,Ground OPS,Groundhandling,Lounge Outstations
+EC-6e65a645da,Cabin Crew,Ground OPS,Groundhandling,Lounge ZRH
+EC-f3e3e3ec88,Cabin Crew,Ground OPS,Groundhandling,PAX List
+EC-bfba3f0968,Cabin Crew,Ground OPS,Groundhandling,Potable Water Bad smell
+EC-f8749c7e08,Cabin Crew,Ground OPS,Groundhandling,Potable Water Service performance
+EC-4deedaac14,Cabin Crew,Ground OPS,Groundhandling,Potable Water Soiled
+EC-f9f5e4c7ff,Cabin Crew,Ground OPS,Groundhandling,PRM Service
+EC-745b81a63c,Cabin Crew,Ground OPS,Groundhandling,Ramp & Baggage Handling Outstations
+EC-1e704a9816,Cabin Crew,Ground OPS,Groundhandling,Ramp & Baggage Handling ZRH/GVA
+EC-c40191a2c3,Cabin Crew,Ground OPS,Groundhandling,Transfer
+EC-c08faf0508,Cabin Crew,Ground OPS,Groundhandling,Waste Water Service performance
+EC-a21dabb8cb,Cabin Crew,Ground OPS,Human Trafficking,Human Trafficking
+EC-e02114d92f,Cabin Crew,Ground OPS,INAD,INAD
+EC-d31a8f5219,Cabin Crew,Ground OPS,Lost & Found,Lost & Found
+EC-301bc9bc1b,Cabin Crew,Ground OPS,Miscellaneous,Miscellaneous
+EC-db22703e72,Cabin Crew,Ground OPS,PAX List,PAX List
+EC-ab37425d4b,Cabin Crew,Ground OPS,PED / Lithium battery,Unauthorized device in carry-on baggage
+EC-da607422ab,Cabin Crew,Ground OPS,Transfer,Driver
+EC-8056cbd41e,Cabin Crew,Ground OPS,Transfer,Luggage stowage
+EC-4921af6af8,Cabin Crew,Ground OPS,Transfer,Miscellaneous
+EC-307219e21f,Cabin Crew,Ground OPS,Transfer,Pickup/Transfer Time
+EC-113f8bf193,Cabin Crew,Ground OPS,Transfer,Punctuality
+EC-24dfe9fb72,Cabin Crew,Ground OPS,Transfer,Vehicle condition
+EC-8b0a0824ed,Cabin Crew,Medical,"Crew member incapacitation after check-in, before flight (ZRH)",Burn
+EC-54a5f54423,Cabin Crew,Medical,"Crew member incapacitation after check-in, before flight (ZRH)",Circulatory (-collapse)
+EC-68937254ad,Cabin Crew,Medical,"Crew member incapacitation after check-in, before flight (ZRH)","Gastro intestinal problems (diarrhoea, vomiting)"
+EC-e88f058d26,Cabin Crew,Medical,"Crew member incapacitation after check-in, before flight (ZRH)",Heart
+EC-1e00b11d69,Cabin Crew,Medical,"Crew member incapacitation after check-in, before flight (ZRH)",Influenza
+EC-fb8a90f40e,Cabin Crew,Medical,"Crew member incapacitation after check-in, before flight (ZRH)",Injury
+EC-213939e683,Cabin Crew,Medical,"Crew member incapacitation after check-in, before flight (ZRH)",Other
+EC-b98c8b85ce,Cabin Crew,Medical,"Crew member incapacitation after check-in, before flight (ZRH)",Pain
+EC-c08e1c9d57,Cabin Crew,Medical,Crew member incapacitation entire flight,Burn #
+EC-a1c437dc11,Cabin Crew,Medical,Crew member incapacitation entire flight,Circulatory (-collapse) #
+EC-5e3b641d4a,Cabin Crew,Medical,Crew member incapacitation entire flight,"Gastro intestinal problems (diarrhoea, vomiting) #"
+EC-df7cbe555e,Cabin Crew,Medical,Crew member incapacitation entire flight,Heart #
+EC-3ba7fae844,Cabin Crew,Medical,Crew member incapacitation entire flight,Influenza #
+EC-c6e9804f8f,Cabin Crew,Medical,Crew member incapacitation entire flight,Injury #
+EC-7859468feb,Cabin Crew,Medical,Crew member incapacitation entire flight,Other #
+EC-a425fbd963,Cabin Crew,Medical,Crew member incapacitation entire flight,Pain #
+EC-e76d8354f6,Cabin Crew,Medical,Crew member incapacitation part of flight,Burn #
+EC-93d59dad56,Cabin Crew,Medical,Crew member incapacitation part of flight,Circulatory (-collapse) #
+EC-2b31daf0d2,Cabin Crew,Medical,Crew member incapacitation part of flight,"Gastro intestinal problems (diarrhoea, vomiting) #"
+EC-b927b24156,Cabin Crew,Medical,Crew member incapacitation part of flight,Heart #
+EC-c30fec9a4e,Cabin Crew,Medical,Crew member incapacitation part of flight,Influenza #
+EC-c401fd03fe,Cabin Crew,Medical,Crew member incapacitation part of flight,Injury #
+EC-2a8e0169e2,Cabin Crew,Medical,Crew member incapacitation part of flight,Injury due to turbulence #
+EC-6c01bba66d,Cabin Crew,Medical,Crew member incapacitation part of flight,Other #
+EC-131dfac8d8,Cabin Crew,Medical,Crew member incapacitation part of flight,Pain #
+EC-5d45f06f19,Cabin Crew,Medical,Crew member inflight / not incapacitated,Burn
+EC-3690e56b71,Cabin Crew,Medical,Crew member inflight / not incapacitated,Circulatory (-collapse)
+EC-63831bae4a,Cabin Crew,Medical,Crew member inflight / not incapacitated,"Gastro intestinal problems (diarrhoea, vomiting)"
+EC-af7c5bb138,Cabin Crew,Medical,Crew member inflight / not incapacitated,Heart
+EC-9b63e1d218,Cabin Crew,Medical,Crew member inflight / not incapacitated,Influenza
+EC-361458d82f,Cabin Crew,Medical,Crew member inflight / not incapacitated,Injury
+EC-14ad7b99f0,Cabin Crew,Medical,Crew member inflight / not incapacitated,Injury due to turbulence
+EC-161492e4a6,Cabin Crew,Medical,Crew member inflight / not incapacitated,Other
+EC-39546b668f,Cabin Crew,Medical,Crew member inflight / not incapacitated,Pain
+EC-cbf58f0270,Cabin Crew,Medical,Crew member layover,Burn
+EC-892ac7dcc4,Cabin Crew,Medical,Crew member layover,Circulatory (-collapse)
+EC-05cbceb6f1,Cabin Crew,Medical,Crew member layover,"Gastro intestinal problems (diarrhoea, vomiting)"
+EC-12ed1b05a2,Cabin Crew,Medical,Crew member layover,Heart
+EC-aa6a569048,Cabin Crew,Medical,Crew member layover,Influenza
+EC-5baec00b96,Cabin Crew,Medical,Crew member layover,Injury
+EC-597ed38be1,Cabin Crew,Medical,Crew member layover,Other
+EC-caa96accd6,Cabin Crew,Medical,Crew member layover,Pain
+EC-bf59b715db,Cabin Crew,Medical,Crew member post inbound flight,Burn
+EC-8252650290,Cabin Crew,Medical,Crew member post inbound flight,Circulatory (-collapse)
+EC-a718b23c7b,Cabin Crew,Medical,Crew member post inbound flight,"Gastro intestinal problems (diarrhoea, vomiting)"
+EC-929c09b2c4,Cabin Crew,Medical,Crew member post inbound flight,Heart
+EC-442c485f72,Cabin Crew,Medical,Crew member post inbound flight,Influenza
+EC-9116f7f157,Cabin Crew,Medical,Crew member post inbound flight,Injury
+EC-9855105745,Cabin Crew,Medical,Crew member post inbound flight,Other
+EC-9158947860,Cabin Crew,Medical,Crew member post inbound flight,Pain
+EC-3a7a245634,Cabin Crew,Medical,Passenger,Allergy
+EC-f490c39b22,Cabin Crew,Medical,Passenger,Asthma/Breathing problems
+EC-438cc51114,Cabin Crew,Medical,Passenger,Burn
+EC-cc074b8ed8,Cabin Crew,Medical,Passenger,Circulatory (-collapse)
+EC-44e26f0410,Cabin Crew,Medical,Passenger,Diabetes
+EC-cddbfb05ca,Cabin Crew,Medical,Passenger,"Gastro intestinal problems (diarrhoea, vomiting)"
+EC-fecdf45489,Cabin Crew,Medical,Passenger,Heart
+EC-545346f4da,Cabin Crew,Medical,Passenger,Injury
+EC-9e53a82021,Cabin Crew,Medical,Passenger,Injury due to turbulence
+EC-3ca25fc328,Cabin Crew,Medical,Passenger,Miscellaneous pain
+EC-23de6c1631,Cabin Crew,Medical,Passenger,Other
+EC-b8314c1f73,Cabin Crew,Medical,Passenger,"Poisoning (Alcohol, Drugs)"
+EC-daa782ef84,Cabin Crew,Medical,Passenger,Pregnancy
+EC-efc4d3dcd8,Cabin Crew,Medical,Passenger,Psychic/Fear of flying/Hyperventilation
+EC-9a94a2e022,Cabin Crew,Medical,Passenger,Seizure/Epilepsy
+EC-df2d3ce3fb,Cabin Crew,Medical,Passenger,Stroke (Schlaganfall)
+EC-21ce259566,Cabin Crew,Medical,Passenger,Thrombose
+EC-f8c23ee020,Cabin Crew,Contemporary issue,Cabin Operations,Issue 1
+EC-b8f6eae4d4,Cabin Crew,Contemporary issue,Cabin Operations,Issue 2
+EC-df01206a25,Cabin Crew,Contemporary issue,Cabin Operations,Issue 3
+EC-2ef50345ce,Cabin Crew,Contemporary issue,Inflight Sales,Issue 1
+EC-894756445b,Cabin Crew,Contemporary issue,Inflight Sales,Issue 2
+EC-dd9a9ae8b8,Cabin Crew,Contemporary issue,Inflight Sales,Issue 3
+EC-d581fe2e95,Cabin Crew,Contemporary issue,Inflight Services,Issue 1
+EC-3b6e239d87,Cabin Crew,Contemporary issue,Inflight Services,Issue 2
+EC-beade70bad,Cabin Crew,Contemporary issue,Inflight Services,Issue 3
+EC-2616ddb725,Cabin Crew,Contemporary issue,Product & Service Development,Issue 1
+EC-fac59d2d54,Cabin Crew,Contemporary issue,Product & Service Development,Issue 2
+EC-1258298092,Cabin Crew,Contemporary issue,Product & Service Development,Issue 3
+EC-aa23f821f1,Cabin Crew,"Catering, Service, Equipment",Beverages,Baileys
+EC-fad7813f2f,Cabin Crew,"Catering, Service, Equipment",Beverages,Beer
+EC-d0ddddac02,Cabin Crew,"Catering, Service, Equipment",Beverages,Coffee
+EC-fd0f83a01d,Cabin Crew,"Catering, Service, Equipment",Beverages,Cognac
+EC-5027a7b999,Cabin Crew,"Catering, Service, Equipment",Beverages,Grappa
+EC-61132a997f,Cabin Crew,"Catering, Service, Equipment",Beverages,Juice
+EC-42bafa9e49,Cabin Crew,"Catering, Service, Equipment",Beverages,Milk
+EC-06342601b9,Cabin Crew,"Catering, Service, Equipment",Beverages,Miniatures
+EC-2845047db8,Cabin Crew,"Catering, Service, Equipment",Beverages,Others
+EC-208750a1ee,Cabin Crew,"Catering, Service, Equipment",Beverages,Signature Drink
+EC-07dd893230,Cabin Crew,"Catering, Service, Equipment",Beverages,Soft Drinks
+EC-cd6544e2c4,Cabin Crew,"Catering, Service, Equipment",Beverages,Tea
+EC-a090fa5427,Cabin Crew,"Catering, Service, Equipment",Beverages,Water
+EC-5fa59086a0,Cabin Crew,"Catering, Service, Equipment",Beverages,Wine
+EC-9cc7189512,Cabin Crew,"Catering, Service, Equipment",Catering Handling,Catering Handling
+EC-9f11c91f3d,Cabin Crew,"Catering, Service, Equipment",Catering Handling,Flight Checker
+EC-eeb5de2a42,Cabin Crew,"Catering, Service, Equipment",Catering Handling,Others
+EC-0ec10b2e5f,Cabin Crew,"Catering, Service, Equipment",Comfort Items & Toiletries,Amenity Kit Inbound
+EC-4f4fd7b3d2,Cabin Crew,"Catering, Service, Equipment",Comfort Items & Toiletries,Amenity Kit Outbound
+EC-e5c137eeee,Cabin Crew,"Catering, Service, Equipment",Comfort Items & Toiletries,Baby Basket
+EC-91b9ea9d9e,Cabin Crew,"Catering, Service, Equipment",Comfort Items & Toiletries,Blanket
+EC-7425ce88f5,Cabin Crew,"Catering, Service, Equipment",Comfort Items & Toiletries,Children Toys
+EC-2e267326b2,Cabin Crew,"Catering, Service, Equipment",Comfort Items & Toiletries,Children's Bag
+EC-5c5e0b383c,Cabin Crew,"Catering, Service, Equipment",Comfort Items & Toiletries,Dental Set
+EC-4ad141e0a5,Cabin Crew,"Catering, Service, Equipment",Comfort Items & Toiletries,Ear Plugs
+EC-e91e00df1f,Cabin Crew,"Catering, Service, Equipment",Comfort Items & Toiletries,Eye Mask
+EC-63f32d2ead,Cabin Crew,"Catering, Service, Equipment",Comfort Items & Toiletries,Hand Lotion
+EC-ac54e5567f,Cabin Crew,"Catering, Service, Equipment",Comfort Items & Toiletries,Headphones
+EC-9114a81792,Cabin Crew,"Catering, Service, Equipment",Comfort Items & Toiletries,Headphones Adaptor
+EC-6188c6efb7,Cabin Crew,"Catering, Service, Equipment",Comfort Items & Toiletries,Headrest Cover
+EC-2dedb9a848,Cabin Crew,"Catering, Service, Equipment",Comfort Items & Toiletries,Hot Towel
+EC-09feffe892,Cabin Crew,"Catering, Service, Equipment",Comfort Items & Toiletries,Kleenex
+EC-965aba3a8a,Cabin Crew,"Catering, Service, Equipment",Comfort Items & Toiletries,Others
+EC-1635f1d2a7,Cabin Crew,"Catering, Service, Equipment",Comfort Items & Toiletries,Paper Towels
+EC-98f8a7fc3b,Cabin Crew,"Catering, Service, Equipment",Comfort Items & Toiletries,Pillow
+EC-340aa5aa04,Cabin Crew,"Catering, Service, Equipment",Comfort Items & Toiletries,Pillow Cover
+EC-5e0673aecb,Cabin Crew,"Catering, Service, Equipment",Comfort Items & Toiletries,Refreshment Towel
+EC-7b4eed4c03,Cabin Crew,"Catering, Service, Equipment",Comfort Items & Toiletries,Soap
+EC-d56403d4f7,Cabin Crew,"Catering, Service, Equipment",Comfort Items & Toiletries,Steriwipes
+EC-5a9ea20ec1,Cabin Crew,"Catering, Service, Equipment",Comfort Items & Toiletries,Toilet Paper
+EC-3d69ff12a7,Cabin Crew,"Catering, Service, Equipment",Food,Apéro
+EC-0e243f7f5a,Cabin Crew,"Catering, Service, Equipment",Food,Biberli
+EC-f99c13c831,Cabin Crew,"Catering, Service, Equipment",Food,Bread
+EC-97bcc4ce75,Cabin Crew,"Catering, Service, Equipment",Food,Breakfast
+EC-1f1c1f6c78,Cabin Crew,"Catering, Service, Equipment",Food,Cheese
+EC-85ccc69328,Cabin Crew,"Catering, Service, Equipment",Food,Cold Meal
+EC-bb09c0b0a7,Cabin Crew,"Catering, Service, Equipment",Food,Crew Drawer Fresh
+EC-f0c423ac4b,Cabin Crew,"Catering, Service, Equipment",Food,Crew Drawer Longlife
+EC-ce7c2d9ad9,Cabin Crew,"Catering, Service, Equipment",Food,Crew Meal
+EC-a72c663969,Cabin Crew,"Catering, Service, Equipment",Food,Dessert
+EC-15632b919c,Cabin Crew,"Catering, Service, Equipment",Food,Hot Item
+EC-6885d97bd9,Cabin Crew,"Catering, Service, Equipment",Food,Hot Meal
+EC-045b7caa55,Cabin Crew,"Catering, Service, Equipment",Food,Hot Snack
+EC-830ade6c95,Cabin Crew,"Catering, Service, Equipment",Food,Ice Cream
+EC-c82b17012f,Cabin Crew,"Catering, Service, Equipment",Food,In-Between-Service
+EC-7f85a383ef,Cabin Crew,"Catering, Service, Equipment",Food,Longlife Snack LLS
+EC-a3759b8dfb,Cabin Crew,"Catering, Service, Equipment",Food,Others
+EC-67d8da2c6d,Cabin Crew,"Catering, Service, Equipment",Food,Praline
+EC-0320b0d7ec,Cabin Crew,"Catering, Service, Equipment",Food,Salad
+EC-8b9945b09b,Cabin Crew,"Catering, Service, Equipment",Food,Sandwich
+EC-32a0ac6916,Cabin Crew,"Catering, Service, Equipment",Food,SPML
+EC-4f03ee1092,Cabin Crew,"Catering, Service, Equipment",Food,Starter
+EC-915c8319df,Cabin Crew,"Catering, Service, Equipment",Forms,Aircraft Handover List
+EC-61a147a02a,Cabin Crew,"Catering, Service, Equipment",Forms,Catering Forms
+EC-81f0931d24,Cabin Crew,"Catering, Service, Equipment",Forms,Contact Card
+EC-8cde46e6ed,Cabin Crew,"Catering, Service, Equipment",Forms,Customs Declaration / Landing Cards
+EC-cf16eb81ac,Cabin Crew,"Catering, Service, Equipment",Forms,Feedback Flyer
+EC-da215d255f,Cabin Crew,"Catering, Service, Equipment",Forms,Others
+EC-207aedbc13,Cabin Crew,"Catering, Service, Equipment",Forms,Passenger Survey
+EC-4c833c7dcf,Cabin Crew,"Catering, Service, Equipment",Forms,Seating Plan
+EC-ab39ac0769,Cabin Crew,"Catering, Service, Equipment",Forms,Store List
+EC-4a7dfe1a82,Cabin Crew,"Catering, Service, Equipment",General Feedback,Crew
+EC-26e341be3a,Cabin Crew,"Catering, Service, Equipment",General Feedback,PAX
+EC-66490055b8,Cabin Crew,"Catering, Service, Equipment",Inop Catering & Service Items,Drawer
+EC-0b047f1f0c,Cabin Crew,"Catering, Service, Equipment",Inop Catering & Service Items,Others
+EC-3c8d37012d,Cabin Crew,"Catering, Service, Equipment",Inop Catering & Service Items,Trolley Brake
+EC-f64b08ceb2,Cabin Crew,"Catering, Service, Equipment",Loading Equipment,Drawer
+EC-c142835b4d,Cabin Crew,"Catering, Service, Equipment",Loading Equipment,Glass Rack
+EC-156c4e9e54,Cabin Crew,"Catering, Service, Equipment",Loading Equipment,Others
+EC-6580cafe20,Cabin Crew,"Catering, Service, Equipment",Loading Equipment,Oven
+EC-215e6e9974,Cabin Crew,"Catering, Service, Equipment",Loading Equipment,Oven Shelf
+EC-540c5286a6,Cabin Crew,"Catering, Service, Equipment",Loading Equipment,Seals
+EC-a5a32dbfbb,Cabin Crew,"Catering, Service, Equipment",Loading Equipment,Standard Unit
+EC-fec5fd6136,Cabin Crew,"Catering, Service, Equipment",Loading Equipment,Styrofoam Box
+EC-f453cd9fe6,Cabin Crew,"Catering, Service, Equipment",Loading Equipment,Table Top
+EC-88cfdd3967,Cabin Crew,"Catering, Service, Equipment",Loading Equipment,Trash Compactor Box
+EC-c47f54ec35,Cabin Crew,"Catering, Service, Equipment",Loading Equipment,Tray Fullsize
+EC-97f2160133,Cabin Crew,"Catering, Service, Equipment",Loading Equipment,Tray Halfsize
+EC-fda8fb50aa,Cabin Crew,"Catering, Service, Equipment",Loading Equipment,Trolley Fullsize
+EC-abb82e7d7e,Cabin Crew,"Catering, Service, Equipment",Loading Equipment,Trolley Halfsize
+EC-23903f8d51,Cabin Crew,"Catering, Service, Equipment",Loading Equipment,Trolley-Lock
+EC-f5166636e6,Cabin Crew,"Catering, Service, Equipment",Loading Equipment,Waste Trolley
+EC-5a5da33d6a,Cabin Crew,"Catering, Service, Equipment",Missing Meals / Meal Orders,Missing regular Meals
+EC-fac3115a22,Cabin Crew,"Catering, Service, Equipment",Missing Meals / Meal Orders,Missing SPMLs
+EC-6c629d4663,Cabin Crew,"Catering, Service, Equipment",Missing Meals / Meal Orders,SPML Order for next Flight
+EC-572cd6e6ae,Cabin Crew,"Catering, Service, Equipment",Seat Pocket Equipment,Air Sickness Bag
+EC-abc0cfbe6c,Cabin Crew,"Catering, Service, Equipment",Seat Pocket Equipment,EDW Magazine
+EC-0a4c847b8f,Cabin Crew,"Catering, Service, Equipment",Seat Pocket Equipment,Inflight Shopping Catalogue
+EC-0bf41cac4b,Cabin Crew,"Catering, Service, Equipment",Seat Pocket Equipment,Others
+EC-93d8451a75,Cabin Crew,"Catering, Service, Equipment",Service & Standard Items,Assugrin
+EC-3f00009bcc,Cabin Crew,"Catering, Service, Equipment",Service & Standard Items,Bread Basket
+EC-6e1b66ea24,Cabin Crew,"Catering, Service, Equipment",Service & Standard Items,Butter
+EC-85ae89fa8b,Cabin Crew,"Catering, Service, Equipment",Service & Standard Items,Coaster
+EC-7e746bc09b,Cabin Crew,"Catering, Service, Equipment",Service & Standard Items,Coffee Creamer
+EC-5d510932fc,Cabin Crew,"Catering, Service, Equipment",Service & Standard Items,Coffee Pot
+EC-5b722daa84,Cabin Crew,"Catering, Service, Equipment",Service & Standard Items,Corkscrew
+EC-215eef144c,Cabin Crew,"Catering, Service, Equipment",Service & Standard Items,Creamer/Milk Pot
+EC-e7d4651002,Cabin Crew,"Catering, Service, Equipment",Service & Standard Items,Cup Holder
+EC-6151443c7a,Cabin Crew,"Catering, Service, Equipment",Service & Standard Items,Dry Ice
+EC-d79195bd6d,Cabin Crew,"Catering, Service, Equipment",Service & Standard Items,Galley Laundry
+EC-e31c3813b4,Cabin Crew,"Catering, Service, Equipment",Service & Standard Items,Honey
+EC-43d8fcf72e,Cabin Crew,"Catering, Service, Equipment",Service & Standard Items,Ice Bucket
+EC-05cd720b89,Cabin Crew,"Catering, Service, Equipment",Service & Standard Items,Jam
+EC-3e0d032fd9,Cabin Crew,"Catering, Service, Equipment",Service & Standard Items,Lemon Slices
+EC-1030cc99ef,Cabin Crew,"Catering, Service, Equipment",Service & Standard Items,Menu Card
+EC-d4914ac131,Cabin Crew,"Catering, Service, Equipment",Service & Standard Items,Napkin Apero
+EC-1ae341e9b1,Cabin Crew,"Catering, Service, Equipment",Service & Standard Items,Napkin Linen
+EC-5d0d2b81a7,Cabin Crew,"Catering, Service, Equipment",Service & Standard Items,Napkin Paper
+EC-2704e508a1,Cabin Crew,"Catering, Service, Equipment",Service & Standard Items,Others
+EC-f4e36d7795,Cabin Crew,"Catering, Service, Equipment",Service & Standard Items,Pen
+EC-c4c0c579e7,Cabin Crew,"Catering, Service, Equipment",Service & Standard Items,Salad Sauce
+EC-11e66b97fd,Cabin Crew,"Catering, Service, Equipment",Service & Standard Items,Stirrer
+EC-9219a8a9b4,Cabin Crew,"Catering, Service, Equipment",Service & Standard Items,Tableware C-Cl.
+EC-5a2316cd7b,Cabin Crew,"Catering, Service, Equipment",Service & Standard Items,Tableware Y-Cl.
+EC-d7b7310ff0,Cabin Crew,"Catering, Service, Equipment",Service & Standard Items,Tea Pot
+EC-e38cd7a752,Cabin Crew,"Catering, Service, Equipment",Service & Standard Items,Tong for bread
+EC-07861fee06,Cabin Crew,"Catering, Service, Equipment",Service & Standard Items,Tong for ice and hot towels
+EC-12b7136e3a,Cabin Crew,"Catering, Service, Equipment",Service & Standard Items,Toothpick
+EC-47eddb418f,Cabin Crew,"Catering, Service, Equipment",Service & Standard Items,Twinpack Salt Pepper
+EC-4902f0dda9,Cabin Crew,"Catering, Service, Equipment",Service & Standard Items,Wet Ice
+EC-fe65935bc2,Cabin Crew,"Catering, Service, Equipment",Service Procedures & Crew Instructions,Allergen Sheet
+EC-fd1ad3b943,Cabin Crew,"Catering, Service, Equipment",Service Procedures & Crew Instructions,Limeflight
+EC-6c2c458d9c,Cabin Crew,"Catering, Service, Equipment",Service Procedures & Crew Instructions,Loading Positions
+EC-9e2c96b709,Cabin Crew,"Catering, Service, Equipment",Service Procedures & Crew Instructions,Meal Types
+EC-53a392e6e4,Cabin Crew,"Catering, Service, Equipment",Service Procedures & Crew Instructions,Menu Explanation
+EC-c7e3391e1e,Cabin Crew,"Catering, Service, Equipment",Service Procedures & Crew Instructions,Others
+EC-3f529aefa4,Cabin Crew,"Catering, Service, Equipment",Service Procedures & Crew Instructions,Service Adjustment Inflight
+EC-9afa28c15d,Cabin Crew,"Catering, Service, Equipment",Service Procedures & Crew Instructions,Service Guidelines
+EC-59e0ab40f0,Cabin Crew,"Catering, Service, Equipment",Service Procedures & Crew Instructions,Service Procedure
+EC-e418e96e55,Cabin Crew,"Catering, Service, Equipment",Service Procedures & Crew Instructions,Surprise Orders
+EC-fb19f87fe7,Cabin Crew,"Catering, Service, Equipment",Surprise & Compensation,Others
+EC-ff38345465,Cabin Crew,"Catering, Service, Equipment",Surprise & Compensation,Voucher distributed
+EC-4b88a7bbe1,Cabin Crew,"Catering, Service, Equipment",Sustainability,Breadwaste Reporting (A340)
+EC-73df6d096d,Cabin Crew,"Catering, Service, Equipment",Sustainability,Breadwaste Reporting (A350)
+EC-51ce5017e9,Cabin Crew,"Catering, Service, Equipment",Sustainability,Others
+EC-c9a1c2eb7f,Cabin Crew,"Catering, Service, Equipment",Sustainability,Recycling Guide
+EC-cbc5a9ef26,Cabin Crew,"Catering, Service, Equipment",Wetlease for SWISS,Wetlease for SWISS
+EC-5eb3963dff,Cabin Crew,Sales on Board,"Buy on Board, Upgrades",Alcoholic Beverages
+EC-df79b7d024,Cabin Crew,Sales on Board,"Buy on Board, Upgrades",Others
+EC-92b6d0f994,Cabin Crew,Sales on Board,"Buy on Board, Upgrades",Upgrading Prices
+EC-4080e299e6,Cabin Crew,Sales on Board,Crew Issues,Crew Commission
+EC-31f99fd2dd,Cabin Crew,Sales on Board,Equipment,Others
+EC-c75c7d3210,Cabin Crew,Sales on Board,Equipment,Pliers (Zangen)
+EC-568699a443,Cabin Crew,Sales on Board,Equipment,Trolley / vPOS Compartment
+EC-7b472d900b,Cabin Crew,Sales on Board,Feedback,No Sales on Board possible
+EC-87014e6e03,Cabin Crew,Sales on Board,Feedback,Others
+EC-754b5f4f99,Cabin Crew,Sales on Board,Feedback,PAX
+EC-70c62505e9,Cabin Crew,Sales on Board,Home Delivery,Merchandise
+EC-686fd2f7c1,Cabin Crew,Sales on Board,Home Delivery,Other Articles
+EC-2a62777ac7,Cabin Crew,Sales on Board,Home Delivery,Trolley
+EC-a8a198b5fb,Cabin Crew,Sales on Board,Home Delivery,Wine
+EC-b0dfd9087c,Cabin Crew,Sales on Board,Miscellaneous,Others
+EC-7487b09bab,Cabin Crew,Sales on Board,Miscellaneous,Special Sales
+EC-eef049de50,Cabin Crew,Sales on Board,Pre-Order,Pre-Order
+EC-8b7fe7f2d3,Cabin Crew,Sales on Board,Range and Magazine,Input Crew
+EC-98f982e529,Cabin Crew,Sales on Board,Range and Magazine,Magazine Issues
+EC-c4067bd1b3,Cabin Crew,Sales on Board,Range and Magazine,Missed Sales
+EC-500cdc0ae8,Cabin Crew,Sales on Board,Range and Magazine,Others
+EC-4d4afd9b5e,Cabin Crew,Sales on Board,Range and Magazine,Out of Stock
+EC-ca7de94e81,Cabin Crew,Sales on Board,Seal / Lock,Others
+EC-546907cd6c,Cabin Crew,Sales on Board,Seal / Lock,Seals
+EC-30bbb6b280,Cabin Crew,Sales on Board,Seal / Lock,Trolley not locked
+EC-20b17586b2,Cabin Crew,Sales on Board,Seal / Lock,Trolley not sealed
+EC-061d2c1f25,Cabin Crew,Sales on Board,"vPOS, Printer, Sales Report",Others
+EC-bd9f425460,Cabin Crew,Sales on Board,"vPOS, Printer, Sales Report",Printer inop / not connecting
+EC-c0c5019bd5,Cabin Crew,Sales on Board,"vPOS, Printer, Sales Report",Problems with Credit Card Payment
+EC-d8f76f6c55,Cabin Crew,Sales on Board,"vPOS, Printer, Sales Report",Sales Report not printed
+EC-7c10617394,Cabin Crew,Sales on Board,"vPOS, Printer, Sales Report",vPOS inop / partly inop
+EC-e8205b0e2e,Cabin Crew,Sales on Board,"vPOS, Printer, Sales Report",Wrong Pricing
+EC-89cb13fe43,Cabin Crew,Survey,Survey,Survey
+EC-d2bee2833e,Cabin Crew,Training,Courses,C-Class
+EC-f583924a17,Cabin Crew,Training,Courses,EFCC
+EC-ef73bf1c4a,Cabin Crew,Training,Courses,Initial
+EC-79bc8d9449,Cabin Crew,Training,Courses,LH-OPS
+EC-1e5ec71496,Cabin Crew,Training,Courses,SC
+EC-773b78432c,Cabin Crew,Training,Introduction,Cabin Crew
+EC-02f52f3b0c,Cabin Crew,Training,Introduction,Senior Cabin Crew
+EC-6c9b9b2d59,Cabin Crew,Training,Line Check,Line Check
+EC-78149e957c,Cabin Crew,Training,RGC,Day 1
+EC-a608cf9e4d,Cabin Crew,Training,RGC,Day 2
+EC-c88161e044,Cabin Crew,Safety,Confidential Cabin,Confidential Cabin
+EC-9f1d63cebf,Cabin Crew,Service Provider,Information Security,System failure
+EC-f584cfe627,Cabin Crew,CCED,Flypad App,Crew
+EC-355e82d830,Cabin Crew,CCED,Flypad App,FAD List
+EC-2195b726d1,Cabin Crew,CCED,Flypad App,Flight
+EC-93dc7e1bf9,Cabin Crew,CCED,Flypad App,Guest
+EC-74422a8821,Cabin Crew,CCED,Flypad App,Layover
+EC-e611f84dfb,Cabin Crew,CCED,Flypad App,Meal
+EC-bc6374e24f,Cabin Crew,CCED,Flypad App,MySkills
+EC-69021f67c4,Cabin Crew,CCED,Flypad App,Notes
+EC-a73e89fb06,Cabin Crew,CCED,Flypad App,Payload
+EC-2e128d3733,Cabin Crew,CCED,Flypad App,Schedule
+EC-3c8b708d16,Cabin Crew,CCED,Flypad App,Seatmap
+EC-e3824a80c1,Cabin Crew,CCED,Flypad App,SSI
+EC-d25004b692,Cabin Crew,CCED,Flypad App,Sync issue
+EC-7b04fed665,Cabin Crew,CCED,Flypad App,TOI
+EC-0b0dfe8708,Cabin Crew,CCED,Hardware,Spare CCED
+EC-b559d40a7e,Cabin Crew,CCED,Pegma,App not available inflight
+EC-23591556fa,Cabin Crew,CCED,Pegma,Content appearance
+EC-8c3eea7190,Cabin Crew,CCED,Pegma,Data not available
+EC-dcfe5befdc,Cabin Crew,CCED,Pegma,Miscellaneous
+EC-e79a36916f,Cabin Crew,CCED,Pegma,Performance
+EC-2ff0a947c5,Cabin Crew,CCED,Pegma,Sync issue
+EC-d2f8b178d0,Cabin Crew,CCED,Pegma,U/S inflight not resetable
+EC-d00ea4c3a3,Cabin Crew,CCED,Pegma,U/S resetable
+EC-8b3ec0d259,Cabin Crew,CCED,SafetyManager365,Miscellaneous
+EC-d16d44affa,Cabin Crew,CCED,SafetyManager365,Performance
+EC-45901dfdbc,Cabin Crew,CCED,SafetyManager365,Sync issue
+EC-3460ac7e5f,Cabin Crew,CCED,SafetyManager365,U/S not resetable
+EC-c99f4f3b34,Ground Operations,Flight Operations,ACARS,Datalink u/s
+EC-4697baa16a,Ground Operations,Flight Operations,ACARS,Fuel MSG error MSG or could not be sent
+EC-d72837e6bc,Ground Operations,Flight Operations,ACARS,Fuel MSG not received by ground ops
+EC-611a38f05d,Ground Operations,Flight Operations,Communication,PBCS non adherence
+EC-261d54ec19,Ground Operations,Flight Operations,Dangerous goods incident,Dangerous goods incident #
+EC-34f8b4c59b,Ground Operations,Flight Operations,Delay,Delay
+EC-9404d7f5e5,Ground Operations,Flight Operations,Documentation,ALPM
+EC-42e53e4284,Ground Operations,Flight Operations,Documentation,Bomb Search Checklist
+EC-3c052efb27,Ground Operations,Flight Operations,Documentation,CCI / Airport Briefing Tool
+EC-daeb3ef47a,Ground Operations,Flight Operations,Documentation,Cockpit Inventarliste
+EC-98f3438ce6,Ground Operations,Flight Operations,Documentation,CSPM
+EC-873a24bccd,Ground Operations,Flight Operations,Documentation,CTM
+EC-92352abb21,Ground Operations,Flight Operations,Documentation,DAM
+EC-ae38ab7e61,Ground Operations,Flight Operations,Documentation,DG QRG
+EC-c2360ea65a,Ground Operations,Flight Operations,Documentation,EFB PPM
+EC-6013f9b29c,Ground Operations,Flight Operations,Documentation,EFB PPM Appendix
+EC-599b14c3c6,Ground Operations,Flight Operations,Documentation,FCOM
+EC-a4a9c12184,Ground Operations,Flight Operations,Documentation,FCTM
+EC-bd783655f3,Ground Operations,Flight Operations,Documentation,FOSI
+EC-01797a03be,Ground Operations,Flight Operations,Documentation,FOTI
+EC-91d0a7e60a,Ground Operations,Flight Operations,Documentation,FS+ Documentation
+EC-776da32e5e,Ground Operations,Flight Operations,Documentation,Layover
+EC-40108c11a3,Ground Operations,Flight Operations,Documentation,LIDO
+EC-2bdd2616e0,Ground Operations,Flight Operations,Documentation,LSPM
+EC-5a47f2dd69,Ground Operations,Flight Operations,Documentation,MEL
+EC-38481c9e5a,Ground Operations,Flight Operations,Documentation,Memo
+EC-97af8f2cd6,Ground Operations,Flight Operations,Documentation,Normal Checklist
+EC-6511d84fae,Ground Operations,Flight Operations,Documentation,NOTAM
+EC-11f7b66c4c,Ground Operations,Flight Operations,Documentation,OM A
+EC-5f6d48d7d6,Ground Operations,Flight Operations,Documentation,OM A Appendix
+EC-1c7aa40cf4,Ground Operations,Flight Operations,Documentation,OM B
+EC-cf5416ca52,Ground Operations,Flight Operations,Documentation,OM B Appendix
+EC-5b6399d214,Ground Operations,Flight Operations,Documentation,OM C
+EC-54354fa8e4,Ground Operations,Flight Operations,Documentation,OM C Appendix
+EC-ec44d09bde,Ground Operations,Flight Operations,Documentation,OM D
+EC-29fcf6d422,Ground Operations,Flight Operations,Documentation,Other
+EC-b107ddb790,Ground Operations,Flight Operations,Documentation,Planned Emergency Preparation / Evacuation Checklist
+EC-f363ec7e90,Ground Operations,Flight Operations,Documentation,QRH
+EC-4c09b41a95,Ground Operations,Flight Operations,Documentation,SOP
+EC-7ba6aeb5fe,Ground Operations,Flight Operations,Documentation,SSI
+EC-6ed7aa4e87,Ground Operations,Flight Operations,Documentation,Technical Training Manual Pilot Preflight Check
+EC-ccbdd2d3b2,Ground Operations,Flight Operations,Documentation,Uniformreglement
+EC-69f78619d8,Ground Operations,Flight Operations,"FAM Chapter 6,7,9 or 10 (OM A related)","FAM Chapter 6,7,9 or 10 (OM A related)"
+EC-e342782e38,Ground Operations,Flight Operations,FAM General,FAM General
+EC-73e04d173d,Ground Operations,Flight Operations,Flightplanning,Call Sign
+EC-5a7395e15e,Ground Operations,Flight Operations,Flightplanning,Crew Briefing
+EC-cfffd5e1ad,Ground Operations,Flight Operations,Flightplanning,eFM
+EC-b790384a17,Ground Operations,Flight Operations,Flightplanning,Flightplanning
+EC-6864ee0e21,Ground Operations,Flight Operations,Flightplanning,FPM
+EC-9d494d8029,Ground Operations,Flight Operations,Flightplanning,Intranet / SMS
+EC-6e77b6b0d3,Ground Operations,Flight Operations,Flightplanning,Miscellaneous
+EC-21337f82ea,Ground Operations,Flight Operations,Flightplanning,OFP / Documentation
+EC-ceea19d30e,Ground Operations,Flight Operations,Forms (PLC passenger location cards / EU261 Passagierrecht Formular),Forms (PLC passenger location cards / EU261 Passagierrecht Formular)
+EC-c67ef36ff3,Ground Operations,Flight Operations,Inadvertent activation of Emergency Locator Transmitter (ELT),Inadvertent automatic activation of ELT
+EC-0c4e95e621,Ground Operations,Flight Operations,Inadvertent activation of Emergency Locator Transmitter (ELT),Inadvertent manual activation of ELT
+EC-06923a1161,Ground Operations,Flight Operations,Information Security,Abnormal behaviour #
+EC-a63e4a7559,Ground Operations,Flight Operations,Information Security,ACARS hacking #
+EC-c826c72b38,Ground Operations,Flight Operations,Information Security,Compromised user account
+EC-4d2e57f8d6,Ground Operations,Flight Operations,Information Security,CPDCL hacking #
+EC-0692974d30,Ground Operations,Flight Operations,Information Security,Data breach #
+EC-caac41af18,Ground Operations,Flight Operations,Information Security,Distributed-Denial-of-Service (DDoS) #
+EC-1dc019b070,Ground Operations,Flight Operations,Information Security,Failed security controls
+EC-6b7448dccf,Ground Operations,Flight Operations,Information Security,FMS tampering #
+EC-d543b88301,Ground Operations,Flight Operations,Information Security,In-Flight Entertainment System (IFE) breach #
+EC-7074ed5f5c,Ground Operations,Flight Operations,Information Security,Insider Threat
+EC-ae763d67ec,Ground Operations,Flight Operations,Information Security,Loss or theft of device
+EC-9426d86afe,Ground Operations,Flight Operations,Information Security,Maintenance System Compromise #
+EC-9dfa298336,Ground Operations,Flight Operations,Information Security,Malware infection #
+EC-606d3a60f3,Ground Operations,Flight Operations,Information Security,Misconfiguration/Human Error
+EC-ebcb7c2531,Ground Operations,Flight Operations,Information Security,Phishing attack
+EC-03d291f36e,Ground Operations,Flight Operations,Information Security,Policy violations
+EC-766ecfcfde,Ground Operations,Flight Operations,Information Security,Remote Hijacking #
+EC-d34ba6afb1,Ground Operations,Flight Operations,Information Security,Social engineering
+EC-2000650c58,Ground Operations,Flight Operations,Information Security,Supply Chain Attacks #
+EC-3b526f6eda,Ground Operations,Flight Operations,Information Security,Unauthorized access
+EC-3a37febaab,Ground Operations,Flight Operations,Information Security,Unlawful modification
+EC-8299927fc0,Ground Operations,Flight Operations,Information Security,Vulnerabilities
+EC-41b7aa2152,Ground Operations,Flight Operations,Miscellaneous,Miscellaneous
+EC-9515669069,Ground Operations,Flight Operations,Missing items,Head Count
+EC-04e47617b9,Ground Operations,Flight Operations,Out of stock items,Baggage labels
+EC-0b529d4007,Ground Operations,Flight Operations,Out of stock items,Delivery at aircraft labels
+EC-b5a9239901,Ground Operations,Flight Operations,Out of stock items,EU261 Passagierrecht Formular
+EC-f758445c4f,Ground Operations,Flight Operations,Out of stock items,PLC passenger location cards
+EC-1b7496eaa5,Ground Operations,Flight Operations,Queries about Procedures,Emergency Prodedures
+EC-3605dbb46f,Ground Operations,Flight Operations,Queries about Procedures,Standard Operating Procedures
+EC-ba9408d5ac,Ground Operations,Flight Operations,ZRH Slot Violation,Arrival earlier than STA -15min
+EC-055094e638,Ground Operations,Technical,Miscellaneous,Miscellaneous
+EC-790bbf8da9,Ground Operations,Environment and Meteo,General weather condition on ground,General weather condition on ground
+EC-7c06541269,Ground Operations,Environment and Meteo,Miscellaneous,Miscellaneous
+EC-a055857386,Ground Operations,Security,Access Control,Access rules not accepted/Unauthorized aircraft access
+EC-6967e62022,Ground Operations,Security,Access Control,No/Not-valid identification card
+EC-232b82ba8c,Ground Operations,Security,Aircraft Protection,Aircraft not secured
+EC-0286fc29ba,Ground Operations,Security,Airport Security,Infrastructure
+EC-919917e7a2,Ground Operations,Security,Bomb threat,Bomb threat on ground #
+EC-fd10283876,Ground Operations,Security,Criminal Acts,Illegal substance (drugs)
+EC-4a0a99cc14,Ground Operations,Security,DEPO,DEPA Inadequate/Missing Procedures or Documentation
+EC-ea2ad09286,Ground Operations,Security,DEPO,DEPA offloaded
+EC-c86b504797,Ground Operations,Security,DEPO,DEPU Inadequate/Missing Procedures or Documentation
+EC-aa4c3985fa,Ground Operations,Security,DEPO,DEPU offloaded
+EC-8be78d76ef,Ground Operations,Security,DEPO,DEPU pick-up
+EC-b1e4e51d55,Ground Operations,Security,Hold Baggage Reconciliation,Guest Count / Head Count
+EC-65b373c3b6,Ground Operations,Security,Hold Baggage Reconciliation,No-show or offloaded passenger bag not off-loaded
+EC-9fd895f5f5,Ground Operations,Security,Inspection,Security Inspection Non-US
+EC-909497ead4,Ground Operations,Security,Inspection,Security Inspection USA
+EC-fba2ad908c,Ground Operations,Security,Internal aircraft protection test,Failed
+EC-d37e6a76c0,Ground Operations,Security,Internal aircraft protection test,Passed
+EC-5c3e3b4415,Ground Operations,Security,Internal Security Search Test,Test
+EC-5d9077a8ec,Ground Operations,Security,Passenger and Cabin Baggage Screening,Prohobited Articles / Screening Deficiencies
+EC-98430daeb8,Ground Operations,Security,Security breaches ground handling / airports,Badge not valid/not readable
+EC-252d725731,Ground Operations,Security,Security breaches ground handling / airports,Pax left via bridge stairs
+EC-1804c91127,Ground Operations,Security,Security Search,Deficient aircraft security search
+EC-bcaef9d565,Ground Operations,Security,Security Search,ISS
+EC-c66133c960,Ground Operations,Security,Security Search,Operational Issue
+EC-3f518e2431,Ground Operations,Security,Security Search,Prohibited object found
+EC-b20a5d7e44,Ground Operations,Security,Security Search,Suspicious object found
+EC-bc1b473463,Ground Operations,Security,Security Search,TSA Search
+EC-3eef7fc086,Ground Operations,Security,Staff and Crew Sreening,Prohobited Articles / Screening Deficiencies
+EC-f23f7e55ce,Ground Operations,Security,Tigers,Procedures & Documentation
+EC-4a4ff98570,Ground Operations,Security,Tigers,Uniform and Behaviour
+EC-46631a9721,Ground Operations,Security,Tigers/Flying Foxes,GenDec Issues
+EC-3494ce1885,Ground Operations,Security,Tigers/Flying Foxes,Seating/Ticket Issues
+EC-665d04118d,Ground Operations,Security,Unauthorized weapons,"Undeclared firearms, ammunition, explosives or weapons discovered in cabin"
+EC-596addea66,Ground Operations,Security,Unauthorized weapons,"Undeclared firearms, ammunition, explosives or weapons discovered in hold"
+EC-5597379912,Ground Operations,Security,Unruly Passenger,Unruly Category 1
+EC-7c35611a7b,Ground Operations,Security,Unruly Passenger,Unruly Category 2 PDR #
+EC-2909071586,Ground Operations,Security,Unruly Passenger,Unruly Category 3 PDR #
+EC-f7b91cd2e6,Ground Operations,Security,Unruly Passenger,Unruly Offload before DEP
+EC-c371f4895a,Ground Operations,Security,Weapons,Handling
+EC-4a255a8e5e,Ground Operations,Crew & Passengers,CHFR,CHFR
+EC-188a47f989,Ground Operations,Crew & Passengers,Miscellaneous,Miscellaneous
+EC-906f46409e,Ground Operations,Ground OPS,Cargo,Cargo
+EC-c0505f3c69,Ground Operations,Ground OPS,Epidemic,Covid-19
+EC-ebadb7c407,Ground Operations,Ground OPS,Fatigue Report,Fatigue Report
+EC-bbee7b8d8d,Ground Operations,Ground OPS,Flightplanning,ATC Missmatch
+EC-d11f06cc99,Ground Operations,Ground OPS,Flightplanning,Decompression procedure
+EC-95381a2b6e,Ground Operations,Ground OPS,Flightplanning,ETOPS
+EC-91a67f0465,Ground Operations,Ground OPS,Flightplanning,Inadequate/incorrect use of Standard Operation Procedure (SOP)
+EC-a5c9ce4850,Ground Operations,Ground OPS,Flightplanning,Overflight Security / Safety Restriction
+EC-d59c8d7b3a,Ground Operations,Ground OPS,Flightplanning,Space Weather
+EC-214e254aa2,Ground Operations,Ground OPS,Foreign object damage,Foreign object damage #
+EC-1046fed7c9,Ground Operations,Ground OPS,Ground collision,Ground collision #
+EC-a869f285f4,Ground Operations,Ground OPS,Ground damage,Ground damage
+EC-dd8164ff3e,Ground Operations,Ground OPS,Ground damage,Ground damage detected
+EC-51bfeb9f8d,Ground Operations,Ground OPS,Ground damage,Ground damage unreported
+EC-0a7b6ebe42,Ground Operations,Ground OPS,Groundhandling,Animals (PETC/AVIH)
+EC-4494a5b683,Ground Operations,Ground OPS,Groundhandling,Boarding
+EC-103a8545b8,Ground Operations,Ground OPS,Groundhandling,Carry-on Baggage
+EC-30af136278,Ground Operations,Ground OPS,Groundhandling,Carry-on Baggage / Cabin Baggage
+EC-862c001254,Ground Operations,Ground OPS,Groundhandling,Check-in & Gate Handling outstations
+EC-6b0b403e7b,Ground Operations,Ground OPS,Groundhandling,Check-in & Gate Handling ZRH/GVA
+EC-dc9f22c516,Ground Operations,Ground OPS,Groundhandling,Cleaning (ISS) ZRH
+EC-b2ce5f3771,Ground Operations,Ground OPS,Groundhandling,Cleaning Outstations
+EC-63ecd8744a,Ground Operations,Ground OPS,Groundhandling,Foreign Object Debris
+EC-7801b9eef6,Ground Operations,Ground OPS,Groundhandling,Fuel leakage resulting in fire hazard #
+EC-ffa22274af,Ground Operations,Ground OPS,Groundhandling,Fuel Leaking/spillage #
+EC-ad2f1cf604,Ground Operations,Ground OPS,Groundhandling,Fuelling Service Performance
+EC-0ba97b09d2,Ground Operations,Ground OPS,Groundhandling,Fuelling Service Restrictions
+EC-767fa9ec5a,Ground Operations,Ground OPS,Groundhandling,Groundhandling / Check-In foreign station
+EC-20b0de8fdb,Ground Operations,Ground OPS,Groundhandling,Groundhandling / Check-In ZRH / GVA
+EC-262ce7dd04,Ground Operations,Ground OPS,Groundhandling,Lounge Outstations
+EC-3a85f74aa6,Ground Operations,Ground OPS,Groundhandling,Lounge ZRH
+EC-f77dc7716d,Ground Operations,Ground OPS,Groundhandling,Miscellaneous
+EC-482dcb5e58,Ground Operations,Ground OPS,Groundhandling,Parking Stand
+EC-132a34075b,Ground Operations,Ground OPS,Groundhandling,PAX List
+EC-cd4b39389d,Ground Operations,Ground OPS,Groundhandling,Potable Water Service performance
+EC-4594a737f2,Ground Operations,Ground OPS,Groundhandling,PRM Service
+EC-e58db8ba28,Ground Operations,Ground OPS,Groundhandling,Pushback/Towing
+EC-cfb1da7160,Ground Operations,Ground OPS,Groundhandling,Ramp & Baggage Handling Outstations
+EC-ecad094b52,Ground Operations,Ground OPS,Groundhandling,Ramp & Baggage Handling ZRH/GVA
+EC-a3ffa1344b,Ground Operations,Ground OPS,Groundhandling,Transfer
+EC-18666b402e,Ground Operations,Ground OPS,Groundhandling,Waste Water Service performance
+EC-88b36eeaf6,Ground Operations,Ground OPS,INAD,INAD
+EC-7f3e1eeba0,Ground Operations,Ground OPS,Inspection,Lounge
+EC-f3afeb87e1,Ground Operations,Ground OPS,Inspection,Outstation
+EC-8a39990bf6,Ground Operations,Ground OPS,Inspection,ZRH
+EC-59aaed0b64,Ground Operations,Ground OPS,Lost & Found,Lost & Found
+EC-56c2d287df,Ground Operations,Ground OPS,Miscellaneous,Miscellaneous
+EC-4ad0d6925b,Ground Operations,Ground OPS,Operations Control,ATC Slot
+EC-0ae39bca91,Ground Operations,Ground OPS,Operations Control,Communication
+EC-4a272c16d3,Ground Operations,Ground OPS,Operations Control,Flight Monitoring
+EC-1106ada27b,Ground Operations,Ground OPS,Operations Control,Miscellaneous
+EC-6cb3e98c17,Ground Operations,Ground OPS,Operations Control,Operations Control
+EC-1afd5f5301,Ground Operations,Ground OPS,PED / Lithium battery,Unauthorized device in carry-on baggage
+EC-2452f89702,Ground Operations,Ground OPS,PED / Lithium battery,Unauthorized device in checked baggage
+EC-cf4393077e,Ground Operations,Ground OPS,Station,Station
+EC-6b2a48c074,Ground Operations,Ground OPS,Weight & Balance,DOM/DOI Differences on Loadsheet
+EC-0f56026581,Ground Operations,Ground OPS,Weight & Balance,Ground Stability #
+EC-7dade03695,Ground Operations,Ground OPS,Weight & Balance,Miscellaneous
+EC-2051d4571e,Ground Operations,Ground OPS,Weight & Balance,Wrong Loadsheet #
+EC-bc04600ca0,Ground Operations,Ground OPS,Weight & Balance,Wrong/Inadequate Loading #
+EC-50d0c93d2a,Ground Operations,Safety,Confidential Ground OPS,Confidential Ground OPS
+EC-8422957b44,Maintenance,Flight Operations,Incorrect configuration setting,Incorrect configuration setting #
+EC-06d47493cd,Maintenance,Flight Operations,Miscellaneous,Miscellaneous
+EC-45e9bc2383,Maintenance,Technical,Aircraft systems,Fire and/or Explosion #
+EC-d2028f453c,Maintenance,Technical,Aircraft systems,Flight control problem #
+EC-adfc64eab4,Maintenance,Technical,Aircraft systems,Fuel leakage resulting in fire hazard #
+EC-1199ab990e,Maintenance,Technical,Aircraft systems,Loss of a major system #
+EC-fe57da78c0,Maintenance,Technical,Aircraft systems,Loss of redundancy of a major system #
+EC-b6b8c3827e,Maintenance,Technical,Aircraft systems,Major fuel system malfunctions #
+EC-11a05e513b,Maintenance,Technical,Aircraft systems,Major indication system malfunction #
+EC-c235a180ed,Maintenance,Technical,Aircraft systems,Smell / toxic or non-toxic fumes in Cargo Compartment #
+EC-dbfdeee377,Maintenance,Technical,Aircraft systems,Smell / toxic or non-toxic fumes in Cockpit/Galley/Cabin/Crewbunk #
+EC-31948ba1ac,Maintenance,Technical,Aircraft systems,Smoke in Cargo Compartment #
+EC-7cba63b926,Maintenance,Technical,Aircraft systems,Smoke in Cockpit/Galley/Cabin/Crewbunk #
+EC-314fd69510,Maintenance,Technical,Aircraft systems,Uncontrollable cabin pressure #
+EC-ae0bc455f3,Maintenance,Technical,Cabin,"Failure of an emergency system or equipment (e.g. door, slide, emergency lighting) #"
+EC-f891d708e9,Maintenance,Technical,Maintenance activities,Error Administrativ Maintenance
+EC-926ceb29c0,Maintenance,Technical,Maintenance activities,Error Base Maintenance
+EC-b92a9ea5ed,Maintenance,Technical,Maintenance activities,Error Line Maintenance abroad
+EC-4794257ddd,Maintenance,Technical,Maintenance activities,Error Line Maintenance ZRH
+EC-b9827b83f3,Maintenance,Technical,Power plant,Aircraft structural failure or engine disintegration #
+EC-98ac27eb4b,Maintenance,Technical,Power plant,Engine operation limitation exceedance #
+EC-88689ea76f,Maintenance,Technical,Power plant,"Failure or malfunction of any major part of an engine, powerplant, APU #"
+EC-d7827a8674,Maintenance,Technical,Power plant,"Flameout, in-flight shutdown of any engine or APU when operationally required (ETOPS, MEL) #"
+EC-5efb6d20a3,Maintenance,Technical,Power plant,Powerplant control malfunction #
+EC-23731e382e,Maintenance,Technical,Structure,Aircraft structural failure or engine disintegration #
+EC-6a104731ee,Maintenance,Environment and Meteo,Hail encountered resulting in damage to the aircraft,Hail encountered resulting in damage to the aircraft #
+EC-bfc4d99f76,Maintenance,Environment and Meteo,Lightning strike,Lightning strike #
+EC-0f71081de2,Maintenance,Environment and Meteo,Wildlife strike (incl. birdstrike),Wildlife strike (incl. birdstrike) #
+EC-c2c0a89f38,Maintenance,Security,Access Control,Access rules not accepted/Unauthorized aircraft access
+EC-ec3ca13a6c,Maintenance,Security,Aircraft Protection,Aircraft not secured
+EC-ce0192c283,Maintenance,Security,Discovery of stowaway,Discovery of stowaway #
+EC-8615aa1e51,Maintenance,Security,Security breaches ground handling / airports,Badge not valid/not readable
+EC-b7025460d3,Maintenance,Ground OPS,Foreign object damage,Foreign object damage #
+EC-70f99206c4,Maintenance,Ground OPS,Miscellaneous,Miscellaneous
+EC-f4363c0c1c,Maintenance,Administrative,Occurrences,Related to Part 145 requirements #
+EC-41cc6c28e0,Maintenance,Administrative,Occurrences,Related to Part M requirements #
+EC-e5ba046c40,Maintenance,Maintenance,CHFR,CHFR
+EC-5f94a48220,Maintenance,Safety,Confidential Line Maintenance abroad,Confidential Line Maintenance abroad
+EC-a22298f42c,Maintenance,Safety,Confidential Maintenance,Confidential Maintenance
+EC-e68b6a39f7,Others,Crew & Passengers,CHFR,CHFR
+EC-2d811bed88,Others,Crew & Passengers,Miscellaneous,Miscellaneous
+EC-1ddcbcf778,Others,Ground OPS,Miscellaneous,Miscellaneous
+EC-21412ad4f1,Others,Flight Safety,Cabin Safety,Cabin Safety
+EC-47ad48c911,Others,Documentation,Documentation,Crew Office Manual
+EC-d67a128ba6,Others,Documentation,Documentation,GOM
+EC-25cb526a6c,Others,Documentation,Documentation,LSI
+EC-e39c4ea559,Others,Documentation,Documentation,LSI-Dispatch
+EC-dfff0337b9,Others,Documentation,Documentation,OMM
+EC-35a9d20c43,Others,Documentation,Documentation,Other
+EC-5cc0d97312,Others,Documentation,Documentation,PM
+EC-9476d73633,Others,Organisation,Deviation from Standard,Internal
+EC-71c1906f49,Others,Organisation,Deviation from Standard,Legal
+EC-f5860e891c,Others,Organisation,Deviation from Standard,Other
+EC-e33fe9b5b7,Others,SafetyManager365,Online System,CAA Reporting
+EC-ec78b1aaff,Others,SafetyManager365,Online System,Miscellaneous
+EC-1116c4ce27,Others,SafetyManager365,Online System,Performance
+EC-4b4165b878,Others,SafetyManager365,Online System,Server
+EC-6eb4fb11f7,Hazard Identification,Technical,Maintenance activities,Error Administrativ Maintenance
+EC-010caeca71,Hazard Identification,Technical,Maintenance activities,Error Base Maintenance
+EC-d3b1d4d347,Hazard Identification,Technical,Maintenance activities,Error Line Maintenance abroad
+EC-1ff80c7a24,Hazard Identification,Technical,Maintenance activities,Error Line Maintenance ZRH
+EC-20843fd3d7,Hazard Identification,Technical,Miscellaneous,Miscellaneous
+EC-0d6bafcd29,Hazard Identification,Organizational – Air Operation,"Documentation,Processes And Procedures","Documentation,Processes And Procedures"
+EC-4829b699b5,Hazard Identification,Organizational – Air Operation,Management,Management
+EC-a55f34ba0c,Hazard Identification,Organizational – Air Operation,Miscellaneous,Miscellaneous
+EC-ffe337dd1f,Hazard Identification,Organizational – Air Operation,Regulator,Regulator
+EC-2e749182e0,Hazard Identification,Organizational – Aerodrome,"Documentation,Processes And Procedures","Documentation,Processes And Procedures"
+EC-5e40befe89,Hazard Identification,Organizational – Aerodrome,Management,Management
+EC-b64f9d3196,Hazard Identification,Organizational – Aerodrome,Miscellaneous,Miscellaneous
+EC-507c0f10e0,Hazard Identification,Organizational – Aerodrome,Regulator,Regulator
+EC-955609dcb9,Hazard Identification,Organizational – Air Traffic Control,"Documentation,Processes And Procedures","Documentation,Processes And Procedures"
+EC-84b3927f4d,Hazard Identification,Organizational – Air Traffic Control,Management,Management
+EC-6af777b3cd,Hazard Identification,Organizational – Air Traffic Control,Miscellaneous,Miscellaneous
+EC-2992cc3f56,Hazard Identification,Organizational – Air Traffic Control,Regulator,Regulator
+EC-95d020d5e3,Hazard Identification,Organizational – Maintenance,"Documentation,Processes And Procedures","Documentation,Processes And Procedures"
+EC-8575a3e87a,Hazard Identification,Organizational – Maintenance,Management,Management
+EC-bb33320ee4,Hazard Identification,Organizational – Maintenance,Miscellaneous,Miscellaneous
+EC-477a9909be,Hazard Identification,Organizational – Maintenance,Regulator,Regulator
+EC-18061bb18a,Hazard Identification,Environmental – Weather Or Wildlife,Geography,Geography
+EC-9e52a7aa14,Hazard Identification,Environmental – Weather Or Wildlife,Miscellaneous,Miscellaneous
+EC-0e9b41e2b7,Hazard Identification,Environmental – Weather Or Wildlife,Weather/Natural Disasters,Weather/Natural Disasters
+EC-5049f3d0af,Hazard Identification,Environmental – Weather Or Wildlife,Wildlife,Wildlife
+EC-6a21399080,Hazard Identification,Human - Limitation Of The Human,Complacency,Complacency
+EC-417179fd07,Hazard Identification,Human - Limitation Of The Human,Distraction,Distraction
+EC-9d4edf81da,Hazard Identification,Human - Limitation Of The Human,Fatigue,Fatigue
+EC-b6143c387d,Hazard Identification,Human - Limitation Of The Human,Lack Of Assertiveness,Lack Of Assertiveness
+EC-8996f15580,Hazard Identification,Human - Limitation Of The Human,Lack Of Awareness,Lack Of Awareness
+EC-4cbc64f503,Hazard Identification,Human - Limitation Of The Human,Lack Of Communication,Lack Of Communication
+EC-cd33daa290,Hazard Identification,Human - Limitation Of The Human,Lack Of Knowledge,Lack Of Knowledge
+EC-2b9fbb33e4,Hazard Identification,Human - Limitation Of The Human,Lack Of Resources,Lack Of Resources
+EC-c55815efdb,Hazard Identification,Human - Limitation Of The Human,Lack Of Teamwork,Lack Of Teamwork
+EC-bb043fcc26,Hazard Identification,Human - Limitation Of The Human,Miscellaneous,Miscellaneous
+EC-7092554332,Hazard Identification,Human - Limitation Of The Human,Norms,Norms
+EC-3c9fd927f7,Hazard Identification,Human - Limitation Of The Human,Pressure,Pressure
+EC-a4ac12e88c,Hazard Identification,Human - Limitation Of The Human,Stress,Stress
+EC-a8bf198d22,Hazard Identification,Technical - Aerodrome,Action Of Individuals,Action Of Individuals
+EC-561225305b,Hazard Identification,Technical - Aerodrome,Airfield Apron Operation,Airfield Apron Operation
+EC-28f81e6ab8,Hazard Identification,Technical - Aerodrome,Airside Vehicle Operations,Airside Vehicle Operations
+EC-3b3bfd7db5,Hazard Identification,Technical - Aerodrome,Facilities,Facilities
+EC-e91c9e6f8c,Hazard Identification,Technical - Aerodrome,Miscellaneous,Miscellaneous
+EC-d03c649cf2,Hazard Identification,Technical - Aerodrome,Runway Condition,Runway Condition
+EC-c5a51f96a3,Hazard Identification,Technical - Aerodrome,Runway Operations,Runway Operations
+EC-5ebd38fbcc,Hazard Identification,Technical - Air Traffic Control,Airspace,Airspace
+EC-35eeedf952,Hazard Identification,Technical - Air Traffic Control,Communications,Communications
+EC-25bb764b5e,Hazard Identification,Technical - Air Traffic Control,Controller Actions,Controller Actions
+EC-9d058212fa,Hazard Identification,Technical - Air Traffic Control,Facilities,Facilities
+EC-31c07b1ad4,Hazard Identification,Technical - Air Traffic Control,Miscellaneous,Miscellaneous
+EC-a0a618131b,Hazard Identification,Technical - Air Traffic Control,Traffic Pattern,Traffic Pattern
+EC-faccba519b,Hazard Identification,Technical - Air Operation,Aircraft Loading,Aircraft Loading
+EC-c72a6d2d8a,Hazard Identification,Technical - Air Operation,Facilities,Facilities
+EC-0d4e5b1d7d,Hazard Identification,Technical - Air Operation,Flight Operation,Flight Operation
+EC-03376faab3,Hazard Identification,Technical - Air Operation,Miscellaneous,Miscellaneous
+EC-9b7784b7c6,Hazard Identification,Technical - Air Operation,Preflight Preparation,Preflight Preparation
+EC-41073331dc,Hazard Identification,Working Environment,Near accident,Cabin
+EC-a4f37e050e,Hazard Identification,Working Environment,Near accident,Circle
+EC-63308f3d74,Hazard Identification,Working Environment,Near accident,Cockpit
+EC-8efc74f90d,Hazard Identification,Working Environment,Near accident,Ground staff
+EC-24ad5f2d13,Hazard Identification,Working Environment,Near accident,Hotel
+EC-1e9f52e8ab,Hazard Identification,Working Environment,Near accident,Operation Center
+EC-74763cbafc,Hazard Identification,Working Environment,Near accident,Tarmac
+EC-ab5c28d22f,Hazard Identification,Working Environment,Near accident,Transfer
+EC-7e9d14881f,Hazard Identification,Working Environment,Risk of injury,Cabin
+EC-50bf1c4b5a,Hazard Identification,Working Environment,Risk of injury,Circle
+EC-47d6b00c7e,Hazard Identification,Working Environment,Risk of injury,Cockpit
+EC-2776d59acf,Hazard Identification,Working Environment,Risk of injury,Ground staff
+EC-a4d67d0219,Hazard Identification,Working Environment,Risk of injury,Hotel
+EC-d2cad056ff,Hazard Identification,Working Environment,Risk of injury,Operation Center
+EC-3009400410,Hazard Identification,Working Environment,Risk of injury,Tarmac
+EC-61e7d6c0c4,Hazard Identification,Working Environment,Risk of injury,Transfer
+EC-e25fffc88d,Hazard Identification,Training,SafetyManager365,Admin Training
+EC-b1008394d6,Hazard Identification,Training,SafetyManager365,Reporting Training
+EC-19a8b8318f,FDM Internal,Ferry flight,FDM Info available,Crew informed by email
+EC-d9246f8feb,FDM Internal,Ferry flight,FDM Info available,Crew informed by other channel
+EC-a809d4cfc9,FDM Internal,Ferry flight,FDM Info available,No info to crew - only for statistic
+EC-14e26724a0,FDM Internal,Ferry flight,FDM Info available,Personal debriefing
+EC-ae58bb289c,FDM Internal,Ferry flight,Info by other channel received,Crew informed by email
+EC-bfe72fc8e1,FDM Internal,Ferry flight,Info by other channel received,Crew informed by other channel
+EC-b65ddd0951,FDM Internal,Ferry flight,Info by other channel received,No info to crew - only for statistic
+EC-c5b629ad8e,FDM Internal,Ferry flight,Info by other channel received,Personal debriefing
+EC-be3ed0c584,FDM Internal,Ferry flight,MOR available,Crew informed by email
+EC-84694eb9c5,FDM Internal,Ferry flight,MOR available,Crew informed by other channel
+EC-b528f12e73,FDM Internal,Ferry flight,MOR available,No info to crew - only for statistic
+EC-bc9a591452,FDM Internal,Ferry flight,MOR available,Personal debriefing
+EC-73d4dbf929,FDM Internal,Ferry flight,No Report available,Crew informed by email
+EC-777c5b533b,FDM Internal,Ferry flight,No Report available,Crew informed by other channel
+EC-a8e17d04c8,FDM Internal,Ferry flight,No Report available,No info to crew - only for statistic
+EC-1c5af788f1,FDM Internal,Ferry flight,No Report available,Personal debriefing
+EC-6d9a1374f9,FDM Internal,Flight training,FDM Info available,Crew informed by email
+EC-f9a067e694,FDM Internal,Flight training,FDM Info available,Crew informed by other channel
+EC-c0c5c79b1c,FDM Internal,Flight training,FDM Info available,No info to crew - only for statistic
+EC-cc23d4db15,FDM Internal,Flight training,FDM Info available,Personal debriefing
+EC-ee2f6ebf32,FDM Internal,Flight training,Info by other channel received,Crew informed by email
+EC-864a8cc0e1,FDM Internal,Flight training,Info by other channel received,Crew informed by other channel
+EC-b0f733c1bf,FDM Internal,Flight training,Info by other channel received,No info to crew - only for statistic
+EC-a080b8e83a,FDM Internal,Flight training,Info by other channel received,Personal debriefing
+EC-a17adff57d,FDM Internal,Flight training,MOR available,Crew informed by email
+EC-94fb36fcf2,FDM Internal,Flight training,MOR available,Crew informed by other channel
+EC-0a8b78ed9d,FDM Internal,Flight training,MOR available,No info to crew - only for statistic
+EC-4996837ee8,FDM Internal,Flight training,MOR available,Personal debriefing
+EC-895d295ce3,FDM Internal,Flight training,No Report available,Crew informed by email
+EC-da4637a876,FDM Internal,Flight training,No Report available,Crew informed by other channel
+EC-c64163fd15,FDM Internal,Flight training,No Report available,No info to crew - only for statistic
+EC-9ad369a32c,FDM Internal,Flight training,No Report available,Personal debriefing
+EC-b0321f1ad0,FDM Internal,LIFUS,FDM Info available,Crew informed by email
+EC-0ba57b0084,FDM Internal,LIFUS,FDM Info available,Crew informed by other channel
+EC-8ce293c27b,FDM Internal,LIFUS,FDM Info available,Crew informed via answer to SafetyManager365 report
+EC-37df569ae2,FDM Internal,LIFUS,FDM Info available,No info to crew - only for statistic
+EC-5729df1f3a,FDM Internal,LIFUS,FDM Info available,Personal debriefing
+EC-a79b17ab71,FDM Internal,LIFUS,Info by other channel received,Crew informed by email
+EC-17a13f3159,FDM Internal,LIFUS,Info by other channel received,Crew informed by other channel
+EC-47f5d6407a,FDM Internal,LIFUS,Info by other channel received,No info to crew - only for statistic
+EC-66f1c68b9b,FDM Internal,LIFUS,Info by other channel received,Personal debriefing
+EC-9f7e42a230,FDM Internal,LIFUS,MOR available,Crew informed by email
+EC-2d62b519f6,FDM Internal,LIFUS,MOR available,Crew informed by other channel
+EC-bf81f19443,FDM Internal,LIFUS,MOR available,Crew informed via answer to SafetyManager365 report
+EC-9c371ba176,FDM Internal,LIFUS,MOR available,No info to crew - only for statistic
+EC-c7c50f5969,FDM Internal,LIFUS,MOR available,Personal debriefing
+EC-bcdb71940a,FDM Internal,LIFUS,No Report available,Crew informed by email
+EC-98912341e5,FDM Internal,LIFUS,No Report available,Crew informed by other channel
+EC-2635202ccf,FDM Internal,LIFUS,No Report available,No info to crew - only for statistic
+EC-39c8fdc357,FDM Internal,LIFUS,No Report available,Personal debriefing
+EC-d76ca1501b,FDM Internal,Line flight,FDM Info available,Crew informed by email
+EC-bfbec3db38,FDM Internal,Line flight,FDM Info available,Crew informed by other channel
+EC-600c54d2e3,FDM Internal,Line flight,FDM Info available,Crew informed via answer to SafetyManager365 report
+EC-27c292d078,FDM Internal,Line flight,FDM Info available,No info to crew - only for statistic
+EC-4a7f0cef2b,FDM Internal,Line flight,FDM Info available,Personal debriefing
+EC-a9fdef0441,FDM Internal,Line flight,Info by other channel received,Crew informed by email
+EC-0ac88515f9,FDM Internal,Line flight,Info by other channel received,Crew informed by other channel
+EC-9788ac1afe,FDM Internal,Line flight,Info by other channel received,No info to crew - only for statistic
+EC-6ab4ab7645,FDM Internal,Line flight,Info by other channel received,Personal debriefing
+EC-d1eb4ba94d,FDM Internal,Line flight,MOR available,Crew informed by email
+EC-4cafa5859c,FDM Internal,Line flight,MOR available,Crew informed by other channel
+EC-3b2dc8cb2e,FDM Internal,Line flight,MOR available,Crew informed via answer to SafetyManager365 report
+EC-f3476588d5,FDM Internal,Line flight,MOR available,No info to crew - only for statistic
+EC-a4f4cd6fb9,FDM Internal,Line flight,MOR available,Personal debriefing
+EC-fd8b8b0ace,FDM Internal,Line flight,No Report available,Crew informed by email
+EC-99c77eb8c7,FDM Internal,Line flight,No Report available,Crew informed by other channel
+EC-cc98a2fd46,FDM Internal,Line flight,No Report available,No info to crew - only for statistic
+EC-5854b7c99e,FDM Internal,Line flight,No Report available,Personal debriefing
+EC-8756b45bef,FDM Internal,Test flight,FDM Info available,Crew informed by email
+EC-2ff93ca6ca,FDM Internal,Test flight,FDM Info available,Crew informed by other channel
+EC-515da97d56,FDM Internal,Test flight,FDM Info available,No info to crew - only for statistic
+EC-d6999c05b1,FDM Internal,Test flight,FDM Info available,Personal debriefing
+EC-57fbdf5364,FDM Internal,Test flight,Info by other channel received,Crew informed by email
+EC-22600b9f4c,FDM Internal,Test flight,Info by other channel received,Crew informed by other channel
+EC-fb068828b4,FDM Internal,Test flight,Info by other channel received,No info to crew - only for statistic
+EC-046a1fb57a,FDM Internal,Test flight,Info by other channel received,Personal debriefing
+EC-805494099a,FDM Internal,Test flight,MOR available,Crew informed by email
+EC-f4d1f62c05,FDM Internal,Test flight,MOR available,Crew informed by other channel
+EC-894c15fb2e,FDM Internal,Test flight,MOR available,No info to crew - only for statistic
+EC-f9983f9eca,FDM Internal,Test flight,MOR available,Personal debriefing
+EC-d0d1e9cd89,FDM Internal,Test flight,No Report available,Crew informed by email
+EC-35ac7083bf,FDM Internal,Test flight,No Report available,Crew informed by other channel
+EC-7524d225cc,FDM Internal,Test flight,No Report available,No info to crew - only for statistic
+EC-e409263519,FDM Internal,Test flight,No Report available,Personal debriefing
+EC-65bcad4254,Office,Medical,Gesundheit,Andere
+EC-29fbfa8132,Office,Medical,Gesundheit,Beleuchtungsqual.
+EC-41ca94b857,Office,Medical,Gesundheit,Handgelenk Problem
+EC-9ad3d3af02,Office,Medical,Gesundheit,Herzkreislaufproblem
+EC-a675acb5b3,Office,Medical,Gesundheit,Lärmbelästigung
+EC-c02d7f4567,Office,Medical,Gesundheit,Luftqualität
+EC-ceccf0fd1f,Office,Medical,Gesundheit,Nacken Problem
+EC-821e146648,Office,Medical,Gesundheit,Rücken Problem
+EC-bf51d88f40,Office,Medical,Gesundheit,Übermüdung
+EC-45c85393fd,Office,Medical,Verletzung,Andere
+EC-176cf412e3,Office,Medical,Verletzung,Anstossen-Schlagen
+EC-44af67c3a2,Office,Medical,Verletzung,Kopf gestossen
+EC-07ae638997,Office,Medical,Verletzung,Schneiden
+EC-37e122b988,Office,Medical,Verletzung,Stolpern
+EC-ea1939649d,Office,Medical,Verletzung,Verbrennen
+EC-98b32b1f7f,Office,Office,CHFR,CHFR
+EC-df212a8d64,Office,Safety,Confidential Office,Confidential Office
+EC-a2c8ae9a5e,Office,Planning,Licensing,EASA FTL Violation
+EC-68168e3158,Office,Planning,Licensing,Training License #
+EC-e6c0ce8e19,Office,Information Security,Information Security,Abnormal behaviour #
+EC-635d67e9b3,Office,Information Security,Information Security,Compromised user account
+EC-9e24c88bde,Office,Information Security,Information Security,Data breach #
+EC-68a56d2a12,Office,Information Security,Information Security,Distributed-Denial-of-Service (DDoS) #
+EC-ec3d40dcbd,Office,Information Security,Information Security,Failed security controls
+EC-3082318451,Office,Information Security,Information Security,Insider Threat
+EC-9c1573dc6a,Office,Information Security,Information Security,Loss or theft of device
+EC-862d441959,Office,Information Security,Information Security,Maintenance System Compromise #
+EC-73a62e0d2e,Office,Information Security,Information Security,Malware infection #
+EC-5e8ceef4ce,Office,Information Security,Information Security,Misconfiguration/Human Error
+EC-071aeafa34,Office,Information Security,Information Security,Phishing attack
+EC-7cadeb662e,Office,Information Security,Information Security,Policy violations
+EC-2b7d1376c6,Office,Information Security,Information Security,Remote Hijacking #
+EC-58e78633d3,Office,Information Security,Information Security,Social engineering
+EC-3d99d5b776,Office,Information Security,Information Security,Supply Chain Attacks #
+EC-7c4b8581e8,Office,Information Security,Information Security,Unauthorized access
+EC-3fc49d6e78,Office,Information Security,Information Security,Unlawful modification
+EC-3aff116eab,Office,Information Security,Information Security,Vulnerabilities
+EC-6580fbc42c,Office,Service Provider,Information Security,System failure
+EC-8dd15e521c,Survey,Flight Crew,Fueling Supervision ZRH,Fueling Supervision ZRH
+EC-24deca4e63,Survey,Flight Crew,Top of Descent,Top of Descent
+EC-463ab8656e,Survey,Cabin Crew,Top of Descent,Top of Descent
+EC-b61fb7c3ee,Survey,Office Member,Longhaul,Business
+EC-a60a867018,Survey,Office Member,Longhaul,Economy
+EC-93f1c85f04,Survey,Office Member,Longhaul,Economy Max
+EC-033254fea5,Survey,Office Member,Shorthaul,Business
+EC-ddbc9c9dcc,Survey,Office Member,Shorthaul,Economy
+EC-22041c2370,Monitoring System,Monitoring System,Information Security,Compromised user account
+EC-3a4f988343,Monitoring System,Monitoring System,Information Security,Malware infection #
+EC-e87c73c6b2,Monitoring System,Monitoring System,Information Security,Misconfiguration/Human Error
+EC-d0f1d1fde9,Monitoring System,Monitoring System,Information Security,Phishing attack
+EC-c329db7cde,Monitoring System,Monitoring System,Information Security,Suspicious network activity
+EC-43c113609a,Monitoring System,Monitoring System,Information Security,Threat Intel
+EC-56b8e49101,Monitoring System,Monitoring System,Information Security,Unauthorized access
+EC-c4ce35b58b,Monitoring System,Monitoring System,Information Security,Vulnerabilities
+EC-f2cd2e986b,Information Security,Information Security,Information Security,Abnormal behaviour #
+EC-5de97daad2,Information Security,Information Security,Information Security,Compromised user account
+EC-ab374c703a,Information Security,Information Security,Information Security,Data breach #
+EC-00163b0431,Information Security,Information Security,Information Security,Distributed-Denial-of-Service (DDoS) #
+EC-5a7622dd0e,Information Security,Information Security,Information Security,Failed security controls
+EC-3f7e00e775,Information Security,Information Security,Information Security,Insider Threat
+EC-b22b51ba1d,Information Security,Information Security,Information Security,Loss or theft of device
+EC-9ea06c290d,Information Security,Information Security,Information Security,Maintenance System Compromise #
+EC-a12081209a,Information Security,Information Security,Information Security,Malware infection #
+EC-e825b6ea04,Information Security,Information Security,Information Security,Misconfiguration/Human Error
+EC-0bc6cf612e,Information Security,Information Security,Information Security,Phishing attack
+EC-6b6ae788e0,Information Security,Information Security,Information Security,Policy violations
+EC-ea9c326611,Information Security,Information Security,Information Security,Remote Hijacking #
+EC-1ebfa4c1ae,Information Security,Information Security,Information Security,Social engineering
+EC-8971f3e785,Information Security,Information Security,Information Security,Supply Chain Attacks #
+EC-5564121d15,Information Security,Information Security,Information Security,Suspicious network activity
+EC-3e7e98b975,Information Security,Information Security,Information Security,System failure
+EC-3b661bc200,Information Security,Information Security,Information Security,Threat Intel
+EC-09a6af32c4,Information Security,Information Security,Information Security,Unauthorized access
+EC-4d945f67dc,Information Security,Information Security,Information Security,Unlawful modification
+EC-8fcba9645c,Information Security,Information Security,Information Security,Vulnerabilities
+EC-45d96c03ac,Hazard Verification,Document,Document,Audits & Inspection
+EC-2b84768f47,Hazard Verification,Document,Document,EASA-SIB
+EC-ddec84077c,Hazard Verification,Document,Document,FDM Trend
+EC-05dee868f5,Hazard Verification,Document,Document,IATA Issue Hub
+EC-49a9017698,Hazard Verification,Document,Document,Investigation recommendation
+EC-b4bc45d813,Hazard Verification,Document,Document,LHG SMC
+EC-71c0d9246e,Hazard Verification,Document,Document,Management Observation
+EC-36bf234f81,Hazard Verification,Document,Document,Occurrence Trend
+EC-ee916ac07d,Hazard Verification,Document,Document,Safety Survey
+EC-67fc141ee4,Hazard Verification,Document,Document,Training Feedback

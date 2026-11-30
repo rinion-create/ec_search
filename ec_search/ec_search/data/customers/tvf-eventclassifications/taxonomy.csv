@@ -1,0 +1,1709 @@
+node_key,Kind of Report,Area of Occurrence,Type of Occurrence,Event Classification
+EC-1392f9bf6a,Air Safety Report,Aircraft Technical Defect,ATA 21. Air Cond & Press,Air Conditioning Double System Failure
+EC-da66bf8c26,Air Safety Report,Aircraft Technical Defect,ATA 21. Air Cond & Press,Air Conditioning Noise/Vibration
+EC-2ea43ddee3,Air Safety Report,Aircraft Technical Defect,ATA 21. Air Cond & Press,Air Conditioning Overheat
+EC-36c35ce28e,Air Safety Report,Aircraft Technical Defect,ATA 21. Air Cond & Press,Auto Pressurisation
+EC-fc9ac34f86,Air Safety Report,Aircraft Technical Defect,ATA 21. Air Cond & Press,Cabin Altitude Control
+EC-79927d2404,Air Safety Report,Aircraft Technical Defect,ATA 21. Air Cond & Press,Equipment Cooling
+EC-f9aeebd970,Air Safety Report,Aircraft Technical Defect,ATA 21. Air Cond & Press,Outflow Valve
+EC-f8673e3401,Air Safety Report,Aircraft Technical Defect,ATA 21. Air Cond & Press,Pressurisation Control Erratic
+EC-8e73934389,Air Safety Report,Aircraft Technical Defect,ATA 21. Air Cond & Press,Recirculation Fan
+EC-7f8649a2bd,Air Safety Report,Aircraft Technical Defect,ATA 21. Air Cond & Press,Temperature Control
+EC-56bdfb3bd7,Air Safety Report,Aircraft Technical Defect,ATA 22. Autoflight,A/P or F/D Height Control
+EC-2f26898f66,Air Safety Report,Aircraft Technical Defect,ATA 22. Autoflight,A/P or F/D ILS Capture
+EC-5ba3d769f2,Air Safety Report,Aircraft Technical Defect,ATA 22. Autoflight,A/P or F/D Lateral Control
+EC-1ca6813c4f,Air Safety Report,Aircraft Technical Defect,ATA 22. Autoflight,A/P or F/D Mode Control Panel
+EC-ad2f76a1ae,Air Safety Report,Aircraft Technical Defect,ATA 22. Autoflight,A/P or F/D Pitch Up/Down
+EC-abbfc33349,Air Safety Report,Aircraft Technical Defect,ATA 22. Autoflight,A/P or F/D Roll Exceedance
+EC-975ebffb71,Air Safety Report,Aircraft Technical Defect,ATA 22. Autoflight,ADC/CADC
+EC-8f9fac5aa3,Air Safety Report,Aircraft Technical Defect,ATA 22. Autoflight,Autoland
+EC-860a7c5c86,Air Safety Report,Aircraft Technical Defect,ATA 22. Autoflight,Autostab System
+EC-2c2f04633c,Air Safety Report,Aircraft Technical Defect,ATA 22. Autoflight,Autothrottle/Autothrust
+EC-a6fcd617a1,Air Safety Report,Aircraft Technical Defect,ATA 22. Autoflight,Dutch Roll
+EC-7736dd52ee,Air Safety Report,Aircraft Technical Defect,ATA 22. Autoflight,False Autoland Warnings
+EC-132eb37b8d,Air Safety Report,Aircraft Technical Defect,ATA 22. Autoflight,False Autopilot Indications
+EC-ef1a8ab46f,Air Safety Report,Aircraft Technical Defect,ATA 22. Autoflight,Total Autopilot Failure
+EC-6a922fad7b,Air Safety Report,Aircraft Technical Defect,ATA 22. Autoflight,Unable to Disengage Autopilot
+EC-b9869cd237,Air Safety Report,Aircraft Technical Defect,ATA 22. Autoflight,Uncommand A/P Disconnect
+EC-0412fce996,Air Safety Report,Aircraft Technical Defect,ATA 22. Autoflight,Unselected Autoflight Commands
+EC-1599a73e84,Air Safety Report,Aircraft Technical Defect,ATA 23. Communication Systems,ACARS
+EC-b866098ae4,Air Safety Report,Aircraft Technical Defect,ATA 23. Communication Systems,Audio Integrating System
+EC-a7b3934c31,Air Safety Report,Aircraft Technical Defect,ATA 23. Communication Systems,Audio Select Panels
+EC-45dc833996,Air Safety Report,Aircraft Technical Defect,ATA 23. Communication Systems,Breakthrough/Crosstalk
+EC-38f2816a35,Air Safety Report,Aircraft Technical Defect,ATA 23. Communication Systems,Cockpit Voice Recorder
+EC-77ffe50ef3,Air Safety Report,Aircraft Technical Defect,ATA 23. Communication Systems,Flight Data Recorder
+EC-d4b8af1c55,Air Safety Report,Aircraft Technical Defect,ATA 23. Communication Systems,Flight Deck Volume Control
+EC-0703f6eb42,Air Safety Report,Aircraft Technical Defect,ATA 23. Communication Systems,Headsets/Microphones
+EC-42001dc508,Air Safety Report,Aircraft Technical Defect,ATA 23. Communication Systems,HF
+EC-c93d5a6001,Air Safety Report,Aircraft Technical Defect,ATA 23. Communication Systems,Interphone
+EC-4db48dbecc,Air Safety Report,Aircraft Technical Defect,ATA 23. Communication Systems,Loss of Comms
+EC-4cdb8e5c1a,Air Safety Report,Aircraft Technical Defect,ATA 23. Communication Systems,Multiple Radio Comms Failure
+EC-6def6f60da,Air Safety Report,Aircraft Technical Defect,ATA 23. Communication Systems,Passenger Address
+EC-947dc373d7,Air Safety Report,Aircraft Technical Defect,ATA 23. Communication Systems,Radio Comms Controller
+EC-84c17962a9,Air Safety Report,Aircraft Technical Defect,ATA 23. Communication Systems,Radio Interference
+EC-0ad27e16a6,Air Safety Report,Aircraft Technical Defect,ATA 23. Communication Systems,Radio PTT Switch
+EC-9faf8dbf38,Air Safety Report,Aircraft Technical Defect,ATA 23. Communication Systems,SATCOM
+EC-b8c570c6fb,Air Safety Report,Aircraft Technical Defect,ATA 23. Communication Systems,SELCAL
+EC-8a8b322fbf,Air Safety Report,Aircraft Technical Defect,ATA 23. Communication Systems,VHF
+EC-c80fd4950e,Air Safety Report,Aircraft Technical Defect,ATA 24. Electrics,Battery
+EC-04d5369ecd,Air Safety Report,Aircraft Technical Defect,ATA 24. Electrics,Circuit Breaker Tripped
+EC-7dea00a27c,Air Safety Report,Aircraft Technical Defect,ATA 24. Electrics,CSD/IDG
+EC-0468940b47,Air Safety Report,Aircraft Technical Defect,ATA 24. Electrics,Electrical Relay
+EC-d802dd1a1d,Air Safety Report,Aircraft Technical Defect,ATA 24. Electrics,Emergency/Standby Electrics
+EC-3013b0bc66,Air Safety Report,Aircraft Technical Defect,ATA 24. Electrics,Multiple Electrical Failures
+EC-d1c91b5970,Air Safety Report,Aircraft Technical Defect,ATA 24. Electrics,Multiple Generator Failure
+EC-89109d87f2,Air Safety Report,Aircraft Technical Defect,ATA 24. Electrics,Single Generator Failure
+EC-e9e558449e,Air Safety Report,Aircraft Technical Defect,ATA 24. Electrics,Total Electrical Failure
+EC-0b14bec718,Air Safety Report,Aircraft Technical Defect,ATA 24. Electrics,Wiring Damage
+EC-52ac2b51e0,Air Safety Report,Aircraft Technical Defect,ATA 26. Fire Protection/Detection,Fire Detection System - APU
+EC-f86d6d0a74,Air Safety Report,Aircraft Technical Defect,ATA 26. Fire Protection/Detection,Fire Detection System - Avionics Bay
+EC-dbf04e29f5,Air Safety Report,Aircraft Technical Defect,ATA 26. Fire Protection/Detection,Fire Detection System - Engine
+EC-7e36638963,Air Safety Report,Aircraft Technical Defect,ATA 26. Fire Protection/Detection,Fire Detection System - Hold
+EC-303b0856ce,Air Safety Report,Aircraft Technical Defect,ATA 26. Fire Protection/Detection,Fire Detection System - Toilet
+EC-443c2fe8da,Air Safety Report,Aircraft Technical Defect,ATA 26. Fire Protection/Detection,Fire Detection System - Wheel Well
+EC-09dfa4257b,Air Safety Report,Aircraft Technical Defect,ATA 26. Fire Protection/Detection,Fire False Warning - APU
+EC-87b562ad57,Air Safety Report,Aircraft Technical Defect,ATA 26. Fire Protection/Detection,Fire False Warning - Avionics Bay
+EC-65577e1672,Air Safety Report,Aircraft Technical Defect,ATA 26. Fire Protection/Detection,Fire False Warning - Engine
+EC-92b12b8399,Air Safety Report,Aircraft Technical Defect,ATA 26. Fire Protection/Detection,Fire False Warning - Hold
+EC-99bb554700,Air Safety Report,Aircraft Technical Defect,ATA 26. Fire Protection/Detection,Fire False Warning - Toilet
+EC-48877beca2,Air Safety Report,Aircraft Technical Defect,ATA 26. Fire Protection/Detection,Fire False Warning - Wheel Well
+EC-e259ed908f,Air Safety Report,Aircraft Technical Defect,ATA 26. Fire Protection/Detection,Fire Protection System - APU
+EC-5ccdc6afea,Air Safety Report,Aircraft Technical Defect,ATA 26. Fire Protection/Detection,Fire Protection System - Engine
+EC-b57637e5d5,Air Safety Report,Aircraft Technical Defect,ATA 26. Fire Protection/Detection,Fire Protection System - Hold
+EC-25b31cbf2e,Air Safety Report,Aircraft Technical Defect,ATA 26. Fire Protection/Detection,Fire Protection System - Toilet
+EC-0ecd925439,Air Safety Report,Aircraft Technical Defect,ATA 26. Fire Protection/Detection,Overhead False Warning - Engine
+EC-2d929b3e4a,Air Safety Report,Aircraft Technical Defect,ATA 27. Flight Controls,Aileron/Aileron Trim
+EC-0733632667,Air Safety Report,Aircraft Technical Defect,ATA 27. Flight Controls,Asymmetric/Split Flaps
+EC-cc0e7e1920,Air Safety Report,Aircraft Technical Defect,ATA 27. Flight Controls,Control Column
+EC-059b88aa38,Air Safety Report,Aircraft Technical Defect,ATA 27. Flight Controls,Elevator/Elevator Trim
+EC-46cb96f5b8,Air Safety Report,Aircraft Technical Defect,ATA 27. Flight Controls,Flap - Leading Edge
+EC-582a2d6fac,Air Safety Report,Aircraft Technical Defect,ATA 27. Flight Controls,Flap - Trailing Edge
+EC-ff3176709d,Air Safety Report,Aircraft Technical Defect,ATA 27. Flight Controls,Flight Control Computer
+EC-453e783d56,Air Safety Report,Aircraft Technical Defect,ATA 27. Flight Controls,Indicator Gauge
+EC-72d3ddf703,Air Safety Report,Aircraft Technical Defect,ATA 27. Flight Controls,Rudder Pedal
+EC-8f2f5a4571,Air Safety Report,Aircraft Technical Defect,ATA 27. Flight Controls,Rudder/Rudder Trim
+EC-8f0697bd6f,Air Safety Report,Aircraft Technical Defect,ATA 27. Flight Controls,Spoiler/Speed Brake
+EC-5ecc409b00,Air Safety Report,Aircraft Technical Defect,ATA 27. Flight Controls,Stabiliser Trim
+EC-6c35e49ac4,Air Safety Report,Aircraft Technical Defect,ATA 27. Flight Controls,Stick Shaker
+EC-77df11d13b,Air Safety Report,Aircraft Technical Defect,ATA 27. Flight Controls,Yaw Damper
+EC-a8cd056a27,Air Safety Report,Aircraft Technical Defect,ATA 28. Fuel,Fuel Contamination
+EC-77288b05af,Air Safety Report,Aircraft Technical Defect,ATA 28. Fuel,Fuel Crossfeed Valve
+EC-550eef6dba,Air Safety Report,Aircraft Technical Defect,ATA 28. Fuel,Fuel Filter
+EC-7e1461a6ce,Air Safety Report,Aircraft Technical Defect,ATA 28. Fuel,Fuel Leak
+EC-7ef496c16c,Air Safety Report,Aircraft Technical Defect,ATA 28. Fuel,Fuel Pressure
+EC-e4a90f8d0d,Air Safety Report,Aircraft Technical Defect,ATA 28. Fuel,Fuel Quantity Indication
+EC-29fecdbd2d,Air Safety Report,Aircraft Technical Defect,ATA 28. Fuel,Fuel Temperature
+EC-c218126b42,Air Safety Report,Aircraft Technical Defect,ATA 28. Fuel,Fuel Valve
+EC-ffa62de190,Air Safety Report,Aircraft Technical Defect,ATA 29. Hydraulics,Hydraulic - System Loss
+EC-249120fb94,Air Safety Report,Aircraft Technical Defect,ATA 29. Hydraulics,Hydraulic - Total System Loss
+EC-6c39b148df,Air Safety Report,Aircraft Technical Defect,ATA 29. Hydraulics,Hydraulic Electric Pump
+EC-73947ef672,Air Safety Report,Aircraft Technical Defect,ATA 29. Hydraulics,Hydraulic Fluid Temperature
+EC-3f16181809,Air Safety Report,Aircraft Technical Defect,ATA 29. Hydraulics,Hydraulic Leak
+EC-75f980a2ac,Air Safety Report,Aircraft Technical Defect,ATA 29. Hydraulics,Hydraulic Low Pressure
+EC-73c6f4c5c0,Air Safety Report,Aircraft Technical Defect,ATA 29. Hydraulics,Hydraulic Low Reservoir Pressure
+EC-70672af72f,Air Safety Report,Aircraft Technical Defect,ATA 29. Hydraulics,Hydraulic Main Pump
+EC-d1918a2f1b,Air Safety Report,Aircraft Technical Defect,ATA 29. Hydraulics,Hydraulic Noise
+EC-ddd5bdb3bc,Air Safety Report,Aircraft Technical Defect,ATA 29. Hydraulics,Hydraulic Quantity
+EC-ca2a1fe7b9,Air Safety Report,Aircraft Technical Defect,ATA 29. Hydraulics,Hydraulic Standby Pump
+EC-62f223a190,Air Safety Report,Aircraft Technical Defect,ATA 30. Ice/Rain Protection,Airframe Anti-Icing
+EC-a93259abeb,Air Safety Report,Aircraft Technical Defect,ATA 30. Ice/Rain Protection,Airframe De-Icing
+EC-fad11246d8,Air Safety Report,Aircraft Technical Defect,ATA 30. Ice/Rain Protection,Engine Anti-Icing
+EC-30c2485d66,Air Safety Report,Aircraft Technical Defect,ATA 30. Ice/Rain Protection,Engine De-Icing
+EC-71cde104ca,Air Safety Report,Aircraft Technical Defect,ATA 30. Ice/Rain Protection,Pitot Heat Failure
+EC-d8d5f0fa5f,Air Safety Report,Aircraft Technical Defect,ATA 30. Ice/Rain Protection,Rain Repellent
+EC-197bf5f97d,Air Safety Report,Aircraft Technical Defect,ATA 30. Ice/Rain Protection,Windscreen Heating
+EC-8ee35be96f,Air Safety Report,Aircraft Technical Defect,ATA 30. Ice/Rain Protection,Windscreen Wipers
+EC-6efbf95170,Air Safety Report,Aircraft Technical Defect,ATA 31. Instruments,ADI/PFD
+EC-641f6c3c66,Air Safety Report,Aircraft Technical Defect,ATA 31. Instruments,Airspeed Indicator
+EC-ce536a53e2,Air Safety Report,Aircraft Technical Defect,ATA 31. Instruments,Altimeter
+EC-dd5eb1c216,Air Safety Report,Aircraft Technical Defect,ATA 31. Instruments,CDU Failure
+EC-7c6fa8a4a1,Air Safety Report,Aircraft Technical Defect,ATA 31. Instruments,Central Warning System
+EC-c3012dcf5f,Air Safety Report,Aircraft Technical Defect,ATA 31. Instruments,Clock
+EC-d7b48757ec,Air Safety Report,Aircraft Technical Defect,ATA 31. Instruments,EICAS/ECAM
+EC-b06a8fcd0e,Air Safety Report,Aircraft Technical Defect,ATA 31. Instruments,Fuel Gauge Failure
+EC-d7cb9dd340,Air Safety Report,Aircraft Technical Defect,ATA 31. Instruments,HSI/ND
+EC-5d8821b8a5,Air Safety Report,Aircraft Technical Defect,ATA 31. Instruments,Instrument Panel
+EC-c9e98b3344,Air Safety Report,Aircraft Technical Defect,ATA 31. Instruments,Mach Meter
+EC-d18181cced,Air Safety Report,Aircraft Technical Defect,ATA 31. Instruments,Multiple Instrument Failures
+EC-791aa8f026,Air Safety Report,Aircraft Technical Defect,ATA 31. Instruments,Pitot Probe
+EC-a57c406263,Air Safety Report,Aircraft Technical Defect,ATA 31. Instruments,Standby Instruments
+EC-f2bf1348bb,Air Safety Report,Aircraft Technical Defect,ATA 31. Instruments,Static Vents
+EC-025977353c,Air Safety Report,Aircraft Technical Defect,ATA 31. Instruments,VSI
+EC-87c020a473,Air Safety Report,Aircraft Technical Defect,ATA 32. Landing Gear,Anti-Skid
+EC-2110da3004,Air Safety Report,Aircraft Technical Defect,ATA 32. Landing Gear,Autobrake
+EC-c799944463,Air Safety Report,Aircraft Technical Defect,ATA 32. Landing Gear,Brake Overheat
+EC-3311a1f533,Air Safety Report,Aircraft Technical Defect,ATA 32. Landing Gear,Brakes
+EC-4b51c07cc3,Air Safety Report,Aircraft Technical Defect,ATA 32. Landing Gear,Gear - False Indication
+EC-47e1bfc06f,Air Safety Report,Aircraft Technical Defect,ATA 32. Landing Gear,Gear - Vibration/Shimmy
+EC-9e01654db2,Air Safety Report,Aircraft Technical Defect,ATA 32. Landing Gear,Gear Collapse
+EC-f0701d2e86,Air Safety Report,Aircraft Technical Defect,ATA 32. Landing Gear,Gear Doors Insecure
+EC-b18a0c8ecd,Air Safety Report,Aircraft Technical Defect,ATA 32. Landing Gear,Gear Failed to Extend
+EC-a703e2cb7f,Air Safety Report,Aircraft Technical Defect,ATA 32. Landing Gear,Gear Failed to Lock Down/Up
+EC-45190c5de3,Air Safety Report,Aircraft Technical Defect,ATA 32. Landing Gear,Gear Failed to Retract
+EC-61c9efbbdc,Air Safety Report,Aircraft Technical Defect,ATA 32. Landing Gear,Gear Slow to Retract/Extend
+EC-c8cd4c1135,Air Safety Report,Aircraft Technical Defect,ATA 32. Landing Gear,Indication Lights
+EC-33b47836d1,Air Safety Report,Aircraft Technical Defect,ATA 32. Landing Gear,Landing Gear Lever
+EC-d662221da7,Air Safety Report,Aircraft Technical Defect,ATA 32. Landing Gear,Nose Wheel Steering
+EC-c8fc5751a7,Air Safety Report,Aircraft Technical Defect,ATA 32. Landing Gear,Parking Brake
+EC-a605aa6f3e,Air Safety Report,Aircraft Technical Defect,ATA 32. Landing Gear,Tyre Deflated
+EC-14cb1e6277,Air Safety Report,Aircraft Technical Defect,ATA 32. Landing Gear,Tyres/Wheels
+EC-3658308e32,Air Safety Report,Aircraft Technical Defect,ATA 32. Landing Gear,Viewing Port
+EC-4b2d2f68f7,Air Safety Report,Aircraft Technical Defect,ATA 32. Landing Gear,Warning Horn
+EC-8a6a7ee2ff,Air Safety Report,Aircraft Technical Defect,ATA 33. Lighting,Anti-Collision Light
+EC-7d1d140a09,Air Safety Report,Aircraft Technical Defect,ATA 33. Lighting,Cabin Lighting
+EC-2c85fb333e,Air Safety Report,Aircraft Technical Defect,ATA 33. Lighting,Emergency Lights
+EC-9f4a2c9707,Air Safety Report,Aircraft Technical Defect,ATA 33. Lighting,Flight Deck/Instrument Lighting
+EC-1c5004d681,Air Safety Report,Aircraft Technical Defect,ATA 33. Lighting,Landing/Taxi Lights
+EC-74a251c6d9,Air Safety Report,Aircraft Technical Defect,ATA 33. Lighting,Navigation/Strobe Lights
+EC-708286b30a,Air Safety Report,Aircraft Technical Defect,ATA 33. Lighting,Passenger Signs
+EC-cce3e396a7,Air Safety Report,Aircraft Technical Defect,ATA 34. Navigation Systems,ADC
+EC-2484d1e7dd,Air Safety Report,Aircraft Technical Defect,ATA 34. Navigation Systems,CDU/MCDU
+EC-0a10592dc3,Air Safety Report,Aircraft Technical Defect,ATA 34. Navigation Systems,DME
+EC-c8e089ae4f,Air Safety Report,Aircraft Technical Defect,ATA 34. Navigation Systems,EGPWS/GPWS Failure
+EC-514f4e545e,Air Safety Report,Aircraft Technical Defect,ATA 34. Navigation Systems,FMS/FMC
+EC-c7ecec5689,Air Safety Report,Aircraft Technical Defect,ATA 34. Navigation Systems,GPS
+EC-95e9417a03,Air Safety Report,Aircraft Technical Defect,ATA 34. Navigation Systems,ILS/MLS
+EC-3f95986567,Air Safety Report,Aircraft Technical Defect,ATA 34. Navigation Systems,INS/IRS
+EC-5d54b5de7f,Air Safety Report,Aircraft Technical Defect,ATA 34. Navigation Systems,Map Shift
+EC-f882e0e937,Air Safety Report,Aircraft Technical Defect,ATA 34. Navigation Systems,Radio Altimeter
+EC-08d4f0d18f,Air Safety Report,Aircraft Technical Defect,ATA 34. Navigation Systems,TCAS Failure
+EC-9f4a811d7f,Air Safety Report,Aircraft Technical Defect,ATA 34. Navigation Systems,Transponder
+EC-f008efa3f1,Air Safety Report,Aircraft Technical Defect,ATA 34. Navigation Systems,VOR
+EC-f9d1ac7227,Air Safety Report,Aircraft Technical Defect,ATA 34. Navigation Systems,Weather Radar
+EC-4fa7264d7e,Air Safety Report,Aircraft Technical Defect,ATA 35. Oxygen Equipment,Crew Mask
+EC-edb3525810,Air Safety Report,Aircraft Technical Defect,ATA 35. Oxygen Equipment,Crew Oxygen
+EC-d9a8ba1f21,Air Safety Report,Aircraft Technical Defect,ATA 35. Oxygen Equipment,Oxygen - Leak
+EC-3941a27b16,Air Safety Report,Aircraft Technical Defect,ATA 35. Oxygen Equipment,Oxygen - Low Quantity
+EC-e547385833,Air Safety Report,Aircraft Technical Defect,ATA 35. Oxygen Equipment,Passenger Mask
+EC-9b21a2993c,Air Safety Report,Aircraft Technical Defect,ATA 35. Oxygen Equipment,Passenger Oxygen
+EC-3b4537afd8,Air Safety Report,Aircraft Technical Defect,ATA 35. Oxygen Equipment,Portable Oxygen
+EC-b4069f8193,Air Safety Report,Aircraft Technical Defect,ATA 36. Pneumatics,Bleed Valve
+EC-593ef6a60f,Air Safety Report,Aircraft Technical Defect,ATA 36. Pneumatics,Duct - Contaminated
+EC-59f74ab6de,Air Safety Report,Aircraft Technical Defect,ATA 36. Pneumatics,Duct - Failure
+EC-50358bc559,Air Safety Report,Aircraft Technical Defect,ATA 36. Pneumatics,Duct - Leak
+EC-ebaa0560ef,Air Safety Report,Aircraft Technical Defect,ATA 36. Pneumatics,Duct - Overheat
+EC-e0567fab91,Air Safety Report,Aircraft Technical Defect,ATA 36. Pneumatics,Strut Overheat
+EC-20ae19055c,Air Safety Report,Aircraft Technical Defect,ATA 36. Pneumatics,Valve Failure
+EC-81a96caecb,Air Safety Report,Aircraft Technical Defect,ATA 36. Pneumatics,Wing/Body Overheat
+EC-9730bd211e,Air Safety Report,Aircraft Technical Defect,ATA 38. Water/Waste,Blue Ice Shed from Aircraft
+EC-2248167fdc,Air Safety Report,Aircraft Technical Defect,ATA 38. Water/Waste,Evidence of Blue Ice
+EC-6dc890b3d0,Air Safety Report,Aircraft Technical Defect,ATA 38. Water/Waste,Potable Water Contaminated
+EC-8b58810392,Air Safety Report,Aircraft Technical Defect,ATA 38. Water/Waste,Potable Water Leak
+EC-e98d4da6a9,Air Safety Report,Aircraft Technical Defect,ATA 38. Water/Waste,Toilet Fluid Leak in Cabin
+EC-cdf27a9e90,Air Safety Report,Aircraft Technical Defect,ATA 38. Water/Waste,Toilets Full/Inoperative
+EC-1c27e93b9b,Air Safety Report,Aircraft Technical Defect,ATA 49. APU,APU - Air Supply Contaminated
+EC-25c861630f,Air Safety Report,Aircraft Technical Defect,ATA 49. APU,APU - Air Supply Pressure Low
+EC-9d5983e30b,Air Safety Report,Aircraft Technical Defect,ATA 49. APU,APU - Failure
+EC-dbe88f3802,Air Safety Report,Aircraft Technical Defect,ATA 49. APU,APU - Fire
+EC-a0677c7fd7,Air Safety Report,Aircraft Technical Defect,ATA 49. APU,APU - Fuel Leak
+EC-193e39e4ee,Air Safety Report,Aircraft Technical Defect,ATA 49. APU,APU - Oil Leak
+EC-94eaddd090,Air Safety Report,Aircraft Technical Defect,ATA 49. APU,APU - Operated Outside Limits
+EC-cba9937e72,Air Safety Report,Aircraft Technical Defect,ATA 49. APU,APU - Surge
+EC-d6af00e941,Air Safety Report,Aircraft Technical Defect,ATA 49. APU,APU - Uncontained Failure
+EC-31bbb41eec,Air Safety Report,Aircraft Technical Defect,ATA 51-55. Structures,Cabin Floor
+EC-806c907f35,Air Safety Report,Aircraft Technical Defect,ATA 51-55. Structures,Cowl/Panels Insecure/Detached
+EC-f6e4ff897f,Air Safety Report,Aircraft Technical Defect,ATA 51-55. Structures,Door and Door Area
+EC-3c66ad6036,Air Safety Report,Aircraft Technical Defect,ATA 51-55. Structures,Fuselage
+EC-7b90f1d5b8,Air Safety Report,Aircraft Technical Defect,ATA 51-55. Structures,Hold
+EC-c1f7c6dcbf,Air Safety Report,Aircraft Technical Defect,ATA 51-55. Structures,Landing Gear
+EC-e3465b0243,Air Safety Report,Aircraft Technical Defect,ATA 51-55. Structures,Nacelle/Pylon
+EC-cfb4ec10af,Air Safety Report,Aircraft Technical Defect,ATA 51-55. Structures,Radome
+EC-5959e76e09,Air Safety Report,Aircraft Technical Defect,ATA 51-55. Structures,Tail Scrape Damage
+EC-c1da2094b9,Air Safety Report,Aircraft Technical Defect,ATA 52. Doors,Door - Flight Deck
+EC-8269f91d41,Air Safety Report,Aircraft Technical Defect,ATA 52. Doors,Door - Hold
+EC-63c59de757,Air Safety Report,Aircraft Technical Defect,ATA 52. Doors,Door - Passenger
+EC-42843b0979,Air Safety Report,Aircraft Technical Defect,ATA 52. Doors,Door - Seals
+EC-bbb82441d9,Air Safety Report,Aircraft Technical Defect,ATA 52. Doors,Door Handle - Exterior/Interior
+EC-c819b17681,Air Safety Report,Aircraft Technical Defect,ATA 52. Doors,Door/Hatch - Emergency Exit
+EC-492ddcd75a,Air Safety Report,Aircraft Technical Defect,ATA 52. Doors,Door/Hatch - False Warning
+EC-2a097de55b,Air Safety Report,Aircraft Technical Defect,ATA 52. Doors,Hatches/Ports
+EC-90920a476e,Air Safety Report,Aircraft Technical Defect,ATA 72. Engine,EEC/FADEC
+EC-78582cdde3,Air Safety Report,Aircraft Technical Defect,ATA 72. Engine,EGT Gauge Failure
+EC-fd4fb55352,Air Safety Report,Aircraft Technical Defect,ATA 72. Engine,Engine - Oil Quantity
+EC-3427468166,Air Safety Report,Aircraft Technical Defect,ATA 72. Engine,Engine - Asymmetric Power
+EC-49f5708148,Air Safety Report,Aircraft Technical Defect,ATA 72. Engine,Engine - Cowl/Panels Insecure/Detach
+EC-eddd30f466,Air Safety Report,Aircraft Technical Defect,ATA 72. Engine,Engine - Damage
+EC-f0d0a47bc3,Air Safety Report,Aircraft Technical Defect,ATA 72. Engine,Engine - Failed to Shutdown
+EC-dd1f09d2de,Air Safety Report,Aircraft Technical Defect,ATA 72. Engine,Engine - Failure
+EC-838712348e,Air Safety Report,Aircraft Technical Defect,ATA 72. Engine,Engine - Fluctuating Power
+EC-d2dc5356bd,Air Safety Report,Aircraft Technical Defect,ATA 72. Engine,Engine - Fuel Leak
+EC-2e9897ca33,Air Safety Report,Aircraft Technical Defect,ATA 72. Engine,Engine - High Oil Consumption
+EC-9af53709b9,Air Safety Report,Aircraft Technical Defect,ATA 72. Engine,Engine - Hot Start
+EC-99b2013f3d,Air Safety Report,Aircraft Technical Defect,ATA 72. Engine,Engine - Indication
+EC-cb075e8cba,Air Safety Report,Aircraft Technical Defect,ATA 72. Engine,Engine - Intake Doors/Ramps
+EC-db517f5b32,Air Safety Report,Aircraft Technical Defect,ATA 72. Engine,Engine - Limit Exceedance
+EC-f09b481320,Air Safety Report,Aircraft Technical Defect,ATA 72. Engine,Engine - Low Thrust/Power
+EC-81f9078c6e,Air Safety Report,Aircraft Technical Defect,ATA 72. Engine,Engine - Oil Contamination
+EC-0d1db51d63,Air Safety Report,Aircraft Technical Defect,ATA 72. Engine,Engine - Oil Leak
+EC-f339ee2883,Air Safety Report,Aircraft Technical Defect,ATA 72. Engine,Engine - Oil Pressure
+EC-0802ce60bd,Air Safety Report,Aircraft Technical Defect,ATA 72. Engine,Engine - Placard Incorrect
+EC-fd5240ce41,Air Safety Report,Aircraft Technical Defect,ATA 72. Engine,Engine - Start/Ignition
+EC-4c2e16c883,Air Safety Report,Aircraft Technical Defect,ATA 72. Engine,Engine - Surge/Stall
+EC-014b593052,Air Safety Report,Aircraft Technical Defect,ATA 72. Engine,Engine - Thrust Reverser Unlock/Unstow
+EC-804f41e738,Air Safety Report,Aircraft Technical Defect,ATA 72. Engine,Engine - Uncommanded Power Change
+EC-4e331f80d0,Air Safety Report,Aircraft Technical Defect,ATA 72. Engine,Engine - Uncontained Failure
+EC-0b988639d1,Air Safety Report,Aircraft Technical Defect,ATA 72. Engine,Engine - Vibration
+EC-b02cd6e467,Air Safety Report,Aircraft Technical Defect,ATA 72. Engine,EPR/Power Shortfall
+EC-d700cf7ae1,Air Safety Report,Aircraft Technical Defect,ATA 72. Engine,Throttle Stagger
+EC-86248c9143,Air Safety Report,Aircraft Technical Defect,ATA 72. Engine,Thrust Lever/Throttle Jam/Stiff
+EC-77ea80423a,Air Safety Report,Aircraft Technical Defect,Other,Other
+EC-408eb9d429,Air Safety Report,Maintenance Operations,Maintenance,Aircraft Left in Wrong configuration
+EC-d17e18bfb9,Air Safety Report,Maintenance Operations,Maintenance,APU Left Running Unattended
+EC-03f5b0195c,Air Safety Report,Maintenance Operations,Maintenance,Cross Connection
+EC-61178dc05f,Air Safety Report,Maintenance Operations,Maintenance,Incorrect Parts/Fluid Used
+EC-22a4000887,Air Safety Report,Maintenance Operations,Maintenance,Maintenance Equipment Left on Aircraft
+EC-7ab95f83ad,Air Safety Report,Maintenance Operations,Maintenance,Maintenance Inspection
+EC-c1acba1729,Air Safety Report,Maintenance Operations,Maintenance,Maintenance Standards
+EC-069878b14b,Air Safety Report,Maintenance Operations,Maintenance,Other
+EC-0e78784384,Air Safety Report,Maintenance Operations,Maintenance,Panels/Plugs/Caps Insecure/Detached
+EC-21f50a46c6,Air Safety Report,Maintenance Operations,Maintenance,Placarding Incorrect
+EC-a6517b1387,Air Safety Report,Maintenance Operations,Maintenance,Repetive Significant Defect
+EC-0cec7beb25,Air Safety Report,Maintenance Operations,Maintenance,Technical/Mechanic English
+EC-f4d70536ae,Air Safety Report,Maintenance Operations,Maintenance,Vent Blocked by Duck Tape
+EC-31df3f76f4,Air Safety Report,Flight Operations,Air Traffic Management,ATC Congestion
+EC-6dbfc2e3d1,Air Safety Report,Flight Operations,Air Traffic Management,ATC English
+EC-b817d1a6d9,Air Safety Report,Flight Operations,Air Traffic Management,ATC Service Standard
+EC-4421145738,Air Safety Report,Flight Operations,Air Traffic Management,ATC Under Training
+EC-e2ea34c5cc,Air Safety Report,Flight Operations,Air Traffic Management,Barometric Information Error
+EC-5c4d05a480,Air Safety Report,Flight Operations,Air Traffic Management,Callsign Confusion
+EC-92c8d2a249,Air Safety Report,Flight Operations,Air Traffic Management,Communication with ATC Lost
+EC-c231740844,Air Safety Report,Flight Operations,Air Traffic Management,Excessive Hold Delays
+EC-18e030f15c,Air Safety Report,Flight Operations,Air Traffic Management,Inadequate Separation
+EC-ba7a73dadc,Air Safety Report,Flight Operations,Air Traffic Management,Landing Clearance not Received
+EC-273a377be0,Air Safety Report,Flight Operations,Air Traffic Management,Landing Clearance with Runway in use
+EC-b723481a17,Air Safety Report,Flight Operations,Air Traffic Management,Met Info/Briefing
+EC-334d2cdbc6,Air Safety Report,Flight Operations,Air Traffic Management,Military Influence
+EC-ff3912c512,Air Safety Report,Flight Operations,Air Traffic Management,Non compliant approach
+EC-01625aa5a6,Air Safety Report,Flight Operations,Air Traffic Management,Take off Clearance Cancelled
+EC-1261b4fa22,Air Safety Report,Flight Operations,Air Traffic Management,Take off Clearance with Runway in use
+EC-aa1fa92432,Air Safety Report,Flight Operations,Air Traffic Management,Wake turbulence encountered
+EC-259d783b26,Air Safety Report,Flight Operations,Air Traffic Management,Wrong clearance given by ATC
+EC-048802e1f2,Air Safety Report,Flight Operations,Airport Management,Airport Closed
+EC-0428f7342e,Air Safety Report,Flight Operations,Airport Management,Airport Congestion
+EC-dd3068777c,Air Safety Report,Flight Operations,Airport Management,Airport Fire Service
+EC-9263e4c88b,Air Safety Report,Flight Operations,Airport Management,Approach/Landing Aids
+EC-4f37c1f4a8,Air Safety Report,Flight Operations,Airport Management,Bird/Animal Control (excluding Bird/Animal Strike)
+EC-5f5838f35b,Air Safety Report,Flight Operations,Airport Management,FOD (Runway/Taxiway)
+EC-0bd4ee4598,Air Safety Report,Flight Operations,Airport Management,Parking Guidance Control
+EC-1759e92c17,Air Safety Report,Flight Operations,Airport Management,Ramp - Lighting
+EC-fde4502be4,Air Safety Report,Flight Operations,Airport Management,Ramp - Markings
+EC-4bd937faa5,Air Safety Report,Flight Operations,Airport Management,Runway - Contamination
+EC-3fd96036d0,Air Safety Report,Flight Operations,Airport Management,Runway - Lighting
+EC-03586a8f02,Air Safety Report,Flight Operations,Airport Management,Runway - Markings
+EC-9c2d84620b,Air Safety Report,Flight Operations,Airport Management,Runway - Surface Conditions
+EC-1f08d6f741,Air Safety Report,Flight Operations,Airport Management,Runway Excursion
+EC-61694566fd,Air Safety Report,Flight Operations,Airport Management,Runway Incursion
+EC-4869adeeba,Air Safety Report,Flight Operations,Airport Management,Taxiway - Contamination
+EC-9a0e2074ef,Air Safety Report,Flight Operations,Airport Management,Taxiway - Lighting
+EC-95cfaaa5c7,Air Safety Report,Flight Operations,Airport Management,Taxiway - Markings
+EC-b012ece47b,Air Safety Report,Flight Operations,Airport Management,Taxiway - Surface Conditions
+EC-24efc58ee5,Air Safety Report,Flight Operations,Airport Management,Taxiway Excursion
+EC-3e017a0a29,Air Safety Report,Flight Operations,Airport Management,Taxiway Incursion
+EC-1ad1b0bc45,Air Safety Report,Flight Operations,Airport Management,Taxiway Incursion by Ground Vehicle
+EC-685375c3cd,Air Safety Report,Flight Operations,Birdstrike,Birdstrike - Damage
+EC-24e74486f3,Air Safety Report,Flight Operations,Birdstrike,Birdstrike - No damage
+EC-a71e6564aa,Air Safety Report,Flight Operations,Documentation/Data,Aerodrome Plate
+EC-8a116dbcbe,Air Safety Report,Flight Operations,Documentation/Data,Aircraft Library
+EC-1e3557f091,Air Safety Report,Flight Operations,Documentation/Data,Aircraft Technical Log
+EC-d5f351451b,Air Safety Report,Flight Operations,Documentation/Data,Checklist
+EC-7c94085e95,Air Safety Report,Flight Operations,Documentation/Data,Electronic Flightbag
+EC-6059ce2b29,Air Safety Report,Flight Operations,Documentation/Data,Flight Plan
+EC-21aed7339b,Air Safety Report,Flight Operations,Documentation/Data,FMS/RNAV Data
+EC-bc34d61e52,Air Safety Report,Flight Operations,Documentation/Data,Fuel Plan
+EC-75a56a6a9d,Air Safety Report,Flight Operations,Documentation/Data,Lido Charts
+EC-a8bce230bf,Air Safety Report,Flight Operations,Documentation/Data,Loadsheet Compilation
+EC-78b18993cd,Air Safety Report,Flight Operations,Documentation/Data,MEL
+EC-168f046066,Air Safety Report,Flight Operations,Documentation/Data,Meteorological Data
+EC-cd96cadb84,Air Safety Report,Flight Operations,Documentation/Data,NOTAM
+EC-54fa087f27,Air Safety Report,Flight Operations,Documentation/Data,NOTOC
+EC-2c39256de8,Air Safety Report,Flight Operations,Documentation/Data,Operations Manual
+EC-cf9dc25d69,Air Safety Report,Flight Operations,Documentation/Data,Opticlimb / Optispeed / OptiLevel
+EC-bc245c7c45,Air Safety Report,Flight Operations,Documentation/Data,Other Operational Data
+EC-5e206daeb4,Air Safety Report,Flight Operations,EGPWS/GPWS Alarm,Bankangle
+EC-9f9c4dd970,Air Safety Report,Flight Operations,EGPWS/GPWS Alarm,Don't Sink
+EC-e42131ea03,Air Safety Report,Flight Operations,EGPWS/GPWS Alarm,False Warning
+EC-25651fda5e,Air Safety Report,Flight Operations,EGPWS/GPWS Alarm,Gear/Flap
+EC-2499406cdc,Air Safety Report,Flight Operations,EGPWS/GPWS Alarm,Glideslope
+EC-7dcc2f1e2b,Air Safety Report,Flight Operations,EGPWS/GPWS Alarm,Pull Up
+EC-d5e22ee52a,Air Safety Report,Flight Operations,EGPWS/GPWS Alarm,Sink Rate
+EC-b23171a8e1,Air Safety Report,Flight Operations,EGPWS/GPWS Alarm,System Limitation
+EC-1e4fcf7235,Air Safety Report,Flight Operations,EGPWS/GPWS Alarm,Terrain Closure
+EC-37e01b86d5,Air Safety Report,Flight Operations,EGPWS/GPWS Alarm,Windshear
+EC-c8e30f4083,Air Safety Report,Flight Operations,Fire/Smoke/Fumes,Fire - Cabin
+EC-164e7da1f4,Air Safety Report,Flight Operations,Fire/Smoke/Fumes,Fire - Cockpit
+EC-0cbf740c85,Air Safety Report,Flight Operations,Fire/Smoke/Fumes,Fumes - Cabin
+EC-73fac156c4,Air Safety Report,Flight Operations,Fire/Smoke/Fumes,Fumes - Cockpit
+EC-5559e367fc,Air Safety Report,Flight Operations,Fire/Smoke/Fumes,Smoke - Cabin
+EC-8d97e61b95,Air Safety Report,Flight Operations,Fire/Smoke/Fumes,Smoke - Cockpit
+EC-7a14163565,Air Safety Report,Flight Operations,Flight Management,Aircraft Collision with Other Aircraft
+EC-bc001ddddc,Air Safety Report,Flight Operations,Flight Management,Aircraft Collision with Vehicle/Equipment
+EC-dbcaae0387,Air Safety Report,Flight Operations,Flight Management,Aircraft Limit Exceedance
+EC-9cd62464ba,Air Safety Report,Flight Operations,Flight Management,Airprox - Drone
+EC-0578c83a2e,Air Safety Report,Flight Operations,Flight Management,ATC Violation Filed
+EC-ea1523bff4,Air Safety Report,Flight Operations,Flight Management,Checklist/SOP Use
+EC-98d7bef0f2,Air Safety Report,Flight Operations,Flight Management,Deep Landing
+EC-d4574e48fd,Air Safety Report,Flight Operations,Flight Management,Flight Crew Auto Handling
+EC-223a56c89b,Air Safety Report,Flight Operations,Flight Management,Flight Crew Fatigue/Stress
+EC-329a0d5762,Air Safety Report,Flight Operations,Flight Management,Flight Crew Manual Handling
+EC-6033b1f138,Air Safety Report,Flight Operations,Flight Management,Flight Crew Mis-Selection
+EC-78bef94188,Air Safety Report,Flight Operations,Flight Management,Flight Deck Procedures
+EC-52720fe226,Air Safety Report,Flight Operations,Flight Management,Fuel Management
+EC-5ecc692eda,Air Safety Report,Flight Operations,Flight Management,Go Around
+EC-b186ae1a0e,Air Safety Report,Flight Operations,Flight Management,Hard/Heavy Landing
+EC-af29915326,Air Safety Report,Flight Operations,Flight Management,High Bank Angle
+EC-34e69107eb,Air Safety Report,Flight Operations,Flight Management,Insufficient Crew Rest
+EC-fabe4a6e5e,Air Safety Report,Flight Operations,Flight Management,Jet Blast - Encountered
+EC-ec41c7c6f0,Air Safety Report,Flight Operations,Flight Management,Jet Blast - Generated
+EC-c8432c6d4c,Air Safety Report,Flight Operations,Flight Management,Non ATC Communications
+EC-0b0aa91b40,Air Safety Report,Flight Operations,Flight Management,Operational Procedures
+EC-63367c16f3,Air Safety Report,Flight Operations,Flight Management,Wake Turbulence - Encountered
+EC-dbf1416cf2,Air Safety Report,Flight Operations,Flight Management,Wake Turbulence - Generated
+EC-d0f11b592a,Air Safety Report,Flight Operations,GNSS Occurrence,GPS Jamming
+EC-9a568fac00,Air Safety Report,Flight Operations,GNSS Occurrence,GPS Spoofing
+EC-e01578aefc,Air Safety Report,Flight Operations,Medical,Crew Illness
+EC-c68928a544,Air Safety Report,Flight Operations,Medical,Crew Incapacitation
+EC-81acbdb336,Air Safety Report,Flight Operations,Medical,Crew Injury
+EC-ec9b1edbe1,Air Safety Report,Flight Operations,Medical,Suspected Food Poisoning
+EC-87f7ac3134,Air Safety Report,Flight Operations,Other,Other
+EC-9c4a7883a3,Air Safety Report,Flight Operations,TCAS,TCAS - RA
+EC-59a90a01da,Air Safety Report,Flight Operations,TCAS,TCAS - TA
+EC-4ea6bfd3c7,Air Safety Report,Flight Operations,Unstabilized Approach,UA - A/C configuration
+EC-ad608e296d,Air Safety Report,Flight Operations,Unstabilized Approach,UA - Glide Deviation
+EC-045f30254d,Air Safety Report,Flight Operations,Unstabilized Approach,UA - LOC Deviation
+EC-7cee025ee0,Air Safety Report,Flight Operations,Unstabilized Approach,UA - Rate of Descent
+EC-b6a321624f,Air Safety Report,Flight Operations,Unstabilized Approach,UA - Roll
+EC-7dcd348cec,Air Safety Report,Flight Operations,Unstabilized Approach,UA - Speed High
+EC-1043dd494e,Air Safety Report,Flight Operations,Unstabilized Approach,UA - Speed Low
+EC-5cfc5f4bee,Air Safety Report,Flight Operations,Unstabilized Approach,UA - Thrust
+EC-54c9805d8c,Air Safety Report,Flight Operations,Weather,Crosswind
+EC-3a5f9b05c2,Air Safety Report,Flight Operations,Weather,Fog
+EC-3daf1b5a76,Air Safety Report,Flight Operations,Weather,Hail
+EC-584f7a95bd,Air Safety Report,Flight Operations,Weather,Insufficient Visual Reference
+EC-26f502002c,Air Safety Report,Flight Operations,Weather,Lightning Strike
+EC-e7f90be727,Air Safety Report,Flight Operations,Weather,Microburst
+EC-81c0fe546a,Air Safety Report,Flight Operations,Weather,Sandstorm
+EC-0f14c2fcd6,Air Safety Report,Flight Operations,Weather,Severe Icing
+EC-b30a3d75ef,Air Safety Report,Flight Operations,Weather,Severe Weather
+EC-df213886df,Air Safety Report,Flight Operations,Weather,Tailwind
+EC-40f6a96f00,Air Safety Report,Flight Operations,Weather,Thunderstorm
+EC-6f9b5ea318,Air Safety Report,Flight Operations,Weather,Turbulence
+EC-bceb391a1b,Air Safety Report,Flight Operations,Weather,Windshear
+EC-503e8032e6,CREX PNT,Catering,Presta PEQ,Absence ou manque
+EC-371ad89f32,CREX PNT,Catering,Presta PEQ,Intoxication alimentaire
+EC-137d85d788,CREX PNT,Catering,Presta PEQ,non conforme
+EC-8b456bac19,CREX PNT,Catering,Presta PEQ,Presta PEQ prises dans le BOB
+EC-6e7ce7dee0,CREX PNT,Cleaning,On request,Late
+EC-39566c4ef2,CREX PNT,Cleaning,On request,Not done
+EC-d801011ed7,CREX PNT,Cleaning,On request,Other
+EC-0e96943433,CREX PNT,Cleaning,Other,Other
+EC-aca3acd574,CREX PNT,Cleaning,Scheduled,Late
+EC-24faf9a754,CREX PNT,Cleaning,Scheduled,Not done
+EC-a5f9e54ca9,CREX PNT,Cleaning,Scheduled,Other
+EC-4c9e088031,CREX PNT,Contrôle Autorité,Contrôle DGAC,Contrôle DGAC
+EC-214b32ab5e,CREX PNT,Contrôle Autorité,Contrôle FOI,Contrôle FOI
+EC-e4a17622bd,CREX PNT,Contrôle Autorité,Contrôle SAFA / SANA,Contrôle SAFA / SANA
+EC-2ec0f5a15f,CREX PNT,Contrôle Autorité,Other,Other
+EC-c4f58d9256,CREX PNT,Crew Experience & Operations,Cabin Crew,Cabin Attendant incident (Managerial action required)
+EC-0a2e2d8ea4,CREX PNT,Crew Experience & Operations,Cabin Crew,Cabin incident / PAX incident (Managerial action required)
+EC-7da52dfd7e,CREX PNT,Crew Experience & Operations,Cabin Crew,Other / Question
+EC-a4cdb0eb4e,CREX PNT,Crew Experience & Operations,Cabin Crew,Regulatory Documents
+EC-7ce31218b8,CREX PNT,Crew Experience & Operations,Cabin Crew,TO on Time / Individual Responsability
+EC-389bd9ae3b,CREX PNT,Crew Experience & Operations,Crew Congratulation,Crew Congratulation
+EC-266d6251e8,CREX PNT,Crew Experience & Operations,Equipage réduit,Equipage réduit
+EC-8aa60bf6ce,CREX PNT,Crew Experience & Operations,Hotel,Crew meals / Restaurant
+EC-0c1d5831cb,CREX PNT,Crew Experience & Operations,Hotel,Environnement
+EC-f681166b8c,CREX PNT,Crew Experience & Operations,Hotel,Other
+EC-45e8d20ee4,CREX PNT,Crew Experience & Operations,Hotel,Room
+EC-85178c1e9d,CREX PNT,Crew Experience & Operations,Marge CDB,Marge CDB
+EC-16eede4845,CREX PNT,Crew Experience & Operations,Mise en place,Avion
+EC-4d0d816b03,CREX PNT,Crew Experience & Operations,Mise en place,Other
+EC-b0cdcf64f0,CREX PNT,Crew Experience & Operations,Mise en place,Train
+EC-1cd4c1fc28,CREX PNT,Crew Experience & Operations,Navette Hôtel,Driver's performance
+EC-add3b55d9e,CREX PNT,Crew Experience & Operations,Navette Hôtel,Maintenance State
+EC-fac6f989fe,CREX PNT,Crew Experience & Operations,Navette Hôtel,Not on time
+EC-f148f82d49,CREX PNT,Crew Experience & Operations,Navette Hôtel,Other
+EC-51775d4f05,CREX PNT,Crew Experience & Operations,Navette Hôtel,Vehicle's cleanliness
+EC-b70d5f4be6,CREX PNT,Crew Experience & Operations,Other,Other
+EC-492dd65195,CREX PNT,Crew Experience & Operations,Parking / Carte Parking,Parking / Carte Parking
+EC-7af4a0d887,CREX PNT,Crew Experience & Operations,Pilot Crew,Other
+EC-6ae0f6f534,CREX PNT,Crew Experience & Operations,Pilot Crew,Retard PNT
+EC-9e6e703665,CREX PNT,Crew Experience & Operations,Planning,Planning
+EC-8a7aab5156,CREX PNT,Crew Experience & Operations,Régul,Communication
+EC-28bd44df86,CREX PNT,Crew Experience & Operations,Régul,Other
+EC-b6372ee012,CREX PNT,Crew Experience & Operations,Régul,Traitement IRG
+EC-edb70d04a9,CREX PNT,Crew Experience & Operations,Situation dangeureuse pour le Personnel,Situation dangeureuse pour le Personnel
+EC-9c4d5eed11,CREX PNT,Crew Experience & Operations,Uniforme,Uniforme
+EC-476b3ecd54,CREX PNT,Documentation / Procédures,Documentation papier,Documentation papier
+EC-19c4285630,CREX PNT,Documentation / Procédures,fiches ABC,fiches ABC
+EC-28fb8d3641,CREX PNT,Documentation / Procédures,Other,Other
+EC-3de4f6b75f,CREX PNT,Documentation / Procédures,Partie A,Partie A
+EC-d932ccc8d8,CREX PNT,Documentation / Procédures,Partie B,DDP
+EC-9e9dee3321,CREX PNT,Documentation / Procédures,Partie B,FCOM / QRH / Normal Checklist
+EC-9468c97753,CREX PNT,Documentation / Procédures,Partie B,MSS
+EC-2a0a2e1ce2,CREX PNT,Documentation / Procédures,Partie B,NEB
+EC-0f5f1ecede,CREX PNT,Documentation / Procédures,Partie B,Other
+EC-5780b49773,CREX PNT,Documentation / Procédures,Partie B,Performance Manual
+EC-c3a247b38e,CREX PNT,Documentation / Procédures,Partie C,Partie C
+EC-2dd1c3fc61,CREX PNT,Documentation / Procédures,Recueil des Procédures PN,Recueil des Procédures PN
+EC-2fe965764f,CREX PNT,Equipements à Bord,bac de doc,bac de doc
+EC-4a340c91c5,CREX PNT,Equipements à Bord,casque anti bruit,casque anti bruit
+EC-60a579ab6a,CREX PNT,Equipements à Bord,Casque fuel,Casque fuel
+EC-92a03209e1,CREX PNT,Equipements à Bord,CHC,CHC
+EC-4f55740895,CREX PNT,Equipements à Bord,cintres,cintres
+EC-8dc51b76b3,CREX PNT,Equipements à Bord,FlyPad Tray,FlyPad Tray
+EC-1a0e7446d0,CREX PNT,Equipements à Bord,gilet jaune,gilet jaune
+EC-9077756cf6,CREX PNT,Equipements à Bord,Others,Others
+EC-24fd5e64e2,CREX PNT,Equipements à Bord,Pinces coupantes,Pinces coupantes
+EC-380cd57169,CREX PNT,Equipements à Bord,pochette,pochette
+EC-9f966f4f51,CREX PNT,Equipements à Bord,porte document,porte document
+EC-68bcb38918,CREX PNT,Equipements à Bord,Wireless IFE,Wireless IFE
+EC-6eda62b173,CREX PNT,Flight,Airport Infrastructure,Airport Infrastructure
+EC-a1f39f6fbf,CREX PNT,Flight,ATC,CallSign
+EC-b42c089031,CREX PNT,Flight,ATC,Delay
+EC-fe6a819a11,CREX PNT,Flight,ATC,Other
+EC-200ab2c5e5,CREX PNT,Flight,EOSID,EOSID
+EC-2fe9dba67f,CREX PNT,Flight,Fuel Efficiency,optiClimb
+EC-d67d21722d,CREX PNT,Flight,Fuel Efficiency,optiDirect
+EC-8b92ea2430,CREX PNT,Flight,Fuel Efficiency,optiLevel
+EC-657971253b,CREX PNT,Flight,Fuel Efficiency,optiSpeed
+EC-30dcd31a37,CREX PNT,Flight,NADP,NADP
+EC-81db5303e0,CREX PNT,Flight,Other,Other
+EC-162d9f87ca,CREX PNT,Flight,Sortie de VPE,Sortie de VPE
+EC-60a61767c2,CREX PNT,Flight,Weather,Weather
+EC-c0b447b6f0,CREX PNT,PPV,Equipments,Connexion Wifi / ordinateur PPV
+EC-5d2d127043,CREX PNT,PPV,Equipments,Eclairage
+EC-852557d92a,CREX PNT,PPV,Equipments,Fuite d'eau
+EC-b1cd39ebc2,CREX PNT,PPV,Equipments,Nettoyage de la salle PPV
+EC-5a07f16a36,CREX PNT,PPV,Equipments,Other
+EC-b928b82f03,CREX PNT,PPV,Other,Other
+EC-7307aba753,CREX PNT,Dispatch / Dossier de vol / Suivi de vol,Dispatch / Dossier de vol / Suivi de vol,Dispatch / Dossier de vol / Suivi de vol
+EC-b5a19d5ee7,CREX PNT,Ground handling,Handling staff,Claim
+EC-ea94c83d2f,CREX PNT,Ground handling,Handling staff,Congratulations
+EC-b4db37e5b0,CREX PNT,Ground handling,Handling staff,Late
+EC-1bb5df9dd9,CREX PNT,Ground handling,Handling staff,Missing staff
+EC-331c6c182e,CREX PNT,Ground handling,Handling staff,Other
+EC-cc064b0ffd,CREX PNT,Ground handling,Operational Documents,FCIS
+EC-6027e53395,CREX PNT,Ground handling,Operational Documents,NOTOC
+EC-e8d73761d2,CREX PNT,Ground handling,Operational Documents,Other
+EC-2c526d43ce,CREX PNT,Ground handling,Operational Documents,PDC (Load plan from Cabin Crew to Flight crew)
+EC-401790b263,CREX PNT,Ground handling,Operational Documents,PIL
+EC-39a4494dfa,CREX PNT,Ground handling,Other,Other
+EC-a965d773c5,CREX PNT,Ground handling,Ramp Service,ACU
+EC-4fc71e0270,CREX PNT,Ground handling,Ramp Service,Aircraft Marshalling
+EC-e82798c4dd,CREX PNT,Ground handling,Ramp Service,Aircraft Safety Line
+EC-0f22b94e9b,CREX PNT,Ground handling,Ramp Service,Ambulift
+EC-72c8dd6ea5,CREX PNT,Ground handling,Ramp Service,Anti/De-icing
+EC-c14207afe8,CREX PNT,Ground handling,Ramp Service,ASU
+EC-a2f761a992,CREX PNT,Ground handling,Ramp Service,AVIH
+EC-c78a06c5bb,CREX PNT,Ground handling,Ramp Service,Baggage beltloaders
+EC-b94a48869d,CREX PNT,Ground handling,Ramp Service,Baggage carts
+EC-6c089a6790,CREX PNT,Ground handling,Ramp Service,Baggage loading / unloading
+EC-3699b80a2c,CREX PNT,Ground handling,Ramp Service,Bus Passager
+EC-1277986ce5,CREX PNT,Ground handling,Ramp Service,Bus/Navette PEQ
+EC-00bef9ff8f,CREX PNT,Ground handling,Ramp Service,Cabin luggage loaded to hold
+EC-fb6245a868,CREX PNT,Ground handling,Ramp Service,Chocks / Cones
+EC-07c8305103,CREX PNT,Ground handling,Ramp Service,Dangerous Goods
+EC-7338487487,CREX PNT,Ground handling,Ramp Service,Dispatcher
+EC-0f2ff4096b,CREX PNT,Ground handling,Ramp Service,Fueling
+EC-f3166d59f5,CREX PNT,Ground handling,Ramp Service,GPU
+EC-f265802bab,CREX PNT,Ground handling,Ramp Service,Headset
+EC-267deb6379,CREX PNT,Ground handling,Ramp Service,HUM
+EC-f99a0835dc,CREX PNT,Ground handling,Ramp Service,Jetway
+EC-067beaa3dd,CREX PNT,Ground handling,Ramp Service,Lavatory Drainage
+EC-fc2b5a94be,CREX PNT,Ground handling,Ramp Service,Other
+EC-45cd648558,CREX PNT,Ground handling,Ramp Service,Potable Water
+EC-3604e1c1da,CREX PNT,Ground handling,Ramp Service,Special Load
+EC-794c6b5e34,CREX PNT,Ground handling,Ramp Service,Stairs
+EC-952af5896e,CREX PNT,Ground handling,Ramp Service,Towing or Pushback
+EC-f8d919554f,CREX PNT,Ground handling,Ramp Service,Unappropriate vehicule/equipment within Stand Safety Line
+EC-61f355a99c,CREX PNT,Ground handling,Ramp Service,Visual Guidance System
+EC-bf9489be9e,CREX PNT,Ground handling,Ramp Service,WIWO
+EC-7eb36c65b1,CREX PNT,iPad/EFB,Connectivity (4G),CabinPad
+EC-8191629236,CREX PNT,iPad/EFB,Connectivity (4G),EFB
+EC-6bcfed8bd2,CREX PNT,iPad/EFB,Connectivity (4G),PilotPad
+EC-3414bb2f7c,CREX PNT,iPad/EFB,Hardware (Machine ou Cable),CabinPad / PilotPad
+EC-06f3f0aacf,CREX PNT,iPad/EFB,Hardware (Machine ou Cable),Cable iPad
+EC-464389af4d,CREX PNT,iPad/EFB,Hardware (Machine ou Cable),EFB
+EC-24c1850472,CREX PNT,iPad/EFB,Other,Other
+EC-f554ee0f5a,CREX PNT,iPad/EFB,Software (Applications),Aviobook
+EC-bcb41b7d40,CREX PNT,iPad/EFB,Software (Applications),Aviocabin
+EC-8d91823872,CREX PNT,iPad/EFB,Software (Applications),Crew Connect
+EC-6a900a040e,CREX PNT,iPad/EFB,Software (Applications),DocuNet
+EC-7d66292855,CREX PNT,iPad/EFB,Software (Applications),eWas
+EC-59d1919173,CREX PNT,iPad/EFB,Software (Applications),Lido
+EC-280384178d,CREX PNT,iPad/EFB,Software (Applications),My Fuel Coach
+EC-3aa3ebd949,CREX PNT,iPad/EFB,Software (Applications),Okta Mobile
+EC-449d6bcc49,CREX PNT,iPad/EFB,Software (Applications),OPT
+EC-303601eb80,CREX PNT,iPad/EFB,Software (Applications),Other
+EC-e43c9896fc,CREX PNT,Maintenance,APRS CDB,Complexité tâche
+EC-010e7c9b6f,CREX PNT,Maintenance,APRS CDB,Other
+EC-ceb043aebe,CREX PNT,Maintenance,APRS CDB,Problème Communication
+EC-a1ec798093,CREX PNT,Maintenance,APRS CDB,Problème Habilitation
+EC-fe5d7c049c,CREX PNT,Maintenance,APRS CDB,Problème Process
+EC-1401fdd4cb,CREX PNT,Maintenance,APRS CDB,Utilisation
+EC-6f0e6004da,CREX PNT,Maintenance,Maintenance programmée,Check
+EC-23b66a26b0,CREX PNT,Maintenance,Maintenance programmée,Delay
+EC-024a0d505a,CREX PNT,Maintenance,Maintenance programmée,Other
+EC-350142e10b,CREX PNT,Maintenance,Maintenance programmée,Visite Journalière
+EC-7ae46e4bf7,CREX PNT,Maintenance,Maintenance programmée,Weekly
+EC-09862f6759,CREX PNT,Maintenance,Other,Other
+EC-31043d2b87,CREX PNT,Maintenance,Panne / Anomalie Technique,Cabine
+EC-87051e3378,CREX PNT,Maintenance,Panne / Anomalie Technique,Cockpit
+EC-58009073a0,CREX PNT,Maintenance,Panne / Anomalie Technique,Extérieur - Moteur
+EC-d54efdde08,CREX PNT,Maintenance,Panne / Anomalie Technique,Extérieur - Other
+EC-deff093e1e,CREX PNT,Maintenance,Panne / Anomalie Technique,Extérieur - Structure
+EC-c68b8110b2,CREX PNT,Maintenance,Panne / Anomalie Technique,Other
+EC-a5f54c51ea,CREX PNT,Maintenance,Problème documentaire,ACL
+EC-18ff2f4f19,CREX PNT,Maintenance,Problème documentaire,AFL
+EC-d21ac4ffd2,CREX PNT,Maintenance,Problème documentaire,Other
+EC-dfbcb074e8,CREX PNT,Maintenance,Problème Service/Communication,Problème Service/Communication
+EC-b57340ee94,CREX PNT,Maintenance,Refus MEL,Num MEL
+EC-e59a7b5759,CREX PNT,PAX Handling / Customer Experience,Boarding,Late Boarding due to Crew
+EC-cbe3108ecb,CREX PNT,PAX Handling / Customer Experience,Boarding,Late Boarding due to Handling Staff
+EC-d5686115f4,CREX PNT,PAX Handling / Customer Experience,Boarding,Late Boarding due to Long Disembarkation
+EC-f2213fb01a,CREX PNT,PAX Handling / Customer Experience,Boarding,Late Boarding due to Passenger
+EC-4b25296a09,CREX PNT,PAX Handling / Customer Experience,Boarding,Late Boarding due to PRM Assistance delay
+EC-94e74cfec6,CREX PNT,PAX Handling / Customer Experience,Boarding,Late Boarding due to Special Request
+EC-061546936e,CREX PNT,PAX Handling / Customer Experience,Boarding,Long Boarding due to Document Check
+EC-5dea657087,CREX PNT,PAX Handling / Customer Experience,Boarding,Long Boarding due to Hand Luggage Policy
+EC-8775979e5b,CREX PNT,PAX Handling / Customer Experience,Boarding,Long Boarding due to Lack of Staff
+EC-dd35e3b874,CREX PNT,PAX Handling / Customer Experience,Boarding,Long Boarding due to Passenger(s)
+EC-c89b3ad5d9,CREX PNT,PAX Handling / Customer Experience,Boarding,Long Boarding due to PRM Boarding
+EC-2712e6c521,CREX PNT,PAX Handling / Customer Experience,Boarding,Other
+EC-6e1d6fa723,CREX PNT,PAX Handling / Customer Experience,Boarding,Pre-Boarding not according to standard
+EC-f1a4c1691a,CREX PNT,PAX Handling / Customer Experience,Boarding,Pre-Boarding not done
+EC-e398092a37,CREX PNT,PAX Handling / Customer Experience,Check-in,Other
+EC-d3219c6b6e,CREX PNT,PAX Handling / Customer Experience,Communication with passengers,Other
+EC-3f3cf4ea35,CREX PNT,PAX Handling / Customer Experience,Complaint Pax,Complaint Pax
+EC-4099f0ace7,CREX PNT,PAX Handling / Customer Experience,Counting (comptage),Other
+EC-0cedb89bec,CREX PNT,PAX Handling / Customer Experience,Counting (comptage),Problème de Comptage
+EC-774df2080f,CREX PNT,PAX Handling / Customer Experience,Counting (comptage),Procedure
+EC-1349d915ba,CREX PNT,PAX Handling / Customer Experience,Disembarkation,Late Disembarkation due to Crew
+EC-543fe55536,CREX PNT,PAX Handling / Customer Experience,Disembarkation,Late Disembarkation due to Handling Equipment
+EC-fa40431176,CREX PNT,PAX Handling / Customer Experience,Disembarkation,Late Disembarkation due to Handling Staff
+EC-e3311e5564,CREX PNT,PAX Handling / Customer Experience,Disembarkation,Late Disembarkation due to PRM Assistance delay
+EC-fa339b6d0b,CREX PNT,PAX Handling / Customer Experience,Disembarkation,Late Disembarkation due to Special Request
+EC-fa8246b3ba,CREX PNT,PAX Handling / Customer Experience,Disembarkation,Long Disembarkation due to Passengers
+EC-1b1ac1e81d,CREX PNT,PAX Handling / Customer Experience,Disembarkation,Long Disembarkation due to PRM
+EC-825a56028d,CREX PNT,PAX Handling / Customer Experience,Disembarkation,Thumb up not performed
+EC-6d31b8a222,CREX PNT,PAX Handling / Customer Experience,Gate closing,Late/Long Gate Closing due to Late Acceptance of Passenger
+EC-955056fa91,CREX PNT,PAX Handling / Customer Experience,Gate closing,Long Gate Closing due to Headcount
+EC-5c561b49e6,CREX PNT,PAX Handling / Customer Experience,Gate closing,Long Gate Closing due to Incorrect Figures
+EC-19fbd8f177,CREX PNT,PAX Handling / Customer Experience,Gate closing,Long Gate Closing due to Passenger Seating
+EC-b99a66eed9,CREX PNT,PAX Handling / Customer Experience,Gate closing,Other
+EC-64bcf5bc5f,CREX PNT,PAX Handling / Customer Experience,GESTE COMMERCIAL,GESTE COMMERCIAL
+EC-5c9d9aca3c,CREX PNT,PAX Handling / Customer Experience,IT (outils informatique),BAG TAG Printer
+EC-4d42203d52,CREX PNT,PAX Handling / Customer Experience,IT (outils informatique),Boarding Pass Printer
+EC-d327fc092e,CREX PNT,PAX Handling / Customer Experience,IT (outils informatique),Gate/ Boarding Pass Reader
+EC-cbf58ac5f4,CREX PNT,PAX Handling / Customer Experience,IT (outils informatique),GoNow
+EC-cbfb004bbd,CREX PNT,PAX Handling / Customer Experience,IT (outils informatique),Local DCS
+EC-3fd56ad6a6,CREX PNT,PAX Handling / Customer Experience,IT (outils informatique),Other
+EC-54a1ffe843,CREX PNT,PAX Handling / Customer Experience,IT (outils informatique),PIL Printer
+EC-14548c8825,CREX PNT,PAX Handling / Customer Experience,Luggage,Hand Luggage Offloaded to Hold
+EC-17b2283cf0,CREX PNT,PAX Handling / Customer Experience,Luggage,Hand Luggage Policy - General remarks
+EC-3d661546c8,CREX PNT,PAX Handling / Customer Experience,Luggage,Hand Luggage Policy not applied by Gate Agents
+EC-157f1c6456,CREX PNT,PAX Handling / Customer Experience,Luggage,Hand Luggage Policy not followed by Passenger
+EC-589390de73,CREX PNT,PAX Handling / Customer Experience,Luggage,Hold Luggage
+EC-5b4d266383,CREX PNT,PAX Handling / Customer Experience,Luggage,Hold Luggage TAG
+EC-940648b879,CREX PNT,PAX Handling / Customer Experience,Luggage,Labels
+EC-8930a66382,CREX PNT,PAX Handling / Customer Experience,Luggage,Luggage sorting
+EC-5ce8724120,CREX PNT,PAX Handling / Customer Experience,Luggage,Other
+EC-b29309616e,CREX PNT,PAX Handling / Customer Experience,Medical care,Medical Assistance during Flight
+EC-fd6ae9cfbf,CREX PNT,PAX Handling / Customer Experience,Medical care,Medical Assistance on Ground
+EC-5c3fd50b16,CREX PNT,PAX Handling / Customer Experience,Medical care,Other
+EC-59dd29f25d,CREX PNT,PAX Handling / Customer Experience,My Transavia Moment,My Transavia Moment
+EC-9d4f256f6c,CREX PNT,PAX Handling / Customer Experience,Other,Other
+EC-a1a934227c,CREX PNT,PAX Handling / Customer Experience,Seating,Other
+EC-e90924f2e4,CREX PNT,PAX Handling / Customer Experience,Special Flight,AdHoc
+EC-6bdbe1d0dc,CREX PNT,PAX Handling / Customer Experience,Special Flight,Other
+EC-60cfa2ba16,CREX PNT,PAX Handling / Customer Experience,Special Flight,TLV
+EC-8e5cbb1b33,CREX PNT,PAX Handling / Customer Experience,Special Passenger,BLND
+EC-5eefbf50ce,CREX PNT,PAX Handling / Customer Experience,Special Passenger,CHD
+EC-f825bbc369,CREX PNT,PAX Handling / Customer Experience,Special Passenger,DEAF
+EC-f751cf4e74,CREX PNT,PAX Handling / Customer Experience,Special Passenger,DEPA/DEPU
+EC-f174479073,CREX PNT,PAX Handling / Customer Experience,Special Passenger,GP
+EC-59a1dea902,CREX PNT,PAX Handling / Customer Experience,Special Passenger,INAD
+EC-274077bf7f,CREX PNT,PAX Handling / Customer Experience,Special Passenger,INFT
+EC-a921c37b1a,CREX PNT,PAX Handling / Customer Experience,Special Passenger,MAX
+EC-2c555dd5a6,CREX PNT,PAX Handling / Customer Experience,Special Passenger,Multiple Special Passengers Involved
+EC-f7afa7dde8,CREX PNT,PAX Handling / Customer Experience,Special Passenger,OPD
+EC-3c13642d50,CREX PNT,PAX Handling / Customer Experience,Special Passenger,Other
+EC-7664b51506,CREX PNT,PAX Handling / Customer Experience,Special Passenger,OXYG
+EC-cc789fd62e,CREX PNT,PAX Handling / Customer Experience,Special Passenger,PETC
+EC-5108ec250a,CREX PNT,PAX Handling / Customer Experience,Special Passenger,SVAN
+EC-75b083b081,CREX PNT,PAX Handling / Customer Experience,Special Passenger,UMNR
+EC-2f0362f7b4,CREX PNT,PAX Handling / Customer Experience,Special Passenger,VIP
+EC-eaf2132cda,CREX PNT,PAX Handling / Customer Experience,Special Passenger,WCHC
+EC-0c5ef35ff8,CREX PNT,PAX Handling / Customer Experience,Special Passenger,WCHR
+EC-f7ae5db1cf,CREX PNT,PAX Handling / Customer Experience,Special Passenger,WCHS
+EC-1d2bcf22a7,CREX PNT,PAX Handling / Customer Experience,Special Passenger,XCM
+EC-9b46a417d6,CREX PNT,PAX Handling / Customer Experience,Ticketing,Other
+EC-1a23f6d175,CREX PNT,PAX Handling / Customer Experience,Welfare,Other
+EC-c81d9544ee,CREX PNT,Sûreté,Badge aéroportuaire,Badge aéroportuaire
+EC-7d5aff08b9,CREX PNT,Sûreté,INAD,INAD
+EC-e48de3f88e,CREX PNT,Sûreté,Other,Other
+EC-73846d5bbd,CREX PNT,Sûreté,Pastillage,Pastillage
+EC-7ac27e975d,CREX PNT,Sûreté,PIF / PAF,PIF / PAF
+EC-bfbf89b38d,CREX PNT,Utilisation APU,ACU non-disponilbe embarquement,Absent
+EC-220d95bd6d,CREX PNT,Utilisation APU,ACU non-disponilbe embarquement,Panne
+EC-2caae9e424,CREX PNT,Utilisation APU,GPU non-disponible h-45,Absent
+EC-9720b5bfbd,CREX PNT,Utilisation APU,GPU non-disponible h-45,non-branché
+EC-bd00403992,CREX PNT,Utilisation APU,GPU non-disponible h-45,Panne
+EC-ab334854ea,CREX PNT,Utilisation APU,Other,Other
+EC-b3788aa7af,CREX PNT,Other,Other,Other
+EC-c8c9d3f4c3,CREX PNC,Catering,Application de vente,Données de vol pré-enregistrées
+EC-a135100b35,CREX PNC,Catering,Application de vente,Fermeture du vol
+EC-f25308efdb,CREX PNC,Catering,Application de vente,Inventaire cigarettes (DALE)
+EC-b8826e3a22,CREX PNC,Catering,Application de vente,Inventaire des produits
+EC-66cda93614,CREX PNC,Catering,Application de vente,New leg
+EC-b97f60311b,CREX PNC,Catering,Application de vente,Ouverture de vol
+EC-27acdfa065,CREX PNC,Catering,Application de vente,Paiement
+EC-bbfd850b35,CREX PNC,Catering,Chargement,Absence d'un contenant (trolley ou armoire)
+EC-db6ce83fa3,CREX PNC,Catering,Chargement,Armoire
+EC-9ff7ab428b,CREX PNC,Catering,Chargement,Bon de transfert (document douanier)
+EC-2556f8c9fa,CREX PNC,Catering,Chargement,"Documents à bord (QR codes, docs de caisse, docs de passation de caisse)"
+EC-2bfb1088c8,CREX PNC,Catering,Chargement,Enveloppe de caisse
+EC-2d04d602a4,CREX PNC,Catering,Chargement,Etiquettes commissariat
+EC-28685933b2,CREX PNC,Catering,Chargement,Fiche de passation de caisse
+EC-7cf1aa8583,CREX PNC,Catering,Chargement,Matériel Défecteux
+EC-09949ce57a,CREX PNC,Catering,Chargement,Matériel Incomplet
+EC-c530992207,CREX PNC,Catering,Chargement,Other
+EC-68a8fdae05,CREX PNC,Catering,Chargement,Plan de chargement non respecté
+EC-9717b8d18b,CREX PNC,Catering,Chargement,Plombage
+EC-e1c35b90dd,CREX PNC,Catering,Chargement,Positonnement dans le galley non conforme
+EC-eb57348797,CREX PNC,Catering,Chargement,Trolley
+EC-e6c0ca33ae,CREX PNC,Catering,Other,Other
+EC-163615b2eb,CREX PNC,Catering,Presta PEQ,Absence ou manque
+EC-70ace691e5,CREX PNC,Catering,Presta PEQ,Intoxication alimentaire
+EC-9007930c79,CREX PNC,Catering,Presta PEQ,non conforme
+EC-a18ba2656d,CREX PNC,Catering,Presta PEQ,Presta PEQ prises dans le BOB
+EC-2e4b5dd0e2,CREX PNC,Catering,Produit,Absence Produit
+EC-2c8c8c146d,CREX PNC,Catering,Produit,DLC ou DDM dépassée
+EC-010b53d08a,CREX PNC,Catering,Produit,Nombre insiffisant de produit
+EC-f95bbf5940,CREX PNC,Catering,Produit,Produit non conforme
+EC-a6d0cd3079,CREX PNC,Catering,Terminal de paiement,Appariement avec iPad
+EC-45742bcfc1,CREX PNC,Catering,Terminal de paiement,Paiement sans contact
+EC-23baa4be8b,CREX PNC,Cleaning,On request,Late
+EC-c7095adf72,CREX PNC,Cleaning,On request,Not according to standard
+EC-fefb9e9210,CREX PNC,Cleaning,On request,Not done
+EC-b4241fe915,CREX PNC,Cleaning,On request,Other
+EC-6c4324619b,CREX PNC,Cleaning,Other,Other
+EC-b51445cf76,CREX PNC,Cleaning,Scheduled,Late
+EC-8b4686e1ee,CREX PNC,Cleaning,Scheduled,Not according to standard
+EC-75f9e71ac2,CREX PNC,Cleaning,Scheduled,Not done
+EC-45cb56c5f1,CREX PNC,Cleaning,Scheduled,Other
+EC-20d280c201,CREX PNC,Contrôle Autorité,Contrôle DGAC,Contrôle DGAC
+EC-a30702474b,CREX PNC,Contrôle Autorité,Contrôle FOI,Contrôle FOI
+EC-0e1081cfa2,CREX PNC,Contrôle Autorité,Contrôle SAFA / SANA,Contrôle SAFA / SANA
+EC-a00555d00d,CREX PNC,Contrôle Autorité,Other,Other
+EC-7aaab87718,CREX PNC,Crew Experience & Operations,Cabin Crew,Cabin Attendant incident (Managerial action required)
+EC-80d6399b7f,CREX PNC,Crew Experience & Operations,Cabin Crew,Cabin incident / PAX incident (Managerial action required)
+EC-3f5fb6cdbc,CREX PNC,Crew Experience & Operations,Cabin Crew,Other / Question
+EC-ab45317105,CREX PNC,Crew Experience & Operations,Cabin Crew,Regulatory Documents
+EC-37bcd06a5a,CREX PNC,Crew Experience & Operations,Cabin Crew,TO on Time / Individual Responsability
+EC-5ee9a78f5b,CREX PNC,Crew Experience & Operations,Crew Congratulation,Crew Congratulation
+EC-926920d782,CREX PNC,Crew Experience & Operations,Equipage réduit,Equipage réduit
+EC-393c960d49,CREX PNC,Crew Experience & Operations,Hotel,Crew meals / Restaurant
+EC-50015a208e,CREX PNC,Crew Experience & Operations,Hotel,Environnement
+EC-802f9ae30a,CREX PNC,Crew Experience & Operations,Hotel,Other
+EC-86a71d0023,CREX PNC,Crew Experience & Operations,Hotel,Room
+EC-ae426a4743,CREX PNC,Crew Experience & Operations,Marge CDB,Marge CDB
+EC-483e4168d1,CREX PNC,Crew Experience & Operations,Mise en place,Avion
+EC-8cc79c5117,CREX PNC,Crew Experience & Operations,Mise en place,Other
+EC-da27731bf4,CREX PNC,Crew Experience & Operations,Mise en place,Train
+EC-fcc62c235a,CREX PNC,Crew Experience & Operations,Navette Hôtel,Driver's performance
+EC-0fadfd2dae,CREX PNC,Crew Experience & Operations,Navette Hôtel,Maintenance State
+EC-d66465d2f6,CREX PNC,Crew Experience & Operations,Navette Hôtel,Not on time
+EC-7306ae5f9d,CREX PNC,Crew Experience & Operations,Navette Hôtel,Other
+EC-5c4e419062,CREX PNC,Crew Experience & Operations,Navette Hôtel,Vehicle's cleanliness
+EC-166add17e3,CREX PNC,Crew Experience & Operations,Other,Other
+EC-7c1f59f682,CREX PNC,Crew Experience & Operations,Parking / Carte Parking,Parking / Carte Parking
+EC-2726030394,CREX PNC,Crew Experience & Operations,Pilot Crew,Other
+EC-1b73722638,CREX PNC,Crew Experience & Operations,Pilot Crew,Retard PNT
+EC-ac8f8bb564,CREX PNC,Crew Experience & Operations,Planning,Planning
+EC-08e385365a,CREX PNC,Crew Experience & Operations,Régul,Communication
+EC-567dfb7558,CREX PNC,Crew Experience & Operations,Régul,Other
+EC-fa62509272,CREX PNC,Crew Experience & Operations,Régul,Traitement IRG
+EC-660a7c0545,CREX PNC,Crew Experience & Operations,Situation dangeureuse pour le Personnel,Situation dangeureuse pour le Personnel
+EC-dddc385c2b,CREX PNC,Crew Experience & Operations,Uniforme,Uniforme
+EC-1c97fd3a72,CREX PNC,Documentation / Procédures,Documentation papier,Documentation papier
+EC-81b8fc628d,CREX PNC,Documentation / Procédures,fiches CBC,fiches CBC
+EC-96451a221b,CREX PNC,Documentation / Procédures,Other,Other
+EC-d25db34e95,CREX PNC,Documentation / Procédures,Partie A,Partie A
+EC-2b38beb723,CREX PNC,Documentation / Procédures,Partie B,FCOM / QRH / Normal Checklist
+EC-25b54b486a,CREX PNC,Documentation / Procédures,Partie B,MSS
+EC-1d5d0037bc,CREX PNC,Documentation / Procédures,Partie B,NEB
+EC-4990e027e8,CREX PNC,Documentation / Procédures,Partie B,Other
+EC-86258576c7,CREX PNC,Documentation / Procédures,Recueil des Procédures PN,Recueil des Procédures PN
+EC-15d340d5fb,CREX PNC,Equipements à Bord,bac de doc,bac de doc
+EC-bb238c07a5,CREX PNC,Equipements à Bord,casque anti bruit,casque anti bruit
+EC-ded5bfb784,CREX PNC,Equipements à Bord,Casque fuel,Casque fuel
+EC-b1a9a55526,CREX PNC,Equipements à Bord,CHC,CHC
+EC-007a07fbb2,CREX PNC,Equipements à Bord,cintres,cintres
+EC-9f82868f7c,CREX PNC,Equipements à Bord,FlyPad Tray,FlyPad Tray
+EC-6067e2e1e8,CREX PNC,Equipements à Bord,gilet jaune,gilet jaune
+EC-a02844ccc1,CREX PNC,Equipements à Bord,Kit PAXI / PED bag / First aid kit,Kit PAXI / PED bag / First aid kit
+EC-6a8276fc38,CREX PNC,Equipements à Bord,Malette PNC,Other
+EC-0fee07b4a6,CREX PNC,Equipements à Bord,Malette PNC,PDC / spare carton sécurité
+EC-0073e99e7b,CREX PNC,Equipements à Bord,Malette PNC,spare menu / spare magazine
+EC-5b5bb04c28,CREX PNC,Equipements à Bord,Others,Others
+EC-295deeb611,CREX PNC,Equipements à Bord,Ped Bag / MRT tool / Survival kit / Desert kit / Défibrillateur,Ped Bag / MRT tool / Survival kit / Desert kit / Défibrillateur
+EC-0db0bc3fff,CREX PNC,Equipements à Bord,Pinces coupantes,Pinces coupantes
+EC-1a622a3e05,CREX PNC,Equipements à Bord,pochette,pochette
+EC-0381882ddc,CREX PNC,Equipements à Bord,porte document,porte document
+EC-df1be7cdf6,CREX PNC,Equipements à Bord,Rangement matériel Mobile Sécurité,Rangement matériel Mobile Sécurité
+EC-8ce91c7520,CREX PNC,Equipements à Bord,Seat pockets - Flight Safety Card,Dirty
+EC-ce30577de1,CREX PNC,Equipements à Bord,Seat pockets - Flight Safety Card,Missing
+EC-0c67e0ed9a,CREX PNC,Equipements à Bord,Seat pockets - Flight Safety Card,Other
+EC-817db3a5a1,CREX PNC,Equipements à Bord,Seat pockets - Flight Safety Card,Spares not according to standard
+EC-09a7bd0fb1,CREX PNC,Equipements à Bord,Seat pockets - Flight Safety Card,Torn
+EC-2eea2d5b90,CREX PNC,Equipements à Bord,Seat pockets - Flight Safety Card,Wrong version
+EC-0f806e8535,CREX PNC,Equipements à Bord,Spare Kit (Gilets - ceintures),Spare Kit (Gilets - ceintures)
+EC-cfdc3eeca1,CREX PNC,Equipements à Bord,Wireless IFE,Wireless IFE
+EC-50154e90c4,CREX PNC,Flight,Other,Other
+EC-8497e89771,CREX PNC,PPV,Equipments,Connexion Wifi / ordinateur PPV
+EC-51979fd68b,CREX PNC,PPV,Equipments,Eclairage
+EC-7e45cb977b,CREX PNC,PPV,Equipments,Fuite d'eau
+EC-a5207a3add,CREX PNC,PPV,Equipments,Nettoyage de la salle PPV
+EC-648a4b30b9,CREX PNC,PPV,Equipments,Other
+EC-d37ea3b908,CREX PNC,PPV,Other,Other
+EC-3f0e3ed304,CREX PNC,Dispatch / Dossier de vol / Suivi de vol,Other,Other
+EC-114a51b02d,CREX PNC,Ground handling,Handling staff,Claim
+EC-2cf28fe18e,CREX PNC,Ground handling,Handling staff,Congratulations
+EC-af91db2908,CREX PNC,Ground handling,Handling staff,Late
+EC-aae9626510,CREX PNC,Ground handling,Handling staff,Missing staff
+EC-96b00dd3f8,CREX PNC,Ground handling,Handling staff,Other
+EC-1821312bf9,CREX PNC,Ground handling,Operational Documents,Other
+EC-29e753957d,CREX PNC,Ground handling,Operational Documents,PDC (Load plan from Cabin Crew to Flight crew)
+EC-f21800770c,CREX PNC,Ground handling,Operational Documents,PIL
+EC-8b9f9e61e4,CREX PNC,Ground handling,Other,Other
+EC-926800af87,CREX PNC,Ground handling,Ramp Service,ACU
+EC-4da2ffab7d,CREX PNC,Ground handling,Ramp Service,Aircraft Marshalling
+EC-1faf2e3a13,CREX PNC,Ground handling,Ramp Service,Aircraft Safety Line
+EC-db99dbff70,CREX PNC,Ground handling,Ramp Service,Ambulift
+EC-49b3030696,CREX PNC,Ground handling,Ramp Service,Anti/De-icing
+EC-5ee6138fce,CREX PNC,Ground handling,Ramp Service,ASU
+EC-7c84d3fb71,CREX PNC,Ground handling,Ramp Service,AVIH
+EC-eb36ddd5a5,CREX PNC,Ground handling,Ramp Service,Baggage beltloaders
+EC-7190062337,CREX PNC,Ground handling,Ramp Service,Baggage carts
+EC-2ec07a34e3,CREX PNC,Ground handling,Ramp Service,Baggage loading / unloading
+EC-df43bfb8db,CREX PNC,Ground handling,Ramp Service,Bus Passager
+EC-da446feaad,CREX PNC,Ground handling,Ramp Service,Bus/Navette PEQ
+EC-79e6e8ebd9,CREX PNC,Ground handling,Ramp Service,Cabin luggage loaded to hold
+EC-3ef2b06b67,CREX PNC,Ground handling,Ramp Service,Chocks / Cones
+EC-5b09ede45f,CREX PNC,Ground handling,Ramp Service,Dangerous Goods
+EC-5de931c981,CREX PNC,Ground handling,Ramp Service,Dispatcher
+EC-7fd9826c83,CREX PNC,Ground handling,Ramp Service,Fueling
+EC-0695f627a7,CREX PNC,Ground handling,Ramp Service,GPU
+EC-03511632b9,CREX PNC,Ground handling,Ramp Service,Headset
+EC-c9ef7b0f88,CREX PNC,Ground handling,Ramp Service,HUM
+EC-1d21b90bd6,CREX PNC,Ground handling,Ramp Service,Jetway
+EC-a779e4eea1,CREX PNC,Ground handling,Ramp Service,Lavatory Drainage
+EC-33458196ac,CREX PNC,Ground handling,Ramp Service,Other
+EC-3037142154,CREX PNC,Ground handling,Ramp Service,Potable Water
+EC-3bdeecb02d,CREX PNC,Ground handling,Ramp Service,Special Load
+EC-f3991adafc,CREX PNC,Ground handling,Ramp Service,Stairs
+EC-0433a0e362,CREX PNC,Ground handling,Ramp Service,Towing or Pushback
+EC-50307db726,CREX PNC,Ground handling,Ramp Service,Unappropriate vehicule/equipment within Stand Safety Line
+EC-32a62a5b6c,CREX PNC,Ground handling,Ramp Service,Visual Guidance System
+EC-e5dd1aef07,CREX PNC,Ground handling,Ramp Service,WIWO
+EC-d12c143a85,CREX PNC,iPad/EFB,Connectivity (4G),CabinPad
+EC-2246f8867a,CREX PNC,iPad/EFB,Connectivity (4G),EFB
+EC-f04ae49a3f,CREX PNC,iPad/EFB,Connectivity (4G),PilotPad
+EC-7100084159,CREX PNC,iPad/EFB,Hardware (Machine ou Cable),CabinPad / PilotPad
+EC-d116073c4c,CREX PNC,iPad/EFB,Hardware (Machine ou Cable),Cable iPad
+EC-25b06fbcff,CREX PNC,iPad/EFB,Hardware (Machine ou Cable),EFB
+EC-387d8d7a2b,CREX PNC,iPad/EFB,Other,Other
+EC-5c8b1ebe53,CREX PNC,iPad/EFB,Software (Applications),Aviobook
+EC-c89247d876,CREX PNC,iPad/EFB,Software (Applications),Aviocabin
+EC-5b60cae41b,CREX PNC,iPad/EFB,Software (Applications),Crew Connect
+EC-84ad681fcb,CREX PNC,iPad/EFB,Software (Applications),DocuNet
+EC-4bfb24d2bb,CREX PNC,iPad/EFB,Software (Applications),eWas
+EC-3a66778997,CREX PNC,iPad/EFB,Software (Applications),Lido
+EC-d5c4a5f83b,CREX PNC,iPad/EFB,Software (Applications),My Fuel Coach
+EC-58c9d94dee,CREX PNC,iPad/EFB,Software (Applications),Okta Mobile
+EC-594fbeb36a,CREX PNC,iPad/EFB,Software (Applications),OPT
+EC-a5f7a4b2b2,CREX PNC,iPad/EFB,Software (Applications),Other
+EC-22b14c4429,CREX PNC,Maintenance,Maintenance programmée,Other
+EC-bc45b7b5f1,CREX PNC,Maintenance,Other,Other
+EC-187331d768,CREX PNC,Maintenance,Panne / Anomalie Technique,Cabine
+EC-de7bca2717,CREX PNC,Maintenance,Panne / Anomalie Technique,Extérieur - Moteur
+EC-3b2c02feb5,CREX PNC,Maintenance,Panne / Anomalie Technique,Extérieur - Other
+EC-e134e950a7,CREX PNC,Maintenance,Panne / Anomalie Technique,Extérieur - Structure
+EC-47e7cf523d,CREX PNC,Maintenance,Panne / Anomalie Technique,Other
+EC-94a372d1c4,CREX PNC,Maintenance,Problème documentaire,ACL
+EC-f8c5c1066c,CREX PNC,Maintenance,Problème documentaire,Other
+EC-eb05e7e3d1,CREX PNC,Maintenance,Problème Service/Communication,Problème Service/Communication
+EC-29fd17482c,CREX PNC,PAX Handling / Customer Experience,Boarding,Late Boarding due to Crew
+EC-952e8709da,CREX PNC,PAX Handling / Customer Experience,Boarding,Late Boarding due to Handling Staff
+EC-4c2e49281c,CREX PNC,PAX Handling / Customer Experience,Boarding,Late Boarding due to Long Disembarkation
+EC-1377a48391,CREX PNC,PAX Handling / Customer Experience,Boarding,Late Boarding due to Passenger
+EC-93858e3284,CREX PNC,PAX Handling / Customer Experience,Boarding,Late Boarding due to PRM Assistance delay
+EC-c6f3ef8c98,CREX PNC,PAX Handling / Customer Experience,Boarding,Late Boarding due to Special Request
+EC-25d016fe26,CREX PNC,PAX Handling / Customer Experience,Boarding,Long Boarding due to Document Check
+EC-e6142c4b68,CREX PNC,PAX Handling / Customer Experience,Boarding,Long Boarding due to Hand Luggage Policy
+EC-19e6199e13,CREX PNC,PAX Handling / Customer Experience,Boarding,Long Boarding due to Lack of Staff
+EC-f013b269dd,CREX PNC,PAX Handling / Customer Experience,Boarding,Long Boarding due to Passenger(s)
+EC-9750cdaf2b,CREX PNC,PAX Handling / Customer Experience,Boarding,Long Boarding due to PRM Boarding
+EC-d5f5ec9bca,CREX PNC,PAX Handling / Customer Experience,Boarding,Other
+EC-37afb8f383,CREX PNC,PAX Handling / Customer Experience,Boarding,Pre-Boarding not according to standard
+EC-38c83a1cb5,CREX PNC,PAX Handling / Customer Experience,Boarding,Pre-Boarding not done
+EC-d79e0c0a43,CREX PNC,PAX Handling / Customer Experience,Check-in,Check-in desk at the airport
+EC-e0f21a3489,CREX PNC,PAX Handling / Customer Experience,Check-in,Kiosk at the airport
+EC-bec614e0c4,CREX PNC,PAX Handling / Customer Experience,Check-in,Online
+EC-555d54ea97,CREX PNC,PAX Handling / Customer Experience,Check-in,Other
+EC-bebaf161d9,CREX PNC,PAX Handling / Customer Experience,Communication with passengers,English not sufficient
+EC-8b3a9d1cb1,CREX PNC,PAX Handling / Customer Experience,Communication with passengers,Information communicated not complete
+EC-e0daa9cb61,CREX PNC,PAX Handling / Customer Experience,Communication with passengers,No information communicated
+EC-1a1413903a,CREX PNC,PAX Handling / Customer Experience,Communication with passengers,Other
+EC-c57c2b0a0e,CREX PNC,PAX Handling / Customer Experience,Communication with passengers,Wrong information communicated
+EC-90d9bd9439,CREX PNC,PAX Handling / Customer Experience,Complaint Pax,Complaint Pax
+EC-4ca7caa30f,CREX PNC,PAX Handling / Customer Experience,Counting (comptage),Other
+EC-aa7020a08f,CREX PNC,PAX Handling / Customer Experience,Counting (comptage),Problème de Comptage
+EC-80aec8e51d,CREX PNC,PAX Handling / Customer Experience,Counting (comptage),Procedure
+EC-499a40f25c,CREX PNC,PAX Handling / Customer Experience,Disembarkation,Late Disembarkation due to Crew
+EC-1a09c6a602,CREX PNC,PAX Handling / Customer Experience,Disembarkation,Late Disembarkation due to Handling Equipment
+EC-70b135b182,CREX PNC,PAX Handling / Customer Experience,Disembarkation,Late Disembarkation due to Handling Staff
+EC-4765dc5895,CREX PNC,PAX Handling / Customer Experience,Disembarkation,Late Disembarkation due to PRM Assistance delay
+EC-01bb6719d4,CREX PNC,PAX Handling / Customer Experience,Disembarkation,Late Disembarkation due to Special Request
+EC-0c74803d16,CREX PNC,PAX Handling / Customer Experience,Disembarkation,Long Disembarkation due to Passengers
+EC-4e76c26c53,CREX PNC,PAX Handling / Customer Experience,Disembarkation,Long Disembarkation due to PRM
+EC-7e261afb86,CREX PNC,PAX Handling / Customer Experience,Disembarkation,Thumb up not performed
+EC-2b7df3e983,CREX PNC,PAX Handling / Customer Experience,Gate closing,Late/Long Gate Closing due to Late Acceptance of Passenger
+EC-49a5a205a7,CREX PNC,PAX Handling / Customer Experience,Gate closing,Long Gate Closing due to Headcount
+EC-7f1afddc5f,CREX PNC,PAX Handling / Customer Experience,Gate closing,Long Gate Closing due to Incorrect Figures
+EC-0bba21d86b,CREX PNC,PAX Handling / Customer Experience,Gate closing,Long Gate Closing due to Passenger Seating
+EC-7f6ce33893,CREX PNC,PAX Handling / Customer Experience,Gate closing,Other
+EC-91a7a89375,CREX PNC,PAX Handling / Customer Experience,GESTE COMMERCIAL,GESTE COMMERCIAL
+EC-0e1eaeec7c,CREX PNC,PAX Handling / Customer Experience,IT (outils informatique),BAG TAG Printer
+EC-a51c751905,CREX PNC,PAX Handling / Customer Experience,IT (outils informatique),Boarding Pass Printer
+EC-0f3bc6a206,CREX PNC,PAX Handling / Customer Experience,IT (outils informatique),Gate/ Boarding Pass Reader
+EC-2f1dc9ffad,CREX PNC,PAX Handling / Customer Experience,IT (outils informatique),GoNow
+EC-57d0a0a9ac,CREX PNC,PAX Handling / Customer Experience,IT (outils informatique),Local DCS
+EC-c8742bd3ac,CREX PNC,PAX Handling / Customer Experience,IT (outils informatique),Other
+EC-43d0cb993e,CREX PNC,PAX Handling / Customer Experience,IT (outils informatique),PIL Printer
+EC-029142cc1d,CREX PNC,PAX Handling / Customer Experience,Luggage,Hand Luggage Offloaded to Hold
+EC-bc3d23f2f2,CREX PNC,PAX Handling / Customer Experience,Luggage,Hand Luggage Policy - General remarks
+EC-25c3f83243,CREX PNC,PAX Handling / Customer Experience,Luggage,Hand Luggage Policy not applied by Gate Agents
+EC-6cdb550f21,CREX PNC,PAX Handling / Customer Experience,Luggage,Hand Luggage Policy not followed by Passenger
+EC-cc1a91a2ca,CREX PNC,PAX Handling / Customer Experience,Luggage,Hold Luggage
+EC-c4188f9300,CREX PNC,PAX Handling / Customer Experience,Luggage,Hold Luggage TAG
+EC-400734eeb0,CREX PNC,PAX Handling / Customer Experience,Luggage,Labels
+EC-b9f06bf6ae,CREX PNC,PAX Handling / Customer Experience,Luggage,Luggage sorting
+EC-321a072a3b,CREX PNC,PAX Handling / Customer Experience,Luggage,Other
+EC-a631eb7c29,CREX PNC,PAX Handling / Customer Experience,Medical care,Medical Assistance during Flight
+EC-06175e417e,CREX PNC,PAX Handling / Customer Experience,Medical care,Medical Assistance on Ground
+EC-6da25ee89f,CREX PNC,PAX Handling / Customer Experience,Medical care,Other
+EC-6c613ddb94,CREX PNC,PAX Handling / Customer Experience,My Transavia Moment,My Transavia Moment
+EC-1718bfa787,CREX PNC,PAX Handling / Customer Experience,Other,Other
+EC-fd3e9d74bd,CREX PNC,PAX Handling / Customer Experience,Seating,Double Seating
+EC-6c6b11ed2c,CREX PNC,PAX Handling / Customer Experience,Seating,Error in Seat Assignment
+EC-581848b4c9,CREX PNC,PAX Handling / Customer Experience,Seating,Exit Rows
+EC-13c09f48cf,CREX PNC,PAX Handling / Customer Experience,Seating,Front Rows
+EC-b2fe81ba45,CREX PNC,PAX Handling / Customer Experience,Seating,Incorrect Seat on Boarding Pass
+EC-6778946deb,CREX PNC,PAX Handling / Customer Experience,Seating,Other
+EC-15ec02c45e,CREX PNC,PAX Handling / Customer Experience,Seating,Seat Change on Crew Request
+EC-c6a83596b6,CREX PNC,PAX Handling / Customer Experience,Seating,Seat Change on Passenger Request
+EC-c4ae03ebad,CREX PNC,PAX Handling / Customer Experience,Special Flight,AdHoc
+EC-f46f7ad1eb,CREX PNC,PAX Handling / Customer Experience,Special Flight,Other
+EC-c085133f77,CREX PNC,PAX Handling / Customer Experience,Special Flight,TLV
+EC-03a77367a9,CREX PNC,PAX Handling / Customer Experience,Special Passenger,BLND
+EC-7304b47e16,CREX PNC,PAX Handling / Customer Experience,Special Passenger,CHD
+EC-1fd6816361,CREX PNC,PAX Handling / Customer Experience,Special Passenger,DEAF
+EC-73ab02e730,CREX PNC,PAX Handling / Customer Experience,Special Passenger,DEPA/DEPU
+EC-52ded4acaf,CREX PNC,PAX Handling / Customer Experience,Special Passenger,GP
+EC-50bc3545f6,CREX PNC,PAX Handling / Customer Experience,Special Passenger,INAD
+EC-7f1419452a,CREX PNC,PAX Handling / Customer Experience,Special Passenger,INFT
+EC-9e0d19216d,CREX PNC,PAX Handling / Customer Experience,Special Passenger,MAX
+EC-a09e42f772,CREX PNC,PAX Handling / Customer Experience,Special Passenger,Multiple Special Passengers Involved
+EC-9c7f611dd1,CREX PNC,PAX Handling / Customer Experience,Special Passenger,OPD
+EC-17d890f0a2,CREX PNC,PAX Handling / Customer Experience,Special Passenger,Other
+EC-883cd32deb,CREX PNC,PAX Handling / Customer Experience,Special Passenger,OXYG
+EC-56974f6f74,CREX PNC,PAX Handling / Customer Experience,Special Passenger,PETC
+EC-c56af05943,CREX PNC,PAX Handling / Customer Experience,Special Passenger,SVAN
+EC-5789df0ede,CREX PNC,PAX Handling / Customer Experience,Special Passenger,UMNR
+EC-6e3424bdc0,CREX PNC,PAX Handling / Customer Experience,Special Passenger,VIP
+EC-ed789d355e,CREX PNC,PAX Handling / Customer Experience,Special Passenger,WCHC
+EC-bf43257c2c,CREX PNC,PAX Handling / Customer Experience,Special Passenger,WCHR
+EC-b4ff9d273b,CREX PNC,PAX Handling / Customer Experience,Special Passenger,WCHS
+EC-4a3d4f0025,CREX PNC,PAX Handling / Customer Experience,Special Passenger,XCM
+EC-cb9491b04b,CREX PNC,PAX Handling / Customer Experience,Ticketing,Other
+EC-17c27493af,CREX PNC,PAX Handling / Customer Experience,Ticketing,Ticketing issue due to the Call Center
+EC-579a49f444,CREX PNC,PAX Handling / Customer Experience,Ticketing,Ticketing issue due to the Company
+EC-beec4ea9fb,CREX PNC,PAX Handling / Customer Experience,Ticketing,Ticketing issue due to the Passenger
+EC-82b6a70278,CREX PNC,PAX Handling / Customer Experience,Ticketing,Ticketing issue due to the Ticketing Desk
+EC-e5b9ae5eed,CREX PNC,PAX Handling / Customer Experience,Welfare,Other
+EC-ed3d730332,CREX PNC,PAX Handling / Customer Experience,Welfare,Voucher Expired
+EC-59036b9b70,CREX PNC,PAX Handling / Customer Experience,Welfare,Voucher Unusable
+EC-855cab1f50,CREX PNC,PAX Handling / Customer Experience,Welfare,Voucher Value
+EC-80e473f08c,CREX PNC,Sûreté,Badge aéroportuaire,Badge aéroportuaire
+EC-481a0c98a9,CREX PNC,Sûreté,INAD,INAD
+EC-d2288dd520,CREX PNC,Sûreté,Other,Other
+EC-00d7c3ffe8,CREX PNC,Sûreté,Pastillage,Pastillage
+EC-67b9f027ca,CREX PNC,Sûreté,PIF / PAF,PIF / PAF
+EC-4df7cb9f95,Ground Safety Report,Ground Operations,Access to aircraft,Cabin door open on the void
+EC-9e15d7eec3,Ground Safety Report,Ground Operations,Access to aircraft,Cabin door opening procedure
+EC-fe3e76b32d,Ground Safety Report,Ground Operations,Access to aircraft,Incorrect positionning - Airbridge/Gate
+EC-76bd4bcb18,Ground Safety Report,Ground Operations,Access to aircraft,Incorrect positionning - Stairs
+EC-61eaac64a7,Ground Safety Report,Ground Operations,Access to aircraft,PAX sent on stairs door closed
+EC-d1de6180a9,Ground Safety Report,Ground Operations,Access to aircraft,PAX sent on stairs door not secured
+EC-a31f23646c,Ground Safety Report,Ground Operations,Aircraft Damage,Aft hold door
+EC-b06b84685d,Ground Safety Report,Ground Operations,Aircraft Damage,Aft left doot
+EC-de235f4092,Ground Safety Report,Ground Operations,Aircraft Damage,Aft right door
+EC-a34dec3cd9,Ground Safety Report,Ground Operations,Aircraft Damage,Front hold door
+EC-110e1e768a,Ground Safety Report,Ground Operations,Aircraft Damage,Front left door
+EC-206e9c62cc,Ground Safety Report,Ground Operations,Aircraft Damage,Front right door
+EC-5eff59c427,Ground Safety Report,Ground Operations,Aircraft Damage,Fuselage
+EC-fbf986abca,Ground Safety Report,Ground Operations,Aircraft Damage,GPU panel
+EC-32a2193cef,Ground Safety Report,Ground Operations,Aircraft Damage,Landing Gear
+EC-60f9d5d0dc,Ground Safety Report,Ground Operations,Aircraft Damage,Left engine
+EC-e94555f20e,Ground Safety Report,Ground Operations,Aircraft Damage,Nose wheel
+EC-7a5abbc00d,Ground Safety Report,Ground Operations,Aircraft Damage,Right engine
+EC-9ca5d1fed8,Ground Safety Report,Ground Operations,Aircraft Damage,Right wing
+EC-e960bdb0f6,Ground Safety Report,Ground Operations,Aircraft Damage,Unreported Aircraft Damage
+EC-22bc858a76,Ground Safety Report,Ground Operations,Aircraft Servicing / Equipment,Stand Obstructed by Ground Equipment
+EC-5fe15eacc6,Ground Safety Report,Ground Operations,Aircraft Servicing / Equipment,Unavailability or unserviceability of Equipment
+EC-3f11dece14,Ground Safety Report,Ground Operations,Aircraft Servicing / Equipment,Vehicle Operating Standards
+EC-5e60061f07,Ground Safety Report,Ground Operations,Arrival and departure procedures,Cones not positioned (correctly)
+EC-0022836cd1,Ground Safety Report,Ground Operations,Arrival and departure procedures,Door/Panel/Locks left open
+EC-5dbd5b36ae,Ground Safety Report,Ground Operations,Arrival and departure procedures,Incorrect chockspositionning
+EC-190254efc1,Ground Safety Report,Ground Operations,Arrival and departure procedures,Marshalling / VDGS
+EC-23ae10dae2,Ground Safety Report,Ground Operations,Arrival and departure procedures,Staff Approached Aircraft with Anti-Col Light On
+EC-e17c6e198c,Ground Safety Report,Ground Operations,Arrival and departure procedures,Walkaround inspection
+EC-6921e88764,Ground Safety Report,Ground Operations,Baggage,AVIH
+EC-4cfe832f9d,Ground Safety Report,Ground Operations,Baggage,Baggage - Other
+EC-00f2e014b2,Ground Safety Report,Ground Operations,Baggage,Baggage Handling
+EC-824b86dd92,Ground Safety Report,Ground Operations,Baggage,Baggage on board not on the FCIS
+EC-9b70952039,Ground Safety Report,Ground Operations,Baggage,Incorrect hold distribution
+EC-b2e015b577,Ground Safety Report,Ground Operations,Baggage,Incorrect order of (un)loading
+EC-a2bb731193,Ground Safety Report,Ground Operations,Baggage,Loading above red line
+EC-f57221f379,Ground Safety Report,Ground Operations,Baggage,Nets broken
+EC-baa6dbf504,Ground Safety Report,Ground Operations,Baggage,Nets open
+EC-153206260b,Ground Safety Report,Ground Operations,Baggage,Unsecured Items in the Hold
+EC-23c84962e0,Ground Safety Report,Ground Operations,Dangerous Goods Occurrence,Dangerous Goods Checks
+EC-7b8c58cb72,Ground Safety Report,Ground Operations,Dangerous Goods Occurrence,Dangerous Goods in the cabin
+EC-24de0ff62c,Ground Safety Report,Ground Operations,Dangerous Goods Occurrence,Dangerous Goods in the hold
+EC-57da01f074,Ground Safety Report,Ground Operations,De-Icing,De-icing document not available
+EC-211d83d880,Ground Safety Report,Ground Operations,De-Icing,Glycol on galley
+EC-2b9ac91e1a,Ground Safety Report,Ground Operations,De-Icing,Glycol on ramp
+EC-3298787ee1,Ground Safety Report,Ground Operations,De-Icing,Glycol on stairs
+EC-6a56028556,Ground Safety Report,Ground Operations,De-Icing,HOT exceeded
+EC-c8891ca4f4,Ground Safety Report,Ground Operations,De-Icing,Spray in unauthorized equipment or part of the A/C
+EC-433f79b0e7,Ground Safety Report,Ground Operations,Flight/Ground Crew Communication,Flight/Ground Crew Communication
+EC-230ac2afbc,Ground Safety Report,Ground Operations,FOD,FOD Check
+EC-bcc07e855c,Ground Safety Report,Ground Operations,FOD,FOD in Hold
+EC-001c39bc74,Ground Safety Report,Ground Operations,FOD,FOD on Ramp
+EC-6deaffccba,Ground Safety Report,Ground Operations,Other,Other
+EC-c836558842,Ground Safety Report,Ground Operations,Passenger,Child / PMR seated at an emergency exit
+EC-371e0383e4,Ground Safety Report,Ground Operations,Passenger,Incorrect passenger distribution
+EC-f591e5c2b5,Ground Safety Report,Ground Operations,Passenger,Passenger Handling
+EC-315158f0a7,Ground Safety Report,Ground Operations,Passenger,Passenger on board not on the FCIS
+EC-c08df11b80,Ground Safety Report,Ground Operations,Passenger,Two babies same row
+EC-2e4dc0f41b,Ground Safety Report,Ground Operations,Pushback,Misunderstanding between peq and ground
+EC-2396e5bd86,Ground Safety Report,Ground Operations,Pushback,Parking Brake not released
+EC-fca2dcac6e,Ground Safety Report,Ground Operations,Pushback,Pushback Clearance not respected
+EC-d9563d153d,Ground Safety Report,Ground Operations,Pushback,Pushback without crew authorization
+EC-ad382bf517,Ground Safety Report,Ground Operations,Pushback,Steering pin forgotten
+EC-03bafdbe63,Ground Safety Report,Ground Operations,Pushback,Towbar failure
+EC-17c8a57d98,Ground Safety Report,Ground Operations,Refuelling,Error in uplift
+EC-19272932cc,Ground Safety Report,Ground Operations,Refuelling,Fuel spilling during refuelling
+EC-f11a77652f,Ground Safety Report,Ground Operations,Refuelling,Fuel truck connected without contact with pilots
+EC-3b496e5a68,Ground Safety Report,Ground Operations,Refuelling,No supervision from coordinator
+EC-31342b5482,Ground Safety Report,Ground Operations,Refuelling,Procedures not followed
+EC-86586cd780,Ground Safety Report,Ground Operations,Refuelling,Wrong fuel quantity
+EC-2656518896,Ground Safety Report,Ground Operations,Unruly passenger,Unruly Passenger
+EC-71c0a34402,Ground Safety Report,Security,Aircraft Security / Sûreté aéronef,Aircraft Security / Sûreté aéronef
+EC-faee661bad,Ground Safety Report,Security,Airport Security / Sureté aéroportuaire,Airport infrastructure issue// Problème d'infrastructure aéroportuaire
+EC-6c1d9e6c4c,Ground Safety Report,Security,Airport Security / Sureté aéroportuaire,Airport Staff ID issue// Badge aéroportuaire non conforme
+EC-f6670557ab,Ground Safety Report,Security,Airport Security / Sureté aéroportuaire,Forgotten Item/bagage left on airside// Item/objet oublié et laissé en zone aéroportuaire
+EC-0a4f55634a,Ground Safety Report,Security,Airport Security / Sureté aéroportuaire,Ground staff improper actions/attitude // Action/comportement personnel sol incorrect
+EC-550d79500b,Ground Safety Report,Security,Airport Security / Sureté aéroportuaire,Inefficient passenger flow control// Mauvaise gestion du flux passager
+EC-397d2ddd2c,Ground Safety Report,Security,Airport Security / Sureté aéroportuaire,Poste Inspection Filtrage/Police Aux Frontières //Screening & Airport police
+EC-c295edfe00,Ground Safety Report,Security,Airport Security / Sureté aéroportuaire,Suspicious/lost item on Airside // Objet suspect/oublié sur zone aéroportuaire (hors aéronef)
+EC-149f78f718,Ground Safety Report,Security,Airport Security / Sureté aéroportuaire,Violation de la Zone Evolution Contrôlée // ZEC violation
+EC-b7d43fde70,Ground Safety Report,Security,COMAIL/COMAT,COMAIL/COMAT
+EC-8fb7e6aa44,Ground Safety Report,Security,Controls / Audits / Inspections,Audits/Controls/TSO
+EC-8e7da1a271,Ground Safety Report,Security,Crew Security / Sûreté Equipage,CMC & TCA Lost or stolen//CMC & TCA perdu ou volé
+EC-2d4805d077,Ground Safety Report,Security,Crew Security / Sûreté Equipage,Crew Circuit // Circuit équipage
+EC-1619ddea46,Ground Safety Report,Security,Crew Security / Sûreté Equipage,XCM or GP issue/ Problème Lié XCM ou GP
+EC-bad0bcef15,Ground Safety Report,Security,Cybersecurity // Cybersécurité,Cybersecurity // Cybersécurité
+EC-5352cf1f9b,Ground Safety Report,Security,Hold Baggage / Bagages de soute,Hold baggage issue/ Problème Bagage de soute
+EC-81f902c3fd,Ground Safety Report,Security,Hold Baggage / Bagages de soute,Hold baggage screening inspection // Inspection filtrage bagage soute
+EC-f1dfebfef0,Ground Safety Report,Security,Hold Baggage / Bagages de soute,Passenger-luggage reconciliation // Rapprochement passager-bagage soute
+EC-2669ebf3be,Ground Safety Report,Security,Hold Baggage / Bagages de soute,Prohibited items / Objets prohibés
+EC-82d76c9482,Ground Safety Report,Security,Hold Baggage / Bagages de soute,Tagless baggage // Bagage non-étiqueté
+EC-0ecbf8af95,Ground Safety Report,Security,PAX No-show issue// Problème PAX No-show,PAX No-Show with luggage in hold // PAX No-Show avec bagage en soute
+EC-fc5341bba7,Ground Safety Report,Security,PAX No-show issue// Problème PAX No-show,PAX registered as No-Show but boarded in the system // PAX en statut No-show mais boardé dans le système
+EC-470e1dc813,Ground Safety Report,Security,PAX No-show issue// Problème PAX No-show,PAX registered as No-Show but on board // PAX en statut No-show à bord
+EC-6c0ac59831,Maintenance Safety Report,Part 145,A/C left in wrong configuration,Access left open
+EC-fc6baf8274,Maintenance Safety Report,Part 145,A/C left in wrong configuration,Area not cleaned after MNT
+EC-238f03d099,Maintenance Safety Report,Part 145,A/C left in wrong configuration,Breaker not pulled
+EC-8a2f85bce8,Maintenance Safety Report,Part 145,A/C left in wrong configuration,Breaker not replaced
+EC-4ba785b82d,Maintenance Safety Report,Part 145,A/C left in wrong configuration,FOD
+EC-bbf619c684,Maintenance Safety Report,Part 145,A/C left in wrong configuration,Other
+EC-45199da836,Maintenance Safety Report,Part 145,A/C left in wrong configuration,Stickers missing
+EC-fa6071cc85,Maintenance Safety Report,Part 145,A/C left in wrong configuration,Tag missing
+EC-c25cea6e8c,Maintenance Safety Report,Part 145,DDP / MEL,Incorrect maintenance action
+EC-a1ca1c5ee2,Maintenance Safety Report,Part 145,DDP / MEL,Incorrect MEL applied
+EC-1e93b46bcf,Maintenance Safety Report,Part 145,DDP / MEL,Incorrect MEL initialization
+EC-e64ebeb601,Maintenance Safety Report,Part 145,DDP / MEL,Maintenance DDP action not done
+EC-84c46195f4,Maintenance Safety Report,Part 145,DDP / MEL,MEL defer without RIE
+EC-b97bdd866c,Maintenance Safety Report,Part 145,DDP / MEL,MEL not incremented in the system
+EC-84440e400e,Maintenance Safety Report,Part 145,DDP / MEL,MEL not taken into account
+EC-884602a53e,Maintenance Safety Report,Part 145,DDP / MEL,MEL open in outstation incorrectly initialized in system
+EC-0003c5a3c6,Maintenance Safety Report,Part 145,DDP / MEL,MEL open in outstation not taken into account
+EC-47fc637e20,Maintenance Safety Report,Part 145,DDP / MEL,MEL overdue
+EC-31196f74e3,Maintenance Safety Report,Part 145,DDP / MEL,MEL Tolerance Error
+EC-95181a8f35,Maintenance Safety Report,Part 145,DDP / MEL,Modification of MEL setting in the system
+EC-449df6ccea,Maintenance Safety Report,Part 145,DDP / MEL,Other
+EC-d16ebf35a0,Maintenance Safety Report,Part 145,DDP / MEL,Wrong DDP applied
+EC-eb16438222,Maintenance Safety Report,Part 145,DDP / MEL,Wrong DDP rectification
+EC-3014fbd94a,Maintenance Safety Report,Part 145,Equipment,Equipment damaged
+EC-131e2f5a75,Maintenance Safety Report,Part 145,Equipment,Equipment incorrectly installed
+EC-0300a3c224,Maintenance Safety Report,Part 145,Equipment,Equipment inop not detected
+EC-985afe3016,Maintenance Safety Report,Part 145,Equipment,Equipment installed inop
+EC-52a79f11e3,Maintenance Safety Report,Part 145,Equipment,Equipment not installed
+EC-bdcdddf01c,Maintenance Safety Report,Part 145,Equipment,Equipment not tested
+EC-c00e308905,Maintenance Safety Report,Part 145,Equipment,Equipment overdue
+EC-d8c662b9ac,Maintenance Safety Report,Part 145,Equipment,Equipment released inoperative
+EC-7629d8e5b7,Maintenance Safety Report,Part 145,Equipment,FOD
+EC-2d6d0191a1,Maintenance Safety Report,Part 145,Equipment,Incorrect equipment installed
+EC-951e061783,Maintenance Safety Report,Part 145,Equipment,Installed equipment not traced
+EC-203bfa463d,Maintenance Safety Report,Part 145,Equipment,Other
+EC-924fa99caa,Maintenance Safety Report,Part 145,Equipment,Poor equipment inspection
+EC-217aca4fe2,Maintenance Safety Report,Part 145,Equipment,Wrong P/N installed
+EC-411987ad23,Maintenance Safety Report,Part 145,Maintenance documentation,ADR not filled / updated
+EC-63f6345571,Maintenance Safety Report,Part 145,Maintenance documentation,AFL or ACL not filled
+EC-ed98cc0cec,Maintenance Safety Report,Part 145,Maintenance documentation,HIL not filled / updated
+EC-33e79bee83,Maintenance Safety Report,Part 145,Maintenance documentation,Improper application of maintenance documentation
+EC-86fc3ff961,Maintenance Safety Report,Part 145,Maintenance documentation,Improper maintenance documentation
+EC-7366827c45,Maintenance Safety Report,Part 145,Maintenance documentation,Incomplete DFP filling
+EC-0a242898e1,Maintenance Safety Report,Part 145,Maintenance documentation,Incomplete maintenance documentation
+EC-85056b33ff,Maintenance Safety Report,Part 145,Maintenance documentation,Incorrect DFP filling
+EC-b14c74f264,Maintenance Safety Report,Part 145,Maintenance documentation,Incorrect maintenance documentation used
+EC-1531cd6206,Maintenance Safety Report,Part 145,Maintenance documentation,Misinterpretation of the documentation
+EC-a96ec4d6ef,Maintenance Safety Report,Part 145,Maintenance documentation,Other
+EC-ab9dd1583b,Maintenance Safety Report,Part 145,Maintenance documentation,Wrong documentation on board
+EC-35e9047de7,Maintenance Safety Report,Part 145,Task execution,AMM not followed
+EC-eb82cef1ec,Maintenance Safety Report,Part 145,Task execution,Equipment damaged during task execution
+EC-eca2d4cafa,Maintenance Safety Report,Part 145,Task execution,FOD
+EC-c2bdbb6496,Maintenance Safety Report,Part 145,Task execution,Improper maintenance action
+EC-ad251f3c27,Maintenance Safety Report,Part 145,Task execution,Incomplete maintenance action
+EC-bc7404e165,Maintenance Safety Report,Part 145,Task execution,Incorrect FIM used
+EC-2403660dc0,Maintenance Safety Report,Part 145,Task execution,Inspection not performed
+EC-1abe4f3519,Maintenance Safety Report,Part 145,Task execution,Maintenance action done partially
+EC-4e26218b64,Maintenance Safety Report,Part 145,Task execution,Other
+EC-8095e002b7,Maintenance Safety Report,Part 145,Task execution,Task not performed
+EC-daf1d887d6,Maintenance Safety Report,Part 145,Task execution,Task realized by unauthorized engineer
+EC-66430b0d19,Maintenance Safety Report,Part 145,Task execution,Test not performed
+EC-7b489738f7,Maintenance Safety Report,Part 145,Task execution,Wrong product used during maintenance action
+EC-2b1a0b3b4a,Maintenance Safety Report,Part 145,Wrong cockpit configuration,Air conditionning pack switches
+EC-777a6257fb,Maintenance Safety Report,Part 145,Wrong cockpit configuration,Cab/Util
+EC-87fadb2275,Maintenance Safety Report,Part 145,Wrong cockpit configuration,Crossfeed selector
+EC-ebef517062,Maintenance Safety Report,Part 145,Wrong cockpit configuration,Emer ligh
+EC-883bc6bb93,Maintenance Safety Report,Part 145,Wrong cockpit configuration,Engine bleed air switches
+EC-87bbe0d896,Maintenance Safety Report,Part 145,Wrong cockpit configuration,Engine start levers
+EC-1ea50a0141,Maintenance Safety Report,Part 145,Wrong cockpit configuration,Equipment cooling switches
+EC-b8014fb8e1,Maintenance Safety Report,Part 145,Wrong cockpit configuration,Exterior lights
+EC-5804857ed1,Maintenance Safety Report,Part 145,Wrong cockpit configuration,Flight control switches
+EC-8919b20be7,Maintenance Safety Report,Part 145,Wrong cockpit configuration,Flight deck access system
+EC-6c393f0609,Maintenance Safety Report,Part 145,Wrong cockpit configuration,Flight recorder switch
+EC-242d452622,Maintenance Safety Report,Part 145,Wrong cockpit configuration,Fuel pumps
+EC-071ef57e59,Maintenance Safety Report,Part 145,Wrong cockpit configuration,Hydraulic pumps
+EC-6e903b2a9d,Maintenance Safety Report,Part 145,Wrong cockpit configuration,IFE/Pax seat
+EC-8f7aedec03,Maintenance Safety Report,Part 145,Wrong cockpit configuration,Ignition select switch
+EC-840880315d,Maintenance Safety Report,Part 145,Wrong cockpit configuration,Isolation valve switch
+EC-3ac5374cb6,Maintenance Safety Report,Part 145,Wrong cockpit configuration,Navigation transfer
+EC-730d24e3cd,Maintenance Safety Report,Part 145,Wrong cockpit configuration,Other
+EC-2dc85267f8,Maintenance Safety Report,Part 145,Wrong cockpit configuration,Overheat detector
+EC-1aa77f51b1,Maintenance Safety Report,Part 145,Wrong cockpit configuration,Oxygen masks
+EC-367ac1f494,Maintenance Safety Report,Part 145,Wrong cockpit configuration,Pressurization mode selector
+EC-8706236733,Maintenance Safety Report,Part 145,Wrong cockpit configuration,Recirc fan switches
+EC-4ebd2662d6,Maintenance Safety Report,Part 145,Wrong cockpit configuration,Transponder panel
+EC-1b00d8a79b,Maintenance Safety Report,Part 145,Wrong cockpit configuration,Trim air switch
+EC-e9b36057dc,Maintenance Safety Report,Part 145,Wrong cockpit configuration,Weather radar panel
+EC-b164878fcf,Maintenance Safety Report,Part CAMO,Maintenance documentation,CAMO documentation not on board
+EC-7a3970da16,Maintenance Safety Report,Part CAMO,Maintenance documentation,Documentation not updated by CAMO
+EC-62585787ff,Maintenance Safety Report,Part CAMO,Maintenance documentation,Improper application of maintenance documentation
+EC-5855daf1e2,Maintenance Safety Report,Part CAMO,Maintenance documentation,Improper maintenance documentation
+EC-b7bd466b7b,Maintenance Safety Report,Part CAMO,Maintenance documentation,Incomplete maintenance documentation
+EC-33e3c093f2,Maintenance Safety Report,Part CAMO,Maintenance documentation,Incorrect maintenance documentation used
+EC-f8454c8c8e,Maintenance Safety Report,Part CAMO,Maintenance documentation,Misinterpretation of the documentation
+EC-7ab4b356aa,Maintenance Safety Report,Part CAMO,Maintenance documentation,Other
+EC-409fd26906,Maintenance Safety Report,Part CAMO,Maintenance documentation,Wrong documentation on board
+EC-21e94e1a94,Maintenance Safety Report,Part CAMO,Maintenance program and reliability,Documentation not updated by CAMO
+EC-16d49add74,Maintenance Safety Report,Part CAMO,Maintenance program and reliability,Improper application of aircraft maintenance limits.
+EC-16feaae04c,Maintenance Safety Report,Part CAMO,Maintenance program and reliability,Incorrect application of aircraft maintenance intervals.
+EC-83eceaf9e9,Maintenance Safety Report,Part CAMO,Maintenance program and reliability,Incorrect control of reliability
+EC-b410489a8c,Maintenance Safety Report,Part CAMO,Maintenance program and reliability,Incorrect maintenance procedures
+EC-dba44f4333,Maintenance Safety Report,Part CAMO,Maintenance program and reliability,Misleading applicable maintenance procedures
+EC-abd5abd2dd,Maintenance Safety Report,Part CAMO,Maintenance program and reliability,Other
+EC-7bea37947b,Maintenance Safety Report,Part CAMO,Maintenance program and reliability,Reliability problem
+EC-cace478240,Maintenance Safety Report,Part CAMO,Maintenance program and reliability,TRAX error
+EC-3fbf0494a5,Maintenance Safety Report,Part CAMO,Maintenance task overdue,Defect not reported
+EC-4902457a79,Maintenance Safety Report,Part CAMO,Maintenance task overdue,E/C in pending
+EC-0da06cd1ed,Maintenance Safety Report,Part CAMO,Maintenance task overdue,E/C without TaskCards
+EC-c2844928e3,Maintenance Safety Report,Part CAMO,Maintenance task overdue,Error in scheduling a task
+EC-eb6ee57812,Maintenance Safety Report,Part CAMO,Maintenance task overdue,Error in understanding a task
+EC-166264b27c,Maintenance Safety Report,Part CAMO,Maintenance task overdue,Modification in the setting of a task
+EC-8e32cf6cc1,Maintenance Safety Report,Part CAMO,Maintenance task overdue,Other
+EC-dd62c86045,Maintenance Safety Report,Part CAMO,Maintenance task overdue,Task closed without maintenance action
+EC-ea01108b0d,Maintenance Safety Report,Part CAMO,Maintenance task overdue,Task incorrectly initialized in system
+EC-13eacdc54e,Maintenance Safety Report,Part CAMO,Maintenance task overdue,Task not closed
+EC-bfb7a3449d,Maintenance Safety Report,Part CAMO,Maintenance task overdue,Task not incremented
+EC-300fdc8e26,Maintenance Safety Report,Part CAMO,Maintenance task overdue,Task not initialized in system
+EC-a7003328c0,Maintenance Safety Report,Part CAMO,Maintenance task overdue,Task not monitored
+EC-94c995d231,Maintenance Safety Report,Part CAMO,Maintenance task overdue,Task not scheduled
+EC-41dd5bed9d,Maintenance Safety Report,Part CAMO,Maintenance task overdue,Task not taken into account
+EC-928a2498cc,Cabin Safety Report,Cabin Operations,Autres évènements,Autres
+EC-df90a341a7,Cabin Safety Report,Cabin Operations,Equipement(s),Autres
+EC-68ede7e22f,Cabin Safety Report,Cabin Operations,Equipement(s),Equipement de sécurité inopérant/manquant
+EC-0e310a66a4,Cabin Safety Report,Cabin Operations,Equipement(s),Equipement de sécurité utilisé/préparé pour intervention
+EC-41019787ae,Cabin Safety Report,Cabin Operations,Equipement(s),"Equipement non-sécurisé (oubli taquet, fixation défectueuse, etc)"
+EC-7705cd301b,Cabin Safety Report,Cabin Operations,Equipement(s),Matériel hôtelier non conforme (ex : frein défectueux)
+EC-ada79e9048,Cabin Safety Report,Cabin Operations,Equipement(s),"Structurel (boiler, robinets, four, chauffe-eau, armoire toilette, etc)"
+EC-9488ce9dd8,Cabin Safety Report,Cabin Operations,Feu Fumée Odeur,Feu
+EC-f5df254f14,Cabin Safety Report,Cabin Operations,Feu Fumée Odeur,Fumée
+EC-d59c6e5420,Cabin Safety Report,Cabin Operations,Feu Fumée Odeur,Odeur isolée sans fumée
+EC-8eed71ea3c,Cabin Safety Report,Cabin Operations,Opérations sol,Autres
+EC-23c42dc06f,Cabin Safety Report,Cabin Operations,Opérations sol,Chemin d'accès/balisage
+EC-e16cf26e84,Cabin Safety Report,Cabin Operations,Opérations sol,Présence de glycol
+EC-61d084515e,Cabin Safety Report,Cabin Operations,Opérations sol,Seating
+EC-7fcdb0a577,Cabin Safety Report,Cabin Operations,Opérations sol,Supervision Embarquement/Débarquement
+EC-dd9fc2e458,Cabin Safety Report,Cabin Operations,Portes et issues,Armement/Désarmement
+EC-b58caa7932,Cabin Safety Report,Cabin Operations,Portes et issues,Evacuation ou entrave potentielle à l'évacuation
+EC-5f6b727e40,Cabin Safety Report,Cabin Operations,Portes et issues,Non-respect de la mise en place/retrait MAC
+EC-e08dedac06,Cabin Safety Report,Cabin Operations,Portes et issues,Non-respect procédure ouverture/fermeture portes
+EC-d6a85e6523,Cabin Safety Report,Cabin Operations,Portes et issues,Porte INOP ou condamnée
+EC-7bb7f691b8,Cabin Safety Report,Cabin Operations,Portes et issues,Porte ouverte sur le vide
+EC-fd7aa0f17a,Cabin Safety Report,Cabin Operations,Situation avec action équipage,Aterrissage dur
+EC-98718da848,Cabin Safety Report,Cabin Operations,Situation avec action équipage,Check cabine atterrissage
+EC-a67f33351a,Cabin Safety Report,Cabin Operations,Situation avec action équipage,Check cabine décollage
+EC-936bdb8f29,Cabin Safety Report,Cabin Operations,Situation avec action équipage,Débarquement rapide
+EC-8f96c078b2,Cabin Safety Report,Cabin Operations,Situation avec action équipage,Dépressurisation
+EC-a2ed69e996,Cabin Safety Report,Cabin Operations,Situation avec action équipage,Evacuation
+EC-45f52149cd,Cabin Safety Report,Cabin Operations,Situation avec action équipage,Freinage brusque au roulage
+EC-d39d67972d,Cabin Safety Report,Cabin Operations,Situation avec action équipage,Fuite carburant
+EC-46402f1898,Cabin Safety Report,Cabin Operations,Situation avec action équipage,Fuite d'eau/inondation
+EC-840250b8b4,Cabin Safety Report,Cabin Operations,Situation avec action équipage,Gestion PAX malade avec impact sécurité
+EC-d43bdabbf7,Cabin Safety Report,Cabin Operations,Situation avec action équipage,Incapacité PNT/PNC
+EC-b4e8f83f21,Cabin Safety Report,Cabin Operations,Situation avec action équipage,Incident MD
+EC-bf54672266,Cabin Safety Report,Cabin Operations,Situation avec action équipage,Phraséologie
+EC-77e0fb3e36,Cabin Safety Report,Cabin Operations,Situation avec action équipage,Préparation cabine
+EC-a521d38cd0,Cabin Safety Report,Cabin Operations,Situation avec action équipage,Problème technique
+EC-a5dfde6daa,Cabin Safety Report,Cabin Operations,Situation avec action équipage,QRP avec impact sécurité cabine
+EC-a6458e7884,Cabin Safety Report,Cabin Operations,Situation avec action équipage,Rejected TO
+EC-694e7ade67,Cabin Safety Report,Cabin Operations,Situation avec action équipage,Sortie de piste
+EC-6f4242fdb5,Cabin Safety Report,Cabin Operations,Situation avec action équipage,Toute autre situation au sol
+EC-5d3b41aba5,Cabin Safety Report,Cabin Operations,Situation avec action équipage,Toute autre situation en vol
+EC-7b50c80dc6,Cabin Safety Report,Cabin Operations,Situation avec action équipage,Traitement incident MD
+EC-9cf60ab136,Cabin Safety Report,Cabin Operations,Système avion inopérant,Autres
+EC-e83aae50ae,Cabin Safety Report,Cabin Operations,Système avion inopérant,Ceinture
+EC-da239a9f8c,Cabin Safety Report,Cabin Operations,Système avion inopérant,Siège
+EC-d90c8e2ef8,Cabin Safety Report,Cabin Operations,Système avion inopérant,Système de communication
+EC-98c3c26883,Cabin Safety Report,Cabin Operations,Turbulences,Turbulences
+EC-46f409d382,PAXI report,PAXI,PAXI,PAXI
+EC-6e4c6b4593,REX Sol report,Rex Sol,Rex Sol,Rex sol
+EC-a0b77a729d,FDM - Air Safety Report,Aircraft Technical Defect,ATA 21. Air Cond & Press,Air Conditioning Double System Failure
+EC-5c1dfa6387,FDM - Air Safety Report,Aircraft Technical Defect,ATA 21. Air Cond & Press,Air Conditioning Noise/Vibration
+EC-bf31102883,FDM - Air Safety Report,Aircraft Technical Defect,ATA 21. Air Cond & Press,Air Conditioning Overheat
+EC-a9348320a1,FDM - Air Safety Report,Aircraft Technical Defect,ATA 21. Air Cond & Press,Auto Pressurisation
+EC-08af868313,FDM - Air Safety Report,Aircraft Technical Defect,ATA 21. Air Cond & Press,Cabin Altitude Control
+EC-e4b8b1c5f4,FDM - Air Safety Report,Aircraft Technical Defect,ATA 21. Air Cond & Press,Equipment Cooling
+EC-676a7b32e0,FDM - Air Safety Report,Aircraft Technical Defect,ATA 21. Air Cond & Press,Outflow Valve
+EC-11d3711f9d,FDM - Air Safety Report,Aircraft Technical Defect,ATA 21. Air Cond & Press,Pressurisation Control Erratic
+EC-0b879f9de0,FDM - Air Safety Report,Aircraft Technical Defect,ATA 21. Air Cond & Press,Recirculation Fan
+EC-d5a2acf67a,FDM - Air Safety Report,Aircraft Technical Defect,ATA 21. Air Cond & Press,Temperature Control
+EC-b8bbfc7492,FDM - Air Safety Report,Aircraft Technical Defect,ATA 22. Autoflight,A/P or F/D Height Control
+EC-5d0a229d3f,FDM - Air Safety Report,Aircraft Technical Defect,ATA 22. Autoflight,A/P or F/D ILS Capture
+EC-d8f654ba3d,FDM - Air Safety Report,Aircraft Technical Defect,ATA 22. Autoflight,A/P or F/D Lateral Control
+EC-c2f8030948,FDM - Air Safety Report,Aircraft Technical Defect,ATA 22. Autoflight,A/P or F/D Mode Control Panel
+EC-1b5da4187c,FDM - Air Safety Report,Aircraft Technical Defect,ATA 22. Autoflight,A/P or F/D Pitch Up/Down
+EC-9a51af7ac5,FDM - Air Safety Report,Aircraft Technical Defect,ATA 22. Autoflight,A/P or F/D Roll Exceedance
+EC-e830580db5,FDM - Air Safety Report,Aircraft Technical Defect,ATA 22. Autoflight,ADC/CADC
+EC-8c8dbe8b3f,FDM - Air Safety Report,Aircraft Technical Defect,ATA 22. Autoflight,Autoland
+EC-c64ad1c8d9,FDM - Air Safety Report,Aircraft Technical Defect,ATA 22. Autoflight,Autostab System
+EC-e55c7f1acd,FDM - Air Safety Report,Aircraft Technical Defect,ATA 22. Autoflight,Autothrottle/Autothrust
+EC-91c648e215,FDM - Air Safety Report,Aircraft Technical Defect,ATA 22. Autoflight,Dutch Roll
+EC-4462527da6,FDM - Air Safety Report,Aircraft Technical Defect,ATA 22. Autoflight,False Autoland Warnings
+EC-123bd4bf29,FDM - Air Safety Report,Aircraft Technical Defect,ATA 22. Autoflight,False Autopilot Indications
+EC-1707fffd1d,FDM - Air Safety Report,Aircraft Technical Defect,ATA 22. Autoflight,Total Autopilot Failure
+EC-72a7d959dd,FDM - Air Safety Report,Aircraft Technical Defect,ATA 22. Autoflight,Unable to Disengage Autopilot
+EC-c36d64a094,FDM - Air Safety Report,Aircraft Technical Defect,ATA 22. Autoflight,Uncommand A/P Disconnect
+EC-5aae92aa99,FDM - Air Safety Report,Aircraft Technical Defect,ATA 22. Autoflight,Unselected Autoflight Commands
+EC-ab197c6772,FDM - Air Safety Report,Aircraft Technical Defect,ATA 23. Communication Systems,ACARS
+EC-35cc0abbb3,FDM - Air Safety Report,Aircraft Technical Defect,ATA 23. Communication Systems,Audio Integrating System
+EC-64aac9cd98,FDM - Air Safety Report,Aircraft Technical Defect,ATA 23. Communication Systems,Audio Select Panels
+EC-de983ccecb,FDM - Air Safety Report,Aircraft Technical Defect,ATA 23. Communication Systems,Breakthrough/Crosstalk
+EC-01d1c590db,FDM - Air Safety Report,Aircraft Technical Defect,ATA 23. Communication Systems,Cockpit Voice Recorder
+EC-81675584d0,FDM - Air Safety Report,Aircraft Technical Defect,ATA 23. Communication Systems,Flight Data Recorder
+EC-06e40c51b0,FDM - Air Safety Report,Aircraft Technical Defect,ATA 23. Communication Systems,Flight Deck Volume Control
+EC-299f80e30d,FDM - Air Safety Report,Aircraft Technical Defect,ATA 23. Communication Systems,Headsets/Microphones
+EC-2c5c658e57,FDM - Air Safety Report,Aircraft Technical Defect,ATA 23. Communication Systems,HF
+EC-22b08282c3,FDM - Air Safety Report,Aircraft Technical Defect,ATA 23. Communication Systems,Interphone
+EC-d4a80f857b,FDM - Air Safety Report,Aircraft Technical Defect,ATA 23. Communication Systems,Loss of Comms
+EC-04c90794cd,FDM - Air Safety Report,Aircraft Technical Defect,ATA 23. Communication Systems,Multiple Radio Comms Failure
+EC-f8682baecb,FDM - Air Safety Report,Aircraft Technical Defect,ATA 23. Communication Systems,Passenger Address
+EC-b5799c18c7,FDM - Air Safety Report,Aircraft Technical Defect,ATA 23. Communication Systems,Radio Comms Controller
+EC-1cfb1ddf7f,FDM - Air Safety Report,Aircraft Technical Defect,ATA 23. Communication Systems,Radio Interference
+EC-3a33bfa072,FDM - Air Safety Report,Aircraft Technical Defect,ATA 23. Communication Systems,Radio PTT Switch
+EC-77efcdbc02,FDM - Air Safety Report,Aircraft Technical Defect,ATA 23. Communication Systems,SATCOM
+EC-e4ce249456,FDM - Air Safety Report,Aircraft Technical Defect,ATA 23. Communication Systems,SELCAL
+EC-19f0da4097,FDM - Air Safety Report,Aircraft Technical Defect,ATA 23. Communication Systems,VHF
+EC-653e1f39b6,FDM - Air Safety Report,Aircraft Technical Defect,ATA 24. Electrics,Battery
+EC-43822cabc1,FDM - Air Safety Report,Aircraft Technical Defect,ATA 24. Electrics,Circuit Breaker Tripped
+EC-67789ae362,FDM - Air Safety Report,Aircraft Technical Defect,ATA 24. Electrics,CSD/IDG
+EC-b0a0e84e09,FDM - Air Safety Report,Aircraft Technical Defect,ATA 24. Electrics,Electrical Relay
+EC-289655dfa7,FDM - Air Safety Report,Aircraft Technical Defect,ATA 24. Electrics,Emergency/Standby Electrics
+EC-f332d7fe3c,FDM - Air Safety Report,Aircraft Technical Defect,ATA 24. Electrics,Multiple Electrical Failures
+EC-a754f5ad96,FDM - Air Safety Report,Aircraft Technical Defect,ATA 24. Electrics,Multiple Generator Failure
+EC-ac92eeff0d,FDM - Air Safety Report,Aircraft Technical Defect,ATA 24. Electrics,Single Generator Failure
+EC-c9faa55ae8,FDM - Air Safety Report,Aircraft Technical Defect,ATA 24. Electrics,Total Electrical Failure
+EC-76c8066d33,FDM - Air Safety Report,Aircraft Technical Defect,ATA 24. Electrics,Wiring Damage
+EC-75cdcc7cae,FDM - Air Safety Report,Aircraft Technical Defect,ATA 26. Fire Protection/Detection,Fire Detection System - APU
+EC-303e18ebac,FDM - Air Safety Report,Aircraft Technical Defect,ATA 26. Fire Protection/Detection,Fire Detection System - Avionics Bay
+EC-cd86e7520d,FDM - Air Safety Report,Aircraft Technical Defect,ATA 26. Fire Protection/Detection,Fire Detection System - Engine
+EC-d994d8081f,FDM - Air Safety Report,Aircraft Technical Defect,ATA 26. Fire Protection/Detection,Fire Detection System - Hold
+EC-5927f515cc,FDM - Air Safety Report,Aircraft Technical Defect,ATA 26. Fire Protection/Detection,Fire Detection System - Toilet
+EC-2b95e17dfe,FDM - Air Safety Report,Aircraft Technical Defect,ATA 26. Fire Protection/Detection,Fire Detection System - Wheel Well
+EC-93509f0821,FDM - Air Safety Report,Aircraft Technical Defect,ATA 26. Fire Protection/Detection,Fire False Warning - APU
+EC-c8bbded606,FDM - Air Safety Report,Aircraft Technical Defect,ATA 26. Fire Protection/Detection,Fire False Warning - Avionics Bay
+EC-6e61e3dd3b,FDM - Air Safety Report,Aircraft Technical Defect,ATA 26. Fire Protection/Detection,Fire False Warning - Engine
+EC-736165ad83,FDM - Air Safety Report,Aircraft Technical Defect,ATA 26. Fire Protection/Detection,Fire False Warning - Hold
+EC-b0b0452a1e,FDM - Air Safety Report,Aircraft Technical Defect,ATA 26. Fire Protection/Detection,Fire False Warning - Toilet
+EC-9a3dcbbe3f,FDM - Air Safety Report,Aircraft Technical Defect,ATA 26. Fire Protection/Detection,Fire False Warning - Wheel Well
+EC-6add3d8dd1,FDM - Air Safety Report,Aircraft Technical Defect,ATA 26. Fire Protection/Detection,Fire Protection System - APU
+EC-5e6c19c916,FDM - Air Safety Report,Aircraft Technical Defect,ATA 26. Fire Protection/Detection,Fire Protection System - Engine
+EC-338ecad709,FDM - Air Safety Report,Aircraft Technical Defect,ATA 26. Fire Protection/Detection,Fire Protection System - Hold
+EC-35d31ee94c,FDM - Air Safety Report,Aircraft Technical Defect,ATA 26. Fire Protection/Detection,Fire Protection System - Toilet
+EC-5bf5ff417b,FDM - Air Safety Report,Aircraft Technical Defect,ATA 26. Fire Protection/Detection,Overhead False Warning - Engine
+EC-e1bbaf0e9b,FDM - Air Safety Report,Aircraft Technical Defect,ATA 27. Flight Controls,Aileron/Aileron Trim
+EC-b8943736b4,FDM - Air Safety Report,Aircraft Technical Defect,ATA 27. Flight Controls,Asymmetric/Split Flaps
+EC-1f93202aa1,FDM - Air Safety Report,Aircraft Technical Defect,ATA 27. Flight Controls,Control Column
+EC-b053b2e369,FDM - Air Safety Report,Aircraft Technical Defect,ATA 27. Flight Controls,Elevator/Elevator Trim
+EC-418b1e7574,FDM - Air Safety Report,Aircraft Technical Defect,ATA 27. Flight Controls,Flap - Leading Edge
+EC-5899915b45,FDM - Air Safety Report,Aircraft Technical Defect,ATA 27. Flight Controls,Flap - Trailing Edge
+EC-f4451323ff,FDM - Air Safety Report,Aircraft Technical Defect,ATA 27. Flight Controls,Flight Control Computer
+EC-7e8ff9c798,FDM - Air Safety Report,Aircraft Technical Defect,ATA 27. Flight Controls,Indicator Gauge
+EC-1dfa6d00dc,FDM - Air Safety Report,Aircraft Technical Defect,ATA 27. Flight Controls,Rudder Pedal
+EC-71350847a4,FDM - Air Safety Report,Aircraft Technical Defect,ATA 27. Flight Controls,Rudder/Rudder Trim
+EC-89a07c13b9,FDM - Air Safety Report,Aircraft Technical Defect,ATA 27. Flight Controls,Spoiler/Speed Brake
+EC-e245ac0e7c,FDM - Air Safety Report,Aircraft Technical Defect,ATA 27. Flight Controls,Stabiliser Trim
+EC-40670a808a,FDM - Air Safety Report,Aircraft Technical Defect,ATA 27. Flight Controls,Stick Shaker
+EC-9ebc025ecd,FDM - Air Safety Report,Aircraft Technical Defect,ATA 27. Flight Controls,Yaw Damper
+EC-1affb6ef51,FDM - Air Safety Report,Aircraft Technical Defect,ATA 28. Fuel,Fuel Contamination
+EC-8a1186e5a5,FDM - Air Safety Report,Aircraft Technical Defect,ATA 28. Fuel,Fuel Crossfeed Valve
+EC-db26bf826a,FDM - Air Safety Report,Aircraft Technical Defect,ATA 28. Fuel,Fuel Filter
+EC-469c3c45fe,FDM - Air Safety Report,Aircraft Technical Defect,ATA 28. Fuel,Fuel Leak
+EC-1e50acdd5f,FDM - Air Safety Report,Aircraft Technical Defect,ATA 28. Fuel,Fuel Pressure
+EC-efc6668cda,FDM - Air Safety Report,Aircraft Technical Defect,ATA 28. Fuel,Fuel Quantity Indication
+EC-14bb5d9a78,FDM - Air Safety Report,Aircraft Technical Defect,ATA 28. Fuel,Fuel Temperature
+EC-65c1fcb024,FDM - Air Safety Report,Aircraft Technical Defect,ATA 28. Fuel,Fuel Valve
+EC-bc72084fb8,FDM - Air Safety Report,Aircraft Technical Defect,ATA 29. Hydraulics,Hydraulic - System Loss
+EC-9d41f85892,FDM - Air Safety Report,Aircraft Technical Defect,ATA 29. Hydraulics,Hydraulic - Total System Loss
+EC-c31c2873ac,FDM - Air Safety Report,Aircraft Technical Defect,ATA 29. Hydraulics,Hydraulic Electric Pump
+EC-4eae62fae1,FDM - Air Safety Report,Aircraft Technical Defect,ATA 29. Hydraulics,Hydraulic Fluid Temperature
+EC-f1ec5b6fdd,FDM - Air Safety Report,Aircraft Technical Defect,ATA 29. Hydraulics,Hydraulic Leak
+EC-3bf63990e4,FDM - Air Safety Report,Aircraft Technical Defect,ATA 29. Hydraulics,Hydraulic Low Pressure
+EC-15da506bb7,FDM - Air Safety Report,Aircraft Technical Defect,ATA 29. Hydraulics,Hydraulic Low Reservoir Pressure
+EC-8e78b2d86a,FDM - Air Safety Report,Aircraft Technical Defect,ATA 29. Hydraulics,Hydraulic Main Pump
+EC-15ce557f9b,FDM - Air Safety Report,Aircraft Technical Defect,ATA 29. Hydraulics,Hydraulic Noise
+EC-3e0e2821d4,FDM - Air Safety Report,Aircraft Technical Defect,ATA 29. Hydraulics,Hydraulic Quantity
+EC-fe897968c4,FDM - Air Safety Report,Aircraft Technical Defect,ATA 29. Hydraulics,Hydraulic Standby Pump
+EC-e303fdcf49,FDM - Air Safety Report,Aircraft Technical Defect,ATA 30. Ice/Rain Protection,Airframe Anti-Icing
+EC-e602e59e65,FDM - Air Safety Report,Aircraft Technical Defect,ATA 30. Ice/Rain Protection,Airframe De-Icing
+EC-ac0dc44697,FDM - Air Safety Report,Aircraft Technical Defect,ATA 30. Ice/Rain Protection,Engine Anti-Icing
+EC-c310b993c4,FDM - Air Safety Report,Aircraft Technical Defect,ATA 30. Ice/Rain Protection,Engine De-Icing
+EC-4bff1cadc4,FDM - Air Safety Report,Aircraft Technical Defect,ATA 30. Ice/Rain Protection,Pitot Heat Failure
+EC-1fa8e4e7ac,FDM - Air Safety Report,Aircraft Technical Defect,ATA 30. Ice/Rain Protection,Rain Repellent
+EC-a88c450088,FDM - Air Safety Report,Aircraft Technical Defect,ATA 30. Ice/Rain Protection,Windscreen Heating
+EC-d37e866f7b,FDM - Air Safety Report,Aircraft Technical Defect,ATA 30. Ice/Rain Protection,Windscreen Wipers
+EC-3f5bc800d3,FDM - Air Safety Report,Aircraft Technical Defect,ATA 31. Instruments,ADI/PFD
+EC-a8cff15b4f,FDM - Air Safety Report,Aircraft Technical Defect,ATA 31. Instruments,Airspeed Indicator
+EC-ea446f1ddd,FDM - Air Safety Report,Aircraft Technical Defect,ATA 31. Instruments,Altimeter
+EC-34b77ff125,FDM - Air Safety Report,Aircraft Technical Defect,ATA 31. Instruments,CDU Failure
+EC-5e4b3c4fd4,FDM - Air Safety Report,Aircraft Technical Defect,ATA 31. Instruments,Central Warning System
+EC-ba45d6df0c,FDM - Air Safety Report,Aircraft Technical Defect,ATA 31. Instruments,Clock
+EC-c40b3f8bec,FDM - Air Safety Report,Aircraft Technical Defect,ATA 31. Instruments,EICAS/ECAM
+EC-be3f549909,FDM - Air Safety Report,Aircraft Technical Defect,ATA 31. Instruments,Fuel Gauge Failure
+EC-2ef483c6ee,FDM - Air Safety Report,Aircraft Technical Defect,ATA 31. Instruments,HSI/ND
+EC-67d3deaf7e,FDM - Air Safety Report,Aircraft Technical Defect,ATA 31. Instruments,Instrument Panel
+EC-239d502ff6,FDM - Air Safety Report,Aircraft Technical Defect,ATA 31. Instruments,Mach Meter
+EC-576d82cb9a,FDM - Air Safety Report,Aircraft Technical Defect,ATA 31. Instruments,Multiple Instrument Failures
+EC-6bba112d95,FDM - Air Safety Report,Aircraft Technical Defect,ATA 31. Instruments,Pitot Probe
+EC-5081cf161f,FDM - Air Safety Report,Aircraft Technical Defect,ATA 31. Instruments,Standby Instruments
+EC-7b42e610c5,FDM - Air Safety Report,Aircraft Technical Defect,ATA 31. Instruments,Static Vents
+EC-b374035413,FDM - Air Safety Report,Aircraft Technical Defect,ATA 31. Instruments,VSI
+EC-ad9fa4a3cb,FDM - Air Safety Report,Aircraft Technical Defect,ATA 32. Landing Gear,Anti-Skid
+EC-6e3e12b664,FDM - Air Safety Report,Aircraft Technical Defect,ATA 32. Landing Gear,Autobrake
+EC-db037f2598,FDM - Air Safety Report,Aircraft Technical Defect,ATA 32. Landing Gear,Brake Overheat
+EC-fc26ad8c04,FDM - Air Safety Report,Aircraft Technical Defect,ATA 32. Landing Gear,Brakes
+EC-cd9b988feb,FDM - Air Safety Report,Aircraft Technical Defect,ATA 32. Landing Gear,Gear - False Indication
+EC-6b99982be5,FDM - Air Safety Report,Aircraft Technical Defect,ATA 32. Landing Gear,Gear - Vibration/Shimmy
+EC-b0dc86e735,FDM - Air Safety Report,Aircraft Technical Defect,ATA 32. Landing Gear,Gear Collapse
+EC-36e48c51be,FDM - Air Safety Report,Aircraft Technical Defect,ATA 32. Landing Gear,Gear Doors Insecure
+EC-8af1d2b9bb,FDM - Air Safety Report,Aircraft Technical Defect,ATA 32. Landing Gear,Gear Failed to Extend
+EC-55dc9cd310,FDM - Air Safety Report,Aircraft Technical Defect,ATA 32. Landing Gear,Gear Failed to Lock Down/Up
+EC-ff4615f117,FDM - Air Safety Report,Aircraft Technical Defect,ATA 32. Landing Gear,Gear Failed to Retract
+EC-4ffb751a3d,FDM - Air Safety Report,Aircraft Technical Defect,ATA 32. Landing Gear,Gear Slow to Retract/Extend
+EC-3d9ac2ec63,FDM - Air Safety Report,Aircraft Technical Defect,ATA 32. Landing Gear,Indication Lights
+EC-58dd405ea8,FDM - Air Safety Report,Aircraft Technical Defect,ATA 32. Landing Gear,Landing Gear Lever
+EC-1243beda08,FDM - Air Safety Report,Aircraft Technical Defect,ATA 32. Landing Gear,Nose Wheel Steering
+EC-8a379fc652,FDM - Air Safety Report,Aircraft Technical Defect,ATA 32. Landing Gear,Parking Brake
+EC-bd7dc1009e,FDM - Air Safety Report,Aircraft Technical Defect,ATA 32. Landing Gear,Tyre Deflated
+EC-ca83f4636e,FDM - Air Safety Report,Aircraft Technical Defect,ATA 32. Landing Gear,Tyres/Wheels
+EC-8c7baa3f16,FDM - Air Safety Report,Aircraft Technical Defect,ATA 32. Landing Gear,Viewing Port
+EC-6334e0b010,FDM - Air Safety Report,Aircraft Technical Defect,ATA 32. Landing Gear,Warning Horn
+EC-4509519112,FDM - Air Safety Report,Aircraft Technical Defect,ATA 33. Lighting,Anti-Collision Light
+EC-f2872fc541,FDM - Air Safety Report,Aircraft Technical Defect,ATA 33. Lighting,Cabin Lighting
+EC-a111d82c68,FDM - Air Safety Report,Aircraft Technical Defect,ATA 33. Lighting,Emergency Lights
+EC-2ed45abdd0,FDM - Air Safety Report,Aircraft Technical Defect,ATA 33. Lighting,Flight Deck/Instrument Lighting
+EC-973117b492,FDM - Air Safety Report,Aircraft Technical Defect,ATA 33. Lighting,Landing/Taxi Lights
+EC-d276369ad2,FDM - Air Safety Report,Aircraft Technical Defect,ATA 33. Lighting,Navigation/Strobe Lights
+EC-f90e6c89e2,FDM - Air Safety Report,Aircraft Technical Defect,ATA 33. Lighting,Passenger Signs
+EC-138ff8d989,FDM - Air Safety Report,Aircraft Technical Defect,ATA 34. Navigation Systems,ADC
+EC-93baf931f1,FDM - Air Safety Report,Aircraft Technical Defect,ATA 34. Navigation Systems,CDU/MCDU
+EC-2ea4eae101,FDM - Air Safety Report,Aircraft Technical Defect,ATA 34. Navigation Systems,DME
+EC-ea0561927c,FDM - Air Safety Report,Aircraft Technical Defect,ATA 34. Navigation Systems,EGPWS/GPWS Failure
+EC-8d56f2eac9,FDM - Air Safety Report,Aircraft Technical Defect,ATA 34. Navigation Systems,FMS/FMC
+EC-28d48da943,FDM - Air Safety Report,Aircraft Technical Defect,ATA 34. Navigation Systems,GPS
+EC-7967701298,FDM - Air Safety Report,Aircraft Technical Defect,ATA 34. Navigation Systems,ILS/MLS
+EC-1e67bd3308,FDM - Air Safety Report,Aircraft Technical Defect,ATA 34. Navigation Systems,INS/IRS
+EC-7d8c6706ea,FDM - Air Safety Report,Aircraft Technical Defect,ATA 34. Navigation Systems,Map Shift
+EC-a7452fd8f7,FDM - Air Safety Report,Aircraft Technical Defect,ATA 34. Navigation Systems,Radio Altimeter
+EC-04622c966b,FDM - Air Safety Report,Aircraft Technical Defect,ATA 34. Navigation Systems,TCAS Failure
+EC-5f72ee18c8,FDM - Air Safety Report,Aircraft Technical Defect,ATA 34. Navigation Systems,Transponder
+EC-5cda3be430,FDM - Air Safety Report,Aircraft Technical Defect,ATA 34. Navigation Systems,VOR
+EC-aaf9aa84ef,FDM - Air Safety Report,Aircraft Technical Defect,ATA 34. Navigation Systems,Weather Radar
+EC-0647dba881,FDM - Air Safety Report,Aircraft Technical Defect,ATA 35. Oxygen Equipment,Crew Mask
+EC-0bf809c1e5,FDM - Air Safety Report,Aircraft Technical Defect,ATA 35. Oxygen Equipment,Crew Oxygen
+EC-66b9a2e467,FDM - Air Safety Report,Aircraft Technical Defect,ATA 35. Oxygen Equipment,Oxygen - Leak
+EC-96b32ebeec,FDM - Air Safety Report,Aircraft Technical Defect,ATA 35. Oxygen Equipment,Oxygen - Low Quantity
+EC-aaa5ddb548,FDM - Air Safety Report,Aircraft Technical Defect,ATA 35. Oxygen Equipment,Passenger Mask
+EC-70caa156c0,FDM - Air Safety Report,Aircraft Technical Defect,ATA 35. Oxygen Equipment,Passenger Oxygen
+EC-c684c60f43,FDM - Air Safety Report,Aircraft Technical Defect,ATA 35. Oxygen Equipment,Portable Oxygen
+EC-968baac511,FDM - Air Safety Report,Aircraft Technical Defect,ATA 36. Pneumatics,Bleed Valve
+EC-a67c096005,FDM - Air Safety Report,Aircraft Technical Defect,ATA 36. Pneumatics,Duct - Contaminated
+EC-dae586ab5a,FDM - Air Safety Report,Aircraft Technical Defect,ATA 36. Pneumatics,Duct - Failure
+EC-c558993bf5,FDM - Air Safety Report,Aircraft Technical Defect,ATA 36. Pneumatics,Duct - Leak
+EC-b6b74b7478,FDM - Air Safety Report,Aircraft Technical Defect,ATA 36. Pneumatics,Duct - Overheat
+EC-37ce7a6b40,FDM - Air Safety Report,Aircraft Technical Defect,ATA 36. Pneumatics,Strut Overheat
+EC-14877db704,FDM - Air Safety Report,Aircraft Technical Defect,ATA 36. Pneumatics,Valve Failure
+EC-fa8d14d707,FDM - Air Safety Report,Aircraft Technical Defect,ATA 36. Pneumatics,Wing/Body Overheat
+EC-c0aa1ee810,FDM - Air Safety Report,Aircraft Technical Defect,ATA 38. Water/Waste,Blue Ice Shed from Aircraft
+EC-27213eeefd,FDM - Air Safety Report,Aircraft Technical Defect,ATA 38. Water/Waste,Evidence of Blue Ice
+EC-dd6b108860,FDM - Air Safety Report,Aircraft Technical Defect,ATA 38. Water/Waste,Potable Water Contaminated
+EC-e9c4d70e49,FDM - Air Safety Report,Aircraft Technical Defect,ATA 38. Water/Waste,Potable Water Leak
+EC-9d154c3abc,FDM - Air Safety Report,Aircraft Technical Defect,ATA 38. Water/Waste,Toilet Fluid Leak in Cabin
+EC-bf2a4fe820,FDM - Air Safety Report,Aircraft Technical Defect,ATA 38. Water/Waste,Toilets Full/Inoperative
+EC-53cc61b458,FDM - Air Safety Report,Aircraft Technical Defect,ATA 49. APU,APU - Air Supply Contaminated
+EC-ce05503f15,FDM - Air Safety Report,Aircraft Technical Defect,ATA 49. APU,APU - Air Supply Pressure Low
+EC-ca342d404b,FDM - Air Safety Report,Aircraft Technical Defect,ATA 49. APU,APU - Failure
+EC-95c8417f0b,FDM - Air Safety Report,Aircraft Technical Defect,ATA 49. APU,APU - Fire
+EC-fe37a8ad48,FDM - Air Safety Report,Aircraft Technical Defect,ATA 49. APU,APU - Fuel Leak
+EC-c0df832dc6,FDM - Air Safety Report,Aircraft Technical Defect,ATA 49. APU,APU - Oil Leak
+EC-db2855e013,FDM - Air Safety Report,Aircraft Technical Defect,ATA 49. APU,APU - Operated Outside Limits
+EC-a489566f49,FDM - Air Safety Report,Aircraft Technical Defect,ATA 49. APU,APU - Surge
+EC-7089ccd933,FDM - Air Safety Report,Aircraft Technical Defect,ATA 49. APU,APU - Uncontained Failure
+EC-12ceeb2254,FDM - Air Safety Report,Aircraft Technical Defect,ATA 51-55. Structures,Cabin Floor
+EC-89bbb4e1cd,FDM - Air Safety Report,Aircraft Technical Defect,ATA 51-55. Structures,Cowl/Panels Insecure/Detached
+EC-31d4840667,FDM - Air Safety Report,Aircraft Technical Defect,ATA 51-55. Structures,Door and Door Area
+EC-998dabe03c,FDM - Air Safety Report,Aircraft Technical Defect,ATA 51-55. Structures,Fuselage
+EC-2aa70ef88d,FDM - Air Safety Report,Aircraft Technical Defect,ATA 51-55. Structures,Hold
+EC-0f1ae730ce,FDM - Air Safety Report,Aircraft Technical Defect,ATA 51-55. Structures,Landing Gear
+EC-3e648d5edf,FDM - Air Safety Report,Aircraft Technical Defect,ATA 51-55. Structures,Nacelle/Pylon
+EC-b678de3a2e,FDM - Air Safety Report,Aircraft Technical Defect,ATA 51-55. Structures,Radome
+EC-2b851b4d76,FDM - Air Safety Report,Aircraft Technical Defect,ATA 51-55. Structures,Tail Scrape Damage
+EC-1176d164aa,FDM - Air Safety Report,Aircraft Technical Defect,ATA 52. Doors,Door - Flight Deck
+EC-251b785056,FDM - Air Safety Report,Aircraft Technical Defect,ATA 52. Doors,Door - Hold
+EC-ee36dca112,FDM - Air Safety Report,Aircraft Technical Defect,ATA 52. Doors,Door - Passenger
+EC-d3aa09e3e0,FDM - Air Safety Report,Aircraft Technical Defect,ATA 52. Doors,Door - Seals
+EC-bb8f68aa42,FDM - Air Safety Report,Aircraft Technical Defect,ATA 52. Doors,Door Handle - Exterior/Interior
+EC-a9e88195cc,FDM - Air Safety Report,Aircraft Technical Defect,ATA 52. Doors,Door/Hatch - Emergency Exit
+EC-93d82cb051,FDM - Air Safety Report,Aircraft Technical Defect,ATA 52. Doors,Door/Hatch - False Warning
+EC-8b2156493d,FDM - Air Safety Report,Aircraft Technical Defect,ATA 52. Doors,Hatches/Ports
+EC-7b33646e84,FDM - Air Safety Report,Aircraft Technical Defect,ATA 72. Engine,EEC/FADEC
+EC-979ca3b102,FDM - Air Safety Report,Aircraft Technical Defect,ATA 72. Engine,EGT Gauge Failure
+EC-f75c23c6b0,FDM - Air Safety Report,Aircraft Technical Defect,ATA 72. Engine,Engine - Oil Quantity
+EC-ad1881b6c1,FDM - Air Safety Report,Aircraft Technical Defect,ATA 72. Engine,Engine - Asymmetric Power
+EC-1b7ef4ec4c,FDM - Air Safety Report,Aircraft Technical Defect,ATA 72. Engine,Engine - Cowl/Panels Insecure/Detach
+EC-83ffa7a0e6,FDM - Air Safety Report,Aircraft Technical Defect,ATA 72. Engine,Engine - Damage
+EC-bccfb8c296,FDM - Air Safety Report,Aircraft Technical Defect,ATA 72. Engine,Engine - Failed to Shutdown
+EC-3aad1b2b35,FDM - Air Safety Report,Aircraft Technical Defect,ATA 72. Engine,Engine - Failure
+EC-d91a19bf4f,FDM - Air Safety Report,Aircraft Technical Defect,ATA 72. Engine,Engine - Fluctuating Power
+EC-47a203b167,FDM - Air Safety Report,Aircraft Technical Defect,ATA 72. Engine,Engine - Fuel Leak
+EC-ba44548356,FDM - Air Safety Report,Aircraft Technical Defect,ATA 72. Engine,Engine - High Oil Consumption
+EC-595428e468,FDM - Air Safety Report,Aircraft Technical Defect,ATA 72. Engine,Engine - Hot Start
+EC-534d284878,FDM - Air Safety Report,Aircraft Technical Defect,ATA 72. Engine,Engine - Indication
+EC-3c7cd669e6,FDM - Air Safety Report,Aircraft Technical Defect,ATA 72. Engine,Engine - Intake Doors/Ramps
+EC-4285568b95,FDM - Air Safety Report,Aircraft Technical Defect,ATA 72. Engine,Engine - Limit Exceedance
+EC-f02a71360b,FDM - Air Safety Report,Aircraft Technical Defect,ATA 72. Engine,Engine - Low Thrust/Power
+EC-2ffd93b9b9,FDM - Air Safety Report,Aircraft Technical Defect,ATA 72. Engine,Engine - Oil Contamination
+EC-6ab78c918d,FDM - Air Safety Report,Aircraft Technical Defect,ATA 72. Engine,Engine - Oil Leak
+EC-a443742814,FDM - Air Safety Report,Aircraft Technical Defect,ATA 72. Engine,Engine - Oil Pressure
+EC-b78e14d487,FDM - Air Safety Report,Aircraft Technical Defect,ATA 72. Engine,Engine - Placard Incorrect
+EC-58d85529a5,FDM - Air Safety Report,Aircraft Technical Defect,ATA 72. Engine,Engine - Start/Ignition
+EC-7b6cc2885c,FDM - Air Safety Report,Aircraft Technical Defect,ATA 72. Engine,Engine - Surge/Stall
+EC-0c6ae63220,FDM - Air Safety Report,Aircraft Technical Defect,ATA 72. Engine,Engine - Thrust Reverser Unlock/Unstow
+EC-db3cb7406f,FDM - Air Safety Report,Aircraft Technical Defect,ATA 72. Engine,Engine - Uncommanded Power Change
+EC-5bfe7ee1e1,FDM - Air Safety Report,Aircraft Technical Defect,ATA 72. Engine,Engine - Uncontained Failure
+EC-83e584d8cb,FDM - Air Safety Report,Aircraft Technical Defect,ATA 72. Engine,Engine - Vibration
+EC-880a1fcc47,FDM - Air Safety Report,Aircraft Technical Defect,ATA 72. Engine,EPR/Power Shortfall
+EC-f2d4c3c167,FDM - Air Safety Report,Aircraft Technical Defect,ATA 72. Engine,Throttle Stagger
+EC-6f52a01c4e,FDM - Air Safety Report,Aircraft Technical Defect,ATA 72. Engine,Thrust Lever/Throttle Jam/Stiff
+EC-1ae099e784,FDM - Air Safety Report,Maintenance Operations,Maintenance,Aircraft Left in Wrong configuration
+EC-a0ecaabc51,FDM - Air Safety Report,Maintenance Operations,Maintenance,APU Left Running Unattended
+EC-3ecba85696,FDM - Air Safety Report,Maintenance Operations,Maintenance,Cross Connection
+EC-fe5daa6e5a,FDM - Air Safety Report,Maintenance Operations,Maintenance,Incorrect Parts/Fluid Used
+EC-4df8daf38f,FDM - Air Safety Report,Maintenance Operations,Maintenance,Maintenance Equipment Left on Aircraft
+EC-74a8bc1a5c,FDM - Air Safety Report,Maintenance Operations,Maintenance,Maintenance Inspection
+EC-2bca34bf60,FDM - Air Safety Report,Maintenance Operations,Maintenance,Maintenance Standards
+EC-adb9b3c0bb,FDM - Air Safety Report,Maintenance Operations,Maintenance,Panels/Plugs/Caps Insecure/Detached
+EC-077fcb4188,FDM - Air Safety Report,Maintenance Operations,Maintenance,Placarding Incorrect
+EC-c53f9d9dcd,FDM - Air Safety Report,Maintenance Operations,Maintenance,Repetive Significant Defect
+EC-1f2e4be584,FDM - Air Safety Report,Maintenance Operations,Maintenance,Technical/Mechanic English
+EC-0bf6be7b53,FDM - Air Safety Report,Maintenance Operations,Maintenance,Vent Blocked by Duck Tape
+EC-51e34fb9f9,FDM - Air Safety Report,Flight Operations,Air Traffic Management,ATC Congestion
+EC-6aafddff8b,FDM - Air Safety Report,Flight Operations,Air Traffic Management,ATC English
+EC-035d08ab56,FDM - Air Safety Report,Flight Operations,Air Traffic Management,ATC Service Standard
+EC-9cd9e3c9e9,FDM - Air Safety Report,Flight Operations,Air Traffic Management,ATC Under Training
+EC-fb84b01c44,FDM - Air Safety Report,Flight Operations,Air Traffic Management,Barometric Information Error
+EC-39c5d27eb4,FDM - Air Safety Report,Flight Operations,Air Traffic Management,Callsign Confusion
+EC-19523e7807,FDM - Air Safety Report,Flight Operations,Air Traffic Management,Communication with ATC Lost
+EC-870055cb9a,FDM - Air Safety Report,Flight Operations,Air Traffic Management,Excessive Hold Delays
+EC-bec82593ce,FDM - Air Safety Report,Flight Operations,Air Traffic Management,Inadequate Separation
+EC-66fe1fafdd,FDM - Air Safety Report,Flight Operations,Air Traffic Management,Landing Clearance not Received
+EC-7896a0c107,FDM - Air Safety Report,Flight Operations,Air Traffic Management,Landing Clearance with Runway in use
+EC-33d6c1239a,FDM - Air Safety Report,Flight Operations,Air Traffic Management,Met Info/Briefing
+EC-ca6929f60e,FDM - Air Safety Report,Flight Operations,Air Traffic Management,Military Influence
+EC-25ebe7aad5,FDM - Air Safety Report,Flight Operations,Air Traffic Management,Non compliant approach
+EC-e8e5b69b44,FDM - Air Safety Report,Flight Operations,Air Traffic Management,Take off Clearance Cancelled
+EC-30587798d5,FDM - Air Safety Report,Flight Operations,Air Traffic Management,Take off Clearance with Runway in use
+EC-e3f17567a3,FDM - Air Safety Report,Flight Operations,Air Traffic Management,Wake turbulence encountered
+EC-ccfed89f5c,FDM - Air Safety Report,Flight Operations,Air Traffic Management,Wrong clearance given by ATC
+EC-d5de7a31f7,FDM - Air Safety Report,Flight Operations,Airport Management,Airport Closed
+EC-c6869a85a7,FDM - Air Safety Report,Flight Operations,Airport Management,Airport Congestion
+EC-f90dd63e2b,FDM - Air Safety Report,Flight Operations,Airport Management,Airport Fire Service
+EC-4a685210a5,FDM - Air Safety Report,Flight Operations,Airport Management,Approach/Landing Aids
+EC-739a1e985f,FDM - Air Safety Report,Flight Operations,Airport Management,Bird/Animal Control (excluding Bird/Animal Strike)
+EC-e3b5e31ac9,FDM - Air Safety Report,Flight Operations,Airport Management,FOD (Runway/Taxiway)
+EC-d23cada996,FDM - Air Safety Report,Flight Operations,Airport Management,Parking Guidance Control
+EC-14465ba05d,FDM - Air Safety Report,Flight Operations,Airport Management,Ramp - Lighting
+EC-2e7dd3be38,FDM - Air Safety Report,Flight Operations,Airport Management,Ramp - Markings
+EC-77586b19d7,FDM - Air Safety Report,Flight Operations,Airport Management,Runway - Contamination
+EC-afad647a79,FDM - Air Safety Report,Flight Operations,Airport Management,Runway - Lighting
+EC-5e3cc8574d,FDM - Air Safety Report,Flight Operations,Airport Management,Runway - Markings
+EC-942ef64b4c,FDM - Air Safety Report,Flight Operations,Airport Management,Runway - Surface Conditions
+EC-aa16387481,FDM - Air Safety Report,Flight Operations,Airport Management,Runway Excursion
+EC-9912e5f55c,FDM - Air Safety Report,Flight Operations,Airport Management,Runway Incursion
+EC-ea9db8f351,FDM - Air Safety Report,Flight Operations,Airport Management,Taxiway - Contamination
+EC-4fcae72f26,FDM - Air Safety Report,Flight Operations,Airport Management,Taxiway - Lighting
+EC-e6af55b48b,FDM - Air Safety Report,Flight Operations,Airport Management,Taxiway - Markings
+EC-a47a445015,FDM - Air Safety Report,Flight Operations,Airport Management,Taxiway - Surface Conditions
+EC-19279c744a,FDM - Air Safety Report,Flight Operations,Airport Management,Taxiway Excursion
+EC-ec168e0983,FDM - Air Safety Report,Flight Operations,Airport Management,Taxiway Incursion
+EC-a3c7a65774,FDM - Air Safety Report,Flight Operations,Airport Management,Taxiway Incursion by Ground Vehicle
+EC-40843f5c8a,FDM - Air Safety Report,Flight Operations,Birdstrike,Birdstrike - Damage
+EC-8f4233f97a,FDM - Air Safety Report,Flight Operations,Birdstrike,Birdstrike - No damage
+EC-ff31314bed,FDM - Air Safety Report,Flight Operations,Documentation/Data,Aerodrome Plate
+EC-79f7e9fee7,FDM - Air Safety Report,Flight Operations,Documentation/Data,Aircraft Library
+EC-d11e10dc69,FDM - Air Safety Report,Flight Operations,Documentation/Data,Aircraft Technical Log
+EC-a5db18f369,FDM - Air Safety Report,Flight Operations,Documentation/Data,AIS
+EC-23c67e29f2,FDM - Air Safety Report,Flight Operations,Documentation/Data,Checklist
+EC-e147cdabbd,FDM - Air Safety Report,Flight Operations,Documentation/Data,Electronic Flightbag
+EC-0e4476a09a,FDM - Air Safety Report,Flight Operations,Documentation/Data,Flight Plan
+EC-d384f495fc,FDM - Air Safety Report,Flight Operations,Documentation/Data,FMS/RNAV Data
+EC-f6cf393dce,FDM - Air Safety Report,Flight Operations,Documentation/Data,Fuel Plan
+EC-718234f03a,FDM - Air Safety Report,Flight Operations,Documentation/Data,Lido Charts
+EC-27346a8250,FDM - Air Safety Report,Flight Operations,Documentation/Data,Loadsheet Compilation
+EC-9beed6b46f,FDM - Air Safety Report,Flight Operations,Documentation/Data,MEL
+EC-b1bda554eb,FDM - Air Safety Report,Flight Operations,Documentation/Data,Meteorological Data
+EC-d59a2fe560,FDM - Air Safety Report,Flight Operations,Documentation/Data,NOTAM
+EC-2d03c8b5c5,FDM - Air Safety Report,Flight Operations,Documentation/Data,NOTOC
+EC-51e70a0f86,FDM - Air Safety Report,Flight Operations,Documentation/Data,Operations Manual
+EC-226bbe737d,FDM - Air Safety Report,Flight Operations,Documentation/Data,Opticlimb / Optispeed / OptiLevel
+EC-ae7eb4a365,FDM - Air Safety Report,Flight Operations,Documentation/Data,Other Operational Data
+EC-0cdd4889f6,FDM - Air Safety Report,Flight Operations,EGPWS/GPWS Alarm,Bankangle
+EC-dc821a3c6c,FDM - Air Safety Report,Flight Operations,EGPWS/GPWS Alarm,Don't Sink
+EC-bd939a54cc,FDM - Air Safety Report,Flight Operations,EGPWS/GPWS Alarm,False Warning
+EC-abef4b880d,FDM - Air Safety Report,Flight Operations,EGPWS/GPWS Alarm,Gear/Flap
+EC-a746d0bda3,FDM - Air Safety Report,Flight Operations,EGPWS/GPWS Alarm,Glideslope
+EC-9e4193c133,FDM - Air Safety Report,Flight Operations,EGPWS/GPWS Alarm,Pull Up
+EC-0ba702ae13,FDM - Air Safety Report,Flight Operations,EGPWS/GPWS Alarm,Sink Rate
+EC-a7f1bb09a4,FDM - Air Safety Report,Flight Operations,EGPWS/GPWS Alarm,System Limitation
+EC-68b5ff7022,FDM - Air Safety Report,Flight Operations,EGPWS/GPWS Alarm,Terrain Closure
+EC-bd53b6e330,FDM - Air Safety Report,Flight Operations,EGPWS/GPWS Alarm,Windshear
+EC-f08fa25c68,FDM - Air Safety Report,Flight Operations,Fire/Smoke/Fumes,Fire - Cabin
+EC-c88416188e,FDM - Air Safety Report,Flight Operations,Fire/Smoke/Fumes,Fire - Cockpit
+EC-a1182346d4,FDM - Air Safety Report,Flight Operations,Fire/Smoke/Fumes,Fumes - Cabin
+EC-f398a33dc0,FDM - Air Safety Report,Flight Operations,Fire/Smoke/Fumes,Fumes - Cockpit
+EC-cd567ce4e1,FDM - Air Safety Report,Flight Operations,Fire/Smoke/Fumes,Smoke - Cabin
+EC-34cab68f6d,FDM - Air Safety Report,Flight Operations,Fire/Smoke/Fumes,Smoke - Cockpit
+EC-c071dedd48,FDM - Air Safety Report,Flight Operations,Flight Management,Aircraft Collision with Other Aircraft
+EC-2b29a239e6,FDM - Air Safety Report,Flight Operations,Flight Management,Aircraft Collision with Vehicle/Equipment
+EC-46194921f0,FDM - Air Safety Report,Flight Operations,Flight Management,Aircraft Limit Exceedance
+EC-b6acf6cce3,FDM - Air Safety Report,Flight Operations,Flight Management,Airprox
+EC-235ab132b7,FDM - Air Safety Report,Flight Operations,Flight Management,ATC Violation Filed
+EC-d9c94fc49e,FDM - Air Safety Report,Flight Operations,Flight Management,Checklist/SOP Use
+EC-387c347cf6,FDM - Air Safety Report,Flight Operations,Flight Management,Deep Landing
+EC-829d42de53,FDM - Air Safety Report,Flight Operations,Flight Management,Flight Crew Auto Handling
+EC-cec01b478f,FDM - Air Safety Report,Flight Operations,Flight Management,Flight Crew Fatigue/Stress
+EC-f7731e2907,FDM - Air Safety Report,Flight Operations,Flight Management,Flight Crew Manual Handling
+EC-5867d23bb7,FDM - Air Safety Report,Flight Operations,Flight Management,Flight Crew Mis-Selection
+EC-ec2f923513,FDM - Air Safety Report,Flight Operations,Flight Management,Flight Deck Procedures
+EC-7f7fd48d99,FDM - Air Safety Report,Flight Operations,Flight Management,Fuel Management
+EC-641415a1ab,FDM - Air Safety Report,Flight Operations,Flight Management,Go Around
+EC-39ba79055f,FDM - Air Safety Report,Flight Operations,Flight Management,Hard/Heavy Landing
+EC-8950517bd4,FDM - Air Safety Report,Flight Operations,Flight Management,High Bank Angle
+EC-2f721f132e,FDM - Air Safety Report,Flight Operations,Flight Management,High Energy/Unstable Approach
+EC-1b345d54b1,FDM - Air Safety Report,Flight Operations,Flight Management,Hight ROD on Final Approach
+EC-e60f66f9f3,FDM - Air Safety Report,Flight Operations,Flight Management,Insufficient Crew Rest
+EC-0507b29b02,FDM - Air Safety Report,Flight Operations,Flight Management,Jet Blast - Encountered
+EC-96ff11b2fc,FDM - Air Safety Report,Flight Operations,Flight Management,Jet Blast - Generated
+EC-6a8a5606ea,FDM - Air Safety Report,Flight Operations,Flight Management,Non ATC Communications
+EC-a29a5be3b4,FDM - Air Safety Report,Flight Operations,Flight Management,Operational Procedures
+EC-2ba05ec19d,FDM - Air Safety Report,Flight Operations,Flight Management,Unstabilised Approach
+EC-5e887485f6,FDM - Air Safety Report,Flight Operations,Flight Management,Wake Turbulence - Encountered
+EC-2cf1f5ff97,FDM - Air Safety Report,Flight Operations,Flight Management,Wake Turbulence - Generated
+EC-d6ade95c84,FDM - Air Safety Report,Flight Operations,GNSS Occurrence,GPS Jamming
+EC-3faf16b4d7,FDM - Air Safety Report,Flight Operations,GNSS Occurrence,GPS Spoofing
+EC-462754dc12,FDM - Air Safety Report,Flight Operations,Medical,Crew Illness
+EC-482cf27a6e,FDM - Air Safety Report,Flight Operations,Medical,Crew Incapacitation
+EC-1b034d0592,FDM - Air Safety Report,Flight Operations,Medical,Crew Injury
+EC-02f2914e3b,FDM - Air Safety Report,Flight Operations,Medical,Suspected Food Poisoning
+EC-5ea501a80b,FDM - Air Safety Report,Flight Operations,TCAS,TCAS - RA
+EC-17672b4861,FDM - Air Safety Report,Flight Operations,TCAS,TCAS - TA
+EC-8b8d4aba8d,FDM - Air Safety Report,Flight Operations,Weather,Crosswind
+EC-511485b1ab,FDM - Air Safety Report,Flight Operations,Weather,Fog
+EC-87b1519a99,FDM - Air Safety Report,Flight Operations,Weather,Hail
+EC-c2efcb9624,FDM - Air Safety Report,Flight Operations,Weather,Insufficient Visual Reference
+EC-2786597aad,FDM - Air Safety Report,Flight Operations,Weather,Lightning Strike
+EC-6fde3a49ed,FDM - Air Safety Report,Flight Operations,Weather,Microburst
+EC-0dc3bf6d2e,FDM - Air Safety Report,Flight Operations,Weather,Sandstorm
+EC-76a39a56e7,FDM - Air Safety Report,Flight Operations,Weather,Severe Icing
+EC-36e3cbbaff,FDM - Air Safety Report,Flight Operations,Weather,Severe Weather
+EC-643f26a5f8,FDM - Air Safety Report,Flight Operations,Weather,Tailwind
+EC-582552c100,FDM - Air Safety Report,Flight Operations,Weather,Thunderstorm
+EC-d712d9acbe,FDM - Air Safety Report,Flight Operations,Weather,Turbulence
+EC-411b745b6b,FDM - Air Safety Report,Flight Operations,Weather,Windshear
+EC-ed910fcf0c,Rapport Fatigue,Rapport Fatigue,Rapport Fatigue,Rapport Fatigue
+EC-1799f57b23,External Report,External Report,External Report,External Report
+EC-71817d517b,REX SV PNC,REX SV PNC,REX SV PNC,REX SV PNC
+EC-d2bd646ac6,REX SV PNT,REX SV PNT,REX SV PNT,REX SV PNT
+EC-a1df1408e6,Rapport Fatigue Part 145,Rapport Fatigue Part 145,Rapport Fatigue Part 145,Rapport Fatigue Part 145
+EC-85df0b56b6,Rapport Sureté - PN,Aircraft Security / Sûreté aéronef,Aircraft security issue (Excluding authority test)// Problème sûreté accès aéronef (hors controle),Aircraft protection ( Sealing/ Opened doors)//Protection avion (Pastillage/ Portes ouvertes)
+EC-52c8c31451,Rapport Sureté - PN,Aircraft Security / Sûreté aéronef,Aircraft security issue (Excluding authority test)// Problème sûreté accès aéronef (hors controle),Unauthorized staff on board - Intrusion or Intrusion attempt // Personnel non-autorisé à bord - Intrusion ou tentative d'intrusion
+EC-29fee0beda,Rapport Sureté - PN,Aircraft Security / Sûreté aéronef,Item/Bagage forgotten on board// Objet/bagage oublié à bord,Item/Bagage forgotten on board// Objet/bagage oublié à bord
+EC-7e96751d5d,Rapport Sureté - PN,Aircraft Security / Sûreté aéronef,Security Search / Cabin baggage reconciliation // Fouille sûreté / Rapprochement bagage cabine,Security Search / Cabin baggage reconciliation // Fouille sûreté / Rapprochement bagage cabine
+EC-970d20a6be,Rapport Sureté - PN,Airport Security / Sureté aéroportuaire,Airport infrastructure issue// Problème d'infrastructure aéroportuaire,Airport infrastructure issue// Problème d'infrastructure aéroportuaire
+EC-fbbadde303,Rapport Sureté - PN,Airport Security / Sureté aéroportuaire,Airport Staff ID issue// Badge aéroportuaire non conforme,Airport Staff ID issue// Badge aéroportuaire non conforme
+EC-066111fdf6,Rapport Sureté - PN,Airport Security / Sureté aéroportuaire,Ground staff improper actions/attitude // Action/comportement personnel sol incorrect,Ground staff improper actions/attitude // Action/comportement personnel sol incorrect
+EC-0373d42248,Rapport Sureté - PN,Airport Security / Sureté aéroportuaire,Handling documents issue// Documents sol non conformes,Handling documents issue// Documents sol non conformes
+EC-bcd53fff2c,Rapport Sureté - PN,Airport Security / Sureté aéroportuaire,Inefficient passenger flow control// Mauvaise gestion du flux passager,Inefficient passenger flow (excluding bus)/Mauvaise gestion du cheminement passagers (hors bus)
+EC-1300c4ad6a,Rapport Sureté - PN,Airport Security / Sureté aéroportuaire,Inefficient passenger flow control// Mauvaise gestion du flux passager,Passengers BUS issues//Bus passagers problèmes
+EC-9f50930661,Rapport Sureté - PN,Airport Security / Sureté aéroportuaire,Poste Inspection Filtrage/Police Aux Frontières //Screening & Airport police,Poste Inspection Filtrage/Police Aux Frontières //Screening & Airport police
+EC-08a72b8c46,Rapport Sureté - PN,Airport Security / Sureté aéroportuaire,Suspicious/lost item on Airside // Objet suspect/oublié sur zone aéroportuaire (hors aéronef),Suspicious/lost item on Airside // Objet suspect/oublié sur zone aéroportuaire (hors aéronef)
+EC-82254ceda5,Rapport Sureté - PN,Airport Security / Sureté aéroportuaire,Violation de la Zone Evolution Contrôlée // ZEC violation,Violation de la Zone Evolution Contrôlée // ZEC violation
+EC-aa0705233e,Rapport Sureté - PN,COMAIL/COMAT,COMAIL/COMAT,COMAIL/COMAT
+EC-bf75db4382,Rapport Sureté - PN,Controls / Audits / Inspections,Audits/Controls/TSO,Audits
+EC-60fa17ab50,Rapport Sureté - PN,Controls / Audits / Inspections,Audits/Controls/TSO,Contrôle procédure escale
+EC-6433b4c0fb,Rapport Sureté - PN,Controls / Audits / Inspections,Audits/Controls/TSO,Test GTA /TSO
+EC-bb65d6d920,Rapport Sureté - PN,Crew Security / Sûreté Equipage,CMC & TCA Lost or stolen//CMC & TCA perdu ou volé,CMC & TCA Lost or stolen//CMC & TCA perdu ou volé
+EC-e11dc770d8,Rapport Sureté - PN,Crew Security / Sûreté Equipage,Crew baggage security // Sûreté des bagages équipage,Crew baggage security // Sûreté des bagages équipage
+EC-90650d9983,Rapport Sureté - PN,Crew Security / Sûreté Equipage,Crew Circuit // Circuit équipage,Crew Circuit // Circuit équipage
+EC-58938fbf29,Rapport Sureté - PN,Crew Security / Sûreté Equipage,Night-stop // Découcher,Night-stop // Découcher
+EC-a9e776a43b,Rapport Sureté - PN,Crew Security / Sûreté Equipage,XCM or GP issue// Problème Lié XCM ou GP,XCM or GP issue/ Problème Lié XCM ou GP
+EC-91a24cb0f3,Rapport Sureté - PN,Cybersecurity // Cybersécurité,Cybersecurity // Cybersécurité,Cybersecurity // Cybersécurité
+EC-6de2f051a1,Rapport Sureté - PN,Hold Baggage / Bagages de soute,Hold baggage issue// Problème Bagage de soute,Hold baggage issue/ Problème Bagage de soute
+EC-fcf1680b49,Rapport Sureté - PN,Hold Baggage / Bagages de soute,Hold baggage screening inspection // Inspection filtrage bagage soute,Hold baggage screening inspection // Inspection filtrage bagage soute
+EC-e992a37355,Rapport Sureté - PN,Hold Baggage / Bagages de soute,Passenger-luggage reconciliation // Rapprochement passager-bagage soute,Passenger-luggage reconciliation // Rapprochement passager-bagage soute
+EC-9f43c8fffa,Rapport Sureté - PN,Hold Baggage / Bagages de soute,Prohibited items / Objets prohibés,Prohibited items / Objets prohibés
+EC-0c62d0bd59,Rapport Sureté - PN,Hold Baggage / Bagages de soute,Tagless baggage // Bagage non-étiqueté,Tagless baggage // Bagage non-étiqueté
+EC-3527bb0788,Rapport Sureté - PN,Inflight Security / Sûreté en vol,Anonymous Threat // Menace anonyme,Anonymous Threat // Menace anonyme
+EC-a5594ce8f6,Rapport Sureté - PN,Inflight Security / Sûreté en vol,Bomb on board // Bombe à bord,Bomb on board // Bombe à bord
+EC-ae62e0a02d,Rapport Sureté - PN,Inflight Security / Sûreté en vol,Cockpit & attempt intrusion // Intrusion ou tentative d'intrusion cockpit,Cockpit & attempt intrusion // Intrusion ou tentative d'intrusion cockpit
+EC-9d4b975101,Rapport Sureté - PN,Inflight Security / Sûreté en vol,Cockpit Door & Entry System // Porte Cockpit & Système d'entrée,Cockpit Door & Entry System // Porte Cockpit & Système d'entrée
+EC-df90490a5e,Rapport Sureté - PN,Inflight Security / Sûreté en vol,Equipment theft during flight (Ex : seal) // Vol d'équipement en vol ( Ex : plomb),Equipment theft during flight (Ex : seal) // Vol d'équipement en vol ( Ex : plomb)
+EC-f67a007609,Rapport Sureté - PN,Inflight Security / Sûreté en vol,Highjacking // Détournement,Highjacking // Détournement
+EC-477f8d05c0,Rapport Sureté - PN,Inflight Security / Sûreté en vol,Laser,Laser
+EC-0223f2bbee,Rapport Sureté - PN,Inflight Supplies / Approvisionnement de bord,Equipment Integrity issue// Problème d'intégrité équipement,Equipment Integrity issue// Problème d'intégrité équipement
+EC-c789a0aae1,Rapport Sureté - PN,Inflight Supplies / Approvisionnement de bord,Missing or wrong document// Document de bord non-conforme ou manquant,Missing or wrong document// Document de bord non-conforme ou manquant
+EC-6b1a7d33ce,Rapport Sureté - PN,Inflight Supplies / Approvisionnement de bord,Seals issue// Problème Plomb,Deficient or broken seal(s) // Plombage déficient ou cassé
+EC-5e8120345d,Rapport Sureté - PN,Inflight Supplies / Approvisionnement de bord,Seals issue// Problème Plomb,Missing seal(s) // Plombage manquant
+EC-db200587fe,Rapport Sureté - PN,Inflight Supplies / Approvisionnement de bord,Seals issue// Problème Plomb,New Seal forgotten// Plomb neuf oublié
+EC-77d293a39c,Rapport Sureté - PN,Inflight Supplies / Approvisionnement de bord,Seals issue// Problème Plomb,Wrong seal number // Mauvais numéro de plomb
+EC-81fb2f7996,Rapport Sureté - PN,Inflight Supplies / Approvisionnement de bord,Suspicion of meals tampering // Suspicion d'altération des repas,Suspicion of meals tampering // Suspicion d'altération des repas
+EC-22890b0a1f,Rapport Sureté - PN,Inflight Supplies / Approvisionnement de bord,Unusual item in loading // Objet inhabituel dans le chargement,Unusual item in loading // Objet inhabituel dans le chargement
+EC-2e0702a845,Rapport Sureté - PN,Organization / Organisation,Question/Comment // Question/remarque,Question/Comment // Question/remarque
+EC-3202edd4de,Rapport Sureté - PN,Other Security issue/ Autre évènement Sureté,Other Security issue/ Autre évènement Sureté,Other Security issue/ Autre évènement Sureté
+EC-8a363e2acb,Rapport Sureté - PN,Passengers and Cabin Luggage / Passagers & Bagages cabine,Authorities intervention for PAX // Intervention autorités pour PAX,Authorities intervention for PAX // Intervention autorités pour PAX
+EC-2024ecdbae,Rapport Sureté - PN,Passengers and Cabin Luggage / Passagers & Bagages cabine,Inefficient passenger flow control// Mauvaise gestion du flux passager,Inefficient passenger flow control// Mauvaise gestion du flux passager
+EC-3f20391395,Rapport Sureté - PN,Passengers and Cabin Luggage / Passagers & Bagages cabine,Passengers and hand baggage screening // Inspection Filtrage passagers & bagages cabine,Passengers and hand baggage screening // Inspection Filtrage passagers & bagages cabine
+EC-c529a8d1ba,Rapport Sureté - PN,Passengers and Cabin Luggage / Passagers & Bagages cabine,Pax boarded in Wrong flight/ Passager sur mauvais vol,Pax boarded in Wrong flight/ Passager sur mauvais vol
+EC-d5ef5ddd76,Rapport Sureté - PN,Passengers and Cabin Luggage / Passagers & Bagages cabine,PAX documents issue // Documents pax non conformes,PAX documents issue // Documents pax non conformes
+EC-4f81fffd66,Rapport Sureté - PN,Passengers and Cabin Luggage / Passagers & Bagages cabine,PAX No-show issue// Problème PAX No-show,PAX No-Show with luggage in hold // PAX No-Show avec bagage en soute
+EC-53dd4d2b12,Rapport Sureté - PN,Passengers and Cabin Luggage / Passagers & Bagages cabine,PAX No-show issue// Problème PAX No-show,PAX registered as No-Show but boarded in the system // PAX en statut No-show mais boardé dans le système
+EC-3e7899ebb6,Rapport Sureté - PN,Passengers and Cabin Luggage / Passagers & Bagages cabine,PAX No-show issue// Problème PAX No-show,PAX registered as No-Show but on board // PAX en statut No-show à bord
+EC-550ef25a21,Rapport Sureté - PN,Passengers and Cabin Luggage / Passagers & Bagages cabine,PAX without ID/ Boarding Pass // PAX sans document d'identité ou Carte d'embarquement,PAX without ID/ Boarding Pass // PAX sans document d'identité ou Carte d'embarquement
+EC-8e0bec8ad3,Rapport Sureté - PN,Passengers and Cabin Luggage / Passagers & Bagages cabine,Prohibited items on Board / Objets prohibés à bord,Prohibited items on Board / Objets prohibés à bord
+EC-6eac33738c,Rapport Sureté - PN,Staff recrutment & training / Recrutement et Formation,Recrutment // Recrutement,Recrutment // Recrutement
+EC-cf927872f6,Rapport Sureté - PN,Staff recrutment & training / Recrutement et Formation,Training/Formation,Training/Formation
+EC-06adf4e7d4,Rapport Sureté - PN,Weapons // Armes,Weapons // Armes,Weapons // Armes
+EC-352f8a5670,Rapport Sureté - PS,Aircraft Security / Sûreté aéronef,Aircraft security issue (Excluding authority test)// Problème sûreté accès aéronef (hors controle),Aircraft protection ( Sealing/ Opened doors)//Protection avion (Pastillage/ Portes ouvertes)
+EC-5092e93424,Rapport Sureté - PS,Aircraft Security / Sûreté aéronef,Aircraft security issue (Excluding authority test)// Problème sûreté accès aéronef (hors controle),Unauthorized staff on board - Intrusion or Intrusion attempt // Personnel non-autorisé à bord - Intrusion ou tentative d'intrusion
+EC-3e5ef0bc66,Rapport Sureté - PS,Aircraft Security / Sûreté aéronef,Item/Bagage forgotten on board// Objet/bagage oublié à bord,Item/Bagage forgotten on board// Objet/bagage oublié à bord
+EC-f8476546ee,Rapport Sureté - PS,Aircraft Security / Sûreté aéronef,Security Search / Cabin baggage reconciliation // Fouille sûreté / Rapprochement bagage cabine,Security Search / Cabin baggage reconciliation // Fouille sûreté / Rapprochement bagage cabine
+EC-fd2da5fb0c,Rapport Sureté - PS,Airport Security / Sureté aéroportuaire,Airport infrastructure issue// Problème d'infrastructure aéroportuaire,Airport infrastructure issue// Problème d'infrastructure aéroportuaire
+EC-885a870b57,Rapport Sureté - PS,Airport Security / Sureté aéroportuaire,Airport Staff ID issue// Badge aéroportuaire non conforme,Airport Staff ID issue// Badge aéroportuaire non conforme
+EC-b450f98f7b,Rapport Sureté - PS,Airport Security / Sureté aéroportuaire,Ground staff improper actions/attitude // Action/comportement personnel sol incorrect,Ground staff improper actions/attitude // Action/comportement personnel sol incorrect
+EC-aadea2ef9d,Rapport Sureté - PS,Airport Security / Sureté aéroportuaire,Handling documents issue// Documents sol non conformes,Handling documents issue// Documents sol non conformes
+EC-1ba8769d7f,Rapport Sureté - PS,Airport Security / Sureté aéroportuaire,Inefficient passenger flow control// Mauvaise gestion du flux passager,Inefficient passenger flow (excluding bus)/Mauvaise gestion du cheminement passagers (hors bus)
+EC-6d08969ae9,Rapport Sureté - PS,Airport Security / Sureté aéroportuaire,Inefficient passenger flow control// Mauvaise gestion du flux passager,Passengers BUS issues//Bus passagers problèmes
+EC-c63ad64016,Rapport Sureté - PS,Airport Security / Sureté aéroportuaire,Poste Inspection Filtrage/Police Aux Frontières //Screening & Airport police,Poste Inspection Filtrage/Police Aux Frontières //Screening & Airport police
+EC-a73a75332c,Rapport Sureté - PS,Airport Security / Sureté aéroportuaire,Suspicious/lost item on Airside // Objet suspect/oublié sur zone aéroportuaire (hors aéronef),Suspicious/lost item on Airside // Objet suspect/oublié sur zone aéroportuaire (hors aéronef)
+EC-a752718cc1,Rapport Sureté - PS,Airport Security / Sureté aéroportuaire,Violation de la Zone Evolution Contrôlée // ZEC violation,Violation de la Zone Evolution Contrôlée // ZEC violation
+EC-fb1cc997e8,Rapport Sureté - PS,COMAIL/COMAT,COMAIL/COMAT,COMAIL/COMAT
+EC-f11f54044a,Rapport Sureté - PS,Controls / Audits / Inspections,Audits/Controls/TSO,Audits
+EC-fef2888d13,Rapport Sureté - PS,Controls / Audits / Inspections,Audits/Controls/TSO,Contrôle procédure escale
+EC-89ca1db31b,Rapport Sureté - PS,Controls / Audits / Inspections,Audits/Controls/TSO,Test GTA /TSO
+EC-76fdb29de8,Rapport Sureté - PS,Crew Security / Sûreté Equipage,CMC & TCA Lost or stolen//CMC & TCA perdu ou volé,CMC & TCA Lost or stolen//CMC & TCA perdu ou volé
+EC-276f976861,Rapport Sureté - PS,Crew Security / Sûreté Equipage,Crew baggage security // Sûreté des bagages équipage,Crew baggage security // Sûreté des bagages équipage
+EC-0d01264936,Rapport Sureté - PS,Crew Security / Sûreté Equipage,Crew Circuit // Circuit équipage,Crew Circuit // Circuit équipage
+EC-83f8995640,Rapport Sureté - PS,Crew Security / Sûreté Equipage,Night-stop // Découcher,Night-stop // Découcher
+EC-a2d2020e05,Rapport Sureté - PS,Crew Security / Sûreté Equipage,XCM or GP issue// Problème Lié XCM ou GP,XCM or GP issue/ Problème Lié XCM ou GP
+EC-c391675d1e,Rapport Sureté - PS,Cybersecurity // Cybersécurité,Cybersecurity // Cybersécurité,Cybersecurity // Cybersécurité
+EC-67d1cc763c,Rapport Sureté - PS,Hold Baggage / Bagages de soute,Hold baggage issue// Problème Bagage de soute,Hold baggage issue/ Problème Bagage de soute
+EC-b9d6f47598,Rapport Sureté - PS,Hold Baggage / Bagages de soute,Hold baggage screening inspection // Inspection filtrage bagage soute,Hold baggage screening inspection // Inspection filtrage bagage soute
+EC-6e33da51bc,Rapport Sureté - PS,Hold Baggage / Bagages de soute,Passenger-luggage reconciliation // Rapprochement passager-bagage soute,Passenger-luggage reconciliation // Rapprochement passager-bagage soute
+EC-ba4206e0c1,Rapport Sureté - PS,Hold Baggage / Bagages de soute,Prohibited items / Objets prohibés,Prohibited items / Objets prohibés
+EC-c682c2c301,Rapport Sureté - PS,Hold Baggage / Bagages de soute,Tagless baggage // Bagage non-étiqueté,Tagless baggage // Bagage non-étiqueté
+EC-164ed44b0c,Rapport Sureté - PS,Inflight Security / Sûreté en vol,Anonymous Threat // Menace anonyme,Anonymous Threat // Menace anonyme
+EC-e10b95bc92,Rapport Sureté - PS,Inflight Security / Sûreté en vol,Bomb on board // Bombe à bord,Bomb on board // Bombe à bord
+EC-a30e76b79a,Rapport Sureté - PS,Inflight Security / Sûreté en vol,Cockpit & attempt intrusion // Intrusion ou tentative d'intrusion cockpit,Cockpit & attempt intrusion // Intrusion ou tentative d'intrusion cockpit
+EC-d818aa2705,Rapport Sureté - PS,Inflight Security / Sûreté en vol,Cockpit Door & Entry System // Porte Cockpit & Système d'entrée,Cockpit Door & Entry System // Porte Cockpit & Système d'entrée
+EC-2bfe02aa1d,Rapport Sureté - PS,Inflight Security / Sûreté en vol,Equipment theft during flight (Ex : seal) // Vol d'équipement en vol ( Ex : plomb),Equipment theft during flight (Ex : seal) // Vol d'équipement en vol ( Ex : plomb)
+EC-e9bc6ff5aa,Rapport Sureté - PS,Inflight Security / Sûreté en vol,Highjacking // Détournement,Highjacking // Détournement
+EC-d59787561d,Rapport Sureté - PS,Inflight Security / Sûreté en vol,Laser,Laser
+EC-6a966342f3,Rapport Sureté - PS,Inflight Supplies / Approvisionnement de bord,Equipment Integrity issue// Problème d'intégrité équipement,Equipment Integrity issue// Problème d'intégrité équipement
+EC-e655255b1d,Rapport Sureté - PS,Inflight Supplies / Approvisionnement de bord,Missing or wrong document// Document de bord non-conforme ou manquant,Missing or wrong document// Document de bord non-conforme ou manquant
+EC-bd83de92db,Rapport Sureté - PS,Inflight Supplies / Approvisionnement de bord,Seals issue// Problème Plomb,Deficient or broken seal(s) // Plombage déficient ou cassé
+EC-f2885092e9,Rapport Sureté - PS,Inflight Supplies / Approvisionnement de bord,Seals issue// Problème Plomb,Missing seal(s) // Plombage manquant
+EC-543b0deabc,Rapport Sureté - PS,Inflight Supplies / Approvisionnement de bord,Seals issue// Problème Plomb,New Seal forgotten// Plomb neuf oublié
+EC-34d78cb4cd,Rapport Sureté - PS,Inflight Supplies / Approvisionnement de bord,Seals issue// Problème Plomb,Wrong seal number // Mauvais numéro de plomb
+EC-78687e7709,Rapport Sureté - PS,Inflight Supplies / Approvisionnement de bord,Suspicion of meals tampering // Suspicion d'altération des repas,Suspicion of meals tampering // Suspicion d'altération des repas
+EC-f5db120ecf,Rapport Sureté - PS,Inflight Supplies / Approvisionnement de bord,Unusual item in loading // Objet inhabituel dans le chargement,Unusual item in loading // Objet inhabituel dans le chargement
+EC-75e92eb74d,Rapport Sureté - PS,Organization / Organisation,Question/Comment // Question/remarque,Question/Comment // Question/remarque
+EC-cbc01d03f7,Rapport Sureté - PS,Other Security issue/ Autre évènement Sureté,Other Security issue/ Autre évènement Sureté,Other Security issue/ Autre évènement Sureté
+EC-cb74a5afbc,Rapport Sureté - PS,Passengers and Cabin Luggage / Passagers & Bagages cabine,Authorities intervention for PAX // Intervention autorités pour PAX,Authorities intervention for PAX // Intervention autorités pour PAX
+EC-a6d50c88e1,Rapport Sureté - PS,Passengers and Cabin Luggage / Passagers & Bagages cabine,Inefficient passenger flow control// Mauvaise gestion du flux passager,Inefficient passenger flow control// Mauvaise gestion du flux passager
+EC-72246f5974,Rapport Sureté - PS,Passengers and Cabin Luggage / Passagers & Bagages cabine,Passengers and hand baggage screening // Inspection Filtrage passagers & bagages cabine,Passengers and hand baggage screening // Inspection Filtrage passagers & bagages cabine
+EC-0f86bb9bcd,Rapport Sureté - PS,Passengers and Cabin Luggage / Passagers & Bagages cabine,Pax boarded in Wrong flight/ Passager sur mauvais vol,Pax boarded in Wrong flight/ Passager sur mauvais vol
+EC-ad7cd2f3a5,Rapport Sureté - PS,Passengers and Cabin Luggage / Passagers & Bagages cabine,PAX documents issue // Documents pax non conformes,PAX documents issue // Documents pax non conformes
+EC-9b1d9381d4,Rapport Sureté - PS,Passengers and Cabin Luggage / Passagers & Bagages cabine,PAX No-show issue// Problème PAX No-show,PAX No-Show with luggage in hold // PAX No-Show avec bagage en soute
+EC-b4ca5d14d2,Rapport Sureté - PS,Passengers and Cabin Luggage / Passagers & Bagages cabine,PAX No-show issue// Problème PAX No-show,PAX registered as No-Show but boarded in the system // PAX en statut No-show mais boardé dans le système
+EC-51c0a9accd,Rapport Sureté - PS,Passengers and Cabin Luggage / Passagers & Bagages cabine,PAX No-show issue// Problème PAX No-show,PAX registered as No-Show but on board // PAX en statut No-show à bord
+EC-288120b48f,Rapport Sureté - PS,Passengers and Cabin Luggage / Passagers & Bagages cabine,PAX without ID/ Boarding Pass // PAX sans document d'identité ou Carte d'embarquement,PAX without ID/ Boarding Pass // PAX sans document d'identité ou Carte d'embarquement
+EC-8c5025705e,Rapport Sureté - PS,Passengers and Cabin Luggage / Passagers & Bagages cabine,Prohibited items on Board / Objets prohibés à bord,Prohibited items on Board / Objets prohibés à bord
+EC-30de65d2ab,Rapport Sureté - PS,Staff recrutment & training / Recrutement et Formation,Recrutment // Recrutement,Recrutment // Recrutement
+EC-b84f3dd2f9,Rapport Sureté - PS,Staff recrutment & training / Recrutement et Formation,Training/Formation,Training/Formation
+EC-59a29ae275,Rapport Sureté - PS,Weapons // Armes,Weapons // Armes,Weapons // Armes

@@ -1,0 +1,12 @@
+{
+ "languages": [
+  "EN",
+  "DE"
+ ],
+ "invalid_values": {
+  "0": [
+   "FDM Internal",
+   "Survey"
+  ]
+ }
+}

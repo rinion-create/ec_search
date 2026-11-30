@@ -1,0 +1,13 @@
+{
+ "languages": [
+  "EN",
+  "DE"
+ ],
+ "invalid_values": {
+  "0": [
+   "Test",
+   "Test Reports"
+  ]
+ },
+ "max_freq": 40
+}

@@ -1,0 +1,143 @@
+term,synonym
+airprox,near miss
+airprox,near midair collision
+airprox,NMAC
+airprox,Beinahezusammenstoß
+airprox,Fastzusammenstoß
+altitude deviation,level bust
+altitude deviation,altitude bust
+altitude deviation,Höhenabweichung
+altitude deviation,Flughöhenabweichung
+volcanic ash,ash cloud
+volcanic ash,Vulkanasche
+bird strike,birdstrike
+bird strike,bird hit
+bird strike,Vogelschlag
+cabin crew,flight attendant
+cabin crew,Flugbegleiter
+cabin crew,Kabinenpersonal
+contaminated runway,slippery runway
+contaminated runway,poor braking action
+contaminated runway,kontaminierte Piste
+contaminated runway,rutschige Piste
+dangerous goods,hazardous material
+dangerous goods,hazmat
+dangerous goods,DG
+dangerous goods,Gefahrgut
+de-icing,deicing
+de-icing,Enteisung
+decompression,depressurization
+decompression,depressurisation
+decompression,pressure loss
+decompression,Dekompression
+decompression,Druckabfall
+decompression,Druckverlust
+diversion,Ausweichlandung
+door,Tür
+drone,UAV
+drone,UAS
+drone,Drohne
+emergency descent,Notabstieg
+emergency descent,Notsinkflug
+engine failure,Triebwerksausfall
+escape slide,evacuation slide
+escape slide,Notrutsche
+evacuation,Evakuierung
+fire,Feuer
+fire,Brand
+flameout,flame out
+flameout,Flammabriss
+FOD,foreign object debris
+FOD,foreign object damage
+FOD,Fremdkörper
+FOD,Fremdkörperschaden
+fuel dumping,fuel jettison
+fuel dumping,fuel dump
+fuel dumping,Treibstoffschnellablass
+fuel leak,Treibstoffleck
+fuel leak,Kraftstoffleck
+fumes,odour
+fumes,smell
+fumes,Geruch
+fumes,Dämpfe
+galley,Bordküche
+GPS jamming,GNSS jamming
+GPS jamming,GPS interference
+GPS jamming,GNSS interference
+GPS jamming,GPS Störung
+GPS spoofing,GNSS spoofing
+go around,go-around
+go around,missed approach
+go around,balked landing
+go around,Durchstarten
+go around,Fehlanflug
+hard landing,heavy landing
+hard landing,firm landing
+hard landing,harte Landung
+hydraulic leak,Hydraulikleck
+hydraulic leak,Hydraulikleckage
+icing,ice accretion
+icing,Vereisung
+incapacitation,Handlungsunfähigkeit
+injury,Verletzung
+laser attack,laser strike
+laser attack,laser illumination
+laser attack,Laserblendung
+laser attack,Laserattacke
+lavatory,toilet
+lavatory,Toilette
+lavatory,WC
+lightning strike,Blitzschlag
+lightning strike,Blitzeinschlag
+lithium battery,lithium-ion battery
+lithium battery,Lithiumbatterie
+lithium battery,Lithium Akku
+long landing,deep landing
+medical emergency,medical incident
+medical emergency,medizinischer Notfall
+oven,Ofen
+overspeed,Geschwindigkeitsüberschreitung
+oxygen mask,Sauerstoffmaske
+passenger,pax
+passenger,Passagier
+passenger,Fluggast
+QNH,altimeter setting
+QNH,Höhenmessereinstellung
+rejected takeoff,rejected take-off
+rejected takeoff,aborted takeoff
+rejected takeoff,RTO
+rejected takeoff,Startabbruch
+runway excursion,runway overrun
+runway excursion,veer off
+runway excursion,Pistenüberschreitung
+runway incursion,unerlaubtes Befahren der Piste
+seat,Sitz
+smoke,Rauch
+smoke,Qualm
+stall,Strömungsabriss
+tail strike,tailstrike
+tail strike,Heckaufsetzer
+TCAS RA,resolution advisory
+TCAS TA,traffic advisory
+terrain warning,GPWS warning
+terrain warning,TAWS alert
+terrain warning,pull up warning
+terrain warning,Bodenannäherungswarnung
+thunderstorm,cumulonimbus
+thunderstorm,Gewitter
+turbulence,Turbulenz
+unruly passenger,disruptive passenger
+unruly passenger,aggressive passenger
+unruly passenger,randalierender Passagier
+unruly passenger,störender Passagier
+unstable approach,unstabilised approach
+unstable approach,unstabilized approach
+unstable approach,instabiler Anflug
+wake turbulence,wake vortex
+wake turbulence,Wirbelschleppe
+windshear,wind shear
+windshear,Windscherung
+windshear,Scherwind
+altitude discrepancy,altitude incorrect
+fault,error
+automatic landing,autoland

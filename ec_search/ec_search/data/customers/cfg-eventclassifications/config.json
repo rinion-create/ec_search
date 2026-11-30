@@ -1,0 +1,15 @@
+{
+ "languages": [
+  "EN",
+  "DE"
+ ],
+ "invalid_values": {
+  "0": [
+   "Demo Report Forms",
+   "External ACMI Report",
+   "External Ground",
+   "External Ground Report",
+   "External Maintenance Report"
+  ]
+ }
+}

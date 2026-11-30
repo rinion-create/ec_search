@@ -1,0 +1,508 @@
+node_key,Kind of Report,Area of Occurrence,Type of Occurrence,Event Classification
+EC-b56ddf4cc1,Custom Forms,Custom Forms,Custom Forms,LH-3671-IT Report Form V2
+EC-ab7a4d8956,Custom Forms,Custom Forms,Custom Forms,LH-3673-More Report Form
+EC-fad2a60fa7,Custom Forms,Custom Forms,Custom Forms,LH-3674-Default VO376 Form
+EC-636fbaee1d,Custom Forms,Custom Forms,Custom Forms,LH-3679-Layover Security Incident Form
+EC-ae58f72342,Custom Forms,Custom Forms,Custom Forms,LH-3703-Drone-Laser Report Form
+EC-780b8fc075,Custom Forms,Custom Forms,Custom Forms,LH-3711-ABA FormLH-3711-ABA Form
+EC-c710a88100,Custom Forms,Custom Forms,Custom Forms,LH-3712-CSR Form
+EC-2ae00723fb,Custom Forms,Custom Forms,Custom Forms,LH-3750-Cabin Fatigue Report Form
+EC-4ef07f7960,Custom Forms,Custom Forms,Custom Forms,LH-3757-CSR Cabin Form
+EC-49904893dc,Custom Forms,Custom Forms,Custom Forms,LH-4003-Hotel Report Form_Rev.2
+EC-5321a2fe73,Custom Forms,Custom Forms,Custom Forms,LH-4004-Hotel Quick Feedback reduced_Rev.1
+EC-db36e80f3b,Custom Forms,Custom Forms,Custom Forms,LH-5152-Supplier Confidential Report Form
+EC-3ec728a2fa,Custom Forms,Custom Forms,Custom Forms,LH-5202-Homebase Report Form_Rev.3
+EC-c817891976,Custom Forms,Custom Forms,Custom Forms,LH-5205-Security Incident Form_Rev.2
+EC-9546f4e634,Custom Forms,Custom Forms,Custom Forms,LH-5206-Unruly on Ground_Rev.1
+EC-239a9858fd,Custom Forms,Custom Forms,Custom Forms,LH-5311-Default Form
+EC-af634070be,Custom Forms,Custom Forms,Custom Forms,LH-5464-Flight Ops Irreg. Form_Rev.2
+EC-f692f4890d,Custom Forms,Custom Forms,Custom Forms,LH-5556-ABT_LoA Quality Feedback Form
+EC-78028123ef,Custom Forms,Custom Forms,Custom Forms,LH-5557-Enroute Flyaways Feedback Form
+EC-074cab5147,Custom Forms,Custom Forms,Custom Forms,LH-5578-Fatigue Report Form_Rev.2
+EC-e4423c8702,Custom Forms,Custom Forms,Custom Forms,LH-5583-Diversion Fuel Jettison Form_Rev.2
+EC-99f0dcee83,Custom Forms,Custom Forms,Custom Forms,LH-5652-Hotel Transportation Report Form_Rev.3
+EC-b7be19157d,Custom Forms,Custom Forms,Custom Forms,LH-5775-GQ Report Form – Baggage & Cargo
+EC-23ccbb0cc3,Custom Forms,Custom Forms,Custom Forms,LH-5776-GQ Report Form – Cleaning
+EC-b88d1e35c9,Custom Forms,Custom Forms,Custom Forms,LH-5777-GQ Report Form – PAX Handling
+EC-5b91114285,Custom Forms,Custom Forms,Custom Forms,LH-5778-GQ Report Form – Ramp
+EC-1dc0b9426d,Custom Forms,Custom Forms,Custom Forms,LH-5780-GQ Report Form – Aircraft Heating or Cooling
+EC-a17d2ebbfb,Custom Forms,Custom Forms,Custom Forms,LH-5857-Default Crewmeal Form
+EC-e8f6550271,Custom Forms,Custom Forms,Custom Forms,LH-5950-GQ Report Form – Crew Bus
+EC-ab682f8f94,Custom Forms,Custom Forms,Custom Forms,LH-5951-Tarmac Delay (US)
+EC-209f8bea00,Custom Forms,Custom Forms,Custom Forms,LH-5971-GQ Report Form – Company
+EC-efa115db77,Custom Forms,Custom Forms,Custom Forms,LH-5992-Sustainability - RETI Form
+EC-5373009692,Custom Forms,Custom Forms,Custom Forms,LH-6076-Unruly PAX Form_Rev.1
+EC-d6d930dac4,Custom Forms,Custom Forms,Custom Forms,LH-6123-Human Trafficking Form
+EC-9cb082497f,Custom Forms,Custom Forms,Custom Forms,LH-6428-Dispatch Form
+EC-9878ab4e9b,Custom Forms,Custom Forms,Custom Forms,LH-7078-Training Report Form
+EC-65f58ac9a6,Custom Forms,Custom Forms,Custom Forms,LH-7105-IT Software Report Form
+EC-d9b1a66bbf,Custom Forms,Custom Forms,Custom Forms,LH-7140-IT - General Feedback Report Form
+EC-ef1059c824,Custom Forms,Custom Forms,Custom Forms,LH-7509-Default VO376 / Discrimination Form
+EC-45bcbeed71,Custom Forms,Custom Forms,Custom Forms,LH-7510-Aircraft Technical Form
+EC-13b09a47ca,Custom Forms,Custom Forms,Custom Forms,LH-7516-Medical Incident and Evaluation Form
+EC-21606f4d6e,Custom Forms,Custom Forms,Custom Forms,LH-7534-Ground Safety Report (GSR)
+EC-e647a4595c,Custom Forms,Custom Forms,Custom Forms,LH-8045-Planning Report Form
+EC-758a0e5f05,Custom Forms,Custom Forms,Custom Forms,LH-8046-Commanders Discretion Form
+EC-2a66410775,Custom Forms,Custom Forms,Custom Forms,LH-8093-Air Safety Report (ASR)
+EC-f68375a2c6,Custom Forms,Custom Forms,Custom Forms,LH-8094-Airport related - FIXED WING (APP)
+EC-fe0728031b,Custom Forms,Custom Forms,Custom Forms,LH-8095-ATM Contribution (ATM)
+EC-1216c4a49a,Custom Forms,Custom Forms,Custom Forms,LH-8096-Bird Strike
+EC-dd95dd025e,Custom Forms,Custom Forms,Custom Forms,LH-8097-Cabin Safety Report (CSR)
+EC-ce74c10de7,Custom Forms,Custom Forms,Custom Forms,LH-8098-Dangerous Goods (DG)
+EC-f8e1e31fa4,Custom Forms,Custom Forms,Custom Forms,LH-8100-Lightning Strike Form
+EC-6a58b80742,Custom Forms,Custom Forms,Custom Forms,LH-8101-Runway incursion (INC)
+EC-6d4625d5a6,Custom Forms,Custom Forms,Custom Forms,LH-8102-System Warning Report Form
+EC-150046d109,Custom Forms,Custom Forms,Custom Forms,LH-8103-TCAS - Airprox Form_Rev.5
+EC-5d9687bad7,Custom Forms,Custom Forms,Custom Forms,LH-8111-Flight Log Correction Form
+EC-a31b518ad2,Custom Forms,Custom Forms,Custom Forms,LH-8168-GNSS Occurrence Form
+EC-41a22dc1f9,Custom Forms,Custom Forms,Custom Forms,LH-8171-Sustainability - RETO Form
+EC-9449e9926c,Custom Forms,Custom Forms,Custom Forms,LH-8610-Smoke/Smell Report Form
+EC-c585b2c877,Custom Forms,Custom Forms,Custom Forms,LH-8637-Engine Vibration and Noise
+EC-3606f20ce7,Custom Forms,Custom Forms,Custom Forms,LH-8785-PCA Feedback Form
+EC-7d9673896f,Custom Forms,Custom Forms,Custom Forms,LH-9266-IT Software Report Form
+EC-40f5324d3e,Custom Forms,Custom Forms,Custom Forms,LH-9268-IT Device Report Form
+EC-c12994319d,Confidential,CSR,CSR,CSR
+EC-d822c8ba3c,Confidential,Crew-Dateneinsicht FODA,Crew ABA,Crew ABA
+EC-cbe187764c,more,Fatigue,Fatigue,Cabin Fatigue Report
+EC-d9fcaf6d03,more,Cosmic,Airport Service,Aircraft Mechanic
+EC-801d8b7c17,more,Cosmic,Airport Service,Check-In/ Gate Staff
+EC-05ca99c0e0,more,Cosmic,Airport Service,Ramp Agent(LH-Staff)
+EC-1fbcf71b17,more,Cosmic,FLIGHT OPERATION,Attention Crew on Station
+EC-1dd7619522,more,Cosmic,FLIGHT OPERATION,Bird Strike
+EC-c9fb77687f,more,Cosmic,FLIGHT OPERATION,Bomb-Warning
+EC-85add4be76,more,Cosmic,FLIGHT OPERATION,Cabin Decompression
+EC-12ba1723d8,more,Cosmic,FLIGHT OPERATION,Damage to Aircraft
+EC-5fc421e2a9,more,Cosmic,FLIGHT OPERATION,Diversion - Destination Overflown
+EC-48f44ad24f,more,Cosmic,FLIGHT OPERATION,Diversion - Return to Origin
+EC-7c36bafdeb,more,Cosmic,FLIGHT OPERATION,Emergency Landing
+EC-2e0068a518,more,Cosmic,FLIGHT OPERATION,Exit Slide Inflation
+EC-ae23538a0b,more,Cosmic,FLIGHT OPERATION,Fire on Board
+EC-93b60bf72d,more,Cosmic,FLIGHT OPERATION,Go Around
+EC-ecc9dbaf2d,more,Cosmic,FLIGHT OPERATION,Landing at Unplanned Destination
+EC-de2e3c40c0,more,Cosmic,FLIGHT OPERATION,Near Miss
+EC-90140944b9,more,Cosmic,FLIGHT OPERATION,Rejected Take-Off
+EC-443af12dd7,more,Cosmic,FLIGHT OPERATION,Smell - Without Fire/Smoke
+EC-52e6b84139,more,Cosmic,FLIGHT OPERATION,Smoke (Smoke Nuisance - Oven)
+EC-3c14edb199,more,Cosmic,FLIGHT OPERATION,Smoke (Smoke Nuisance)
+EC-31d0a711d2,more,Cosmic,FLIGHT OPERATION,Stroke of Lightning
+EC-de42003bc6,more,Cosmic,FLIGHT OPERATION,Turbulence with injured Pax/Damage to LH Property
+EC-54fb814739,more,Cosmic,LAYOVER and TRANSPORTATION,Layover Security
+EC-0651134ae3,more,Cosmic,PAX HEALTH,Birth on Board
+EC-4d5774cfc6,more,Cosmic,PAX HEALTH,Death of Passenger
+EC-3edb451108,more,Cosmic,PAX HEALTH,Severe Illness Pax
+EC-99167461d5,more,Cosmic,Problem by Pax / Unruly,Deportee (DEPA/DEPU)
+EC-b7d6183e9c,more,Cosmic,Problem by Pax / Unruly,Disturbance of Peace by Pax
+EC-7124a30aa9,more,Cosmic,Problem by Pax / Unruly,Fraud by Pax
+EC-800aad0acd,more,Cosmic,Problem by Pax / Unruly,Inadmissible Passenger (INAD)
+EC-8b53f12b4b,more,Cosmic,Problem by Pax / Unruly,Influence of Alcohol Pax
+EC-5d33cd6c16,more,Cosmic,Problem by Pax / Unruly,Influence of Drugs Pax
+EC-9f5f3a8615,more,Cosmic,Problem by Pax / Unruly,Insult / Offence by Pax
+EC-e99d159a31,more,Cosmic,Problem by Pax / Unruly,Molestation by Pax
+EC-27403c776e,more,Cosmic,Problem by Pax / Unruly,Other Conspiciousness by ID-Pax
+EC-b8d7d3bc96,more,Cosmic,Problem by Pax / Unruly,Other Conspiciousness by Pax
+EC-e1aee66e35,more,Cosmic,Problem by Pax / Unruly,Physical Violence by Pax
+EC-f6a5cb64f1,more,Cosmic,Problem by Pax / Unruly,Self Upgrading by Pax
+EC-fc38b375a7,more,Cosmic,Problem by Pax / Unruly,Sexual Harassment by Pax
+EC-e04c593cde,more,Cosmic,Problem by Pax / Unruly,Theft by Pax
+EC-bd01e8e335,more,Cosmic,Problem by Pax / Unruly,Threats by Pax
+EC-94567490d3,more,Cosmic,Problem by Pax / Unruly,Willful Damage to Property by Pax
+EC-f6b0b008d0,more,Cosmic,RULES and REGULATIONS,Flight Safety Attendants (FSB)
+EC-38cbe59a14,more,Cosmic,RULES and REGULATIONS,Fueling during Transit with Passengers
+EC-6ea1f350e2,more,Cosmic,RULES and REGULATIONS,Fueling while boarding/Deboarding of Passengers
+EC-fbd3e37e32,more,Cosmic,RULES and REGULATIONS,Unallowed Smoking Pax
+EC-5949976a3d,Non-Cockpit-Reports,Ground Operations,Passenger Handling,Unruly on Ground
+EC-8e8387b336,Confidential non-Cockpit,Confidential,Confidential,Confidential external Supplier
+EC-9afe4bb94d,Confidential non-Cockpit,Confidential,Confidential,CSR Cabin
+EC-9d2ab15ba0,Crew Planning,Crew Disposition,Actual Month,Crew Disposition (Actual Month - except actual day)
+EC-101cf9587b,Crew Planning,Crew Planning,Monthly Planning,Crew Planning (following Month(s))
+EC-bf2bbd88fe,Crew Planning,Crew Planning,Roster / Rotation Planning,Crew Umlaufplanung / Umlaufgestaltung
+EC-a1b2bf48fa,Crew Planning,Crewcontrol,Actual Day,Crew Control 24hrs (Actual Day) - Rotation ex FRA
+EC-4d6ced0e4c,Crew Planning,Crewcontrol,Actual Day,Crew Control 24hrs (Actual Day) - Rotation ex MUC
+EC-452797795a,Crew Planning,MPG,MPG,Crew MPG - Content
+EC-09e857107d,Crew Planning,MPG,MPG,Crew MPG - System
+EC-550fa699d2,Flight Operation,Fatigue,Fatigue,Fatigue Call acc. OM-A 7.2.200 [#]
+EC-da11f5917e,Flight Operation,Fatigue,Fatigue,Fatigue General [#]
+EC-3cc5205ac9,Flight Operation,Security,Security,Bomb Threat (unlawful interference) #
+EC-8cbc4140eb,Flight Operation,Security,Security,Hijack (unlawful interference) #
+EC-ca7662b20f,Flight Operation,Security,Security,Human Trafficking
+EC-aa21b19bc6,Flight Operation,Security,Security,Stowaway (Clandestine Passenger / Unauthorized Access to Aircraft with the Illicit Intent to Fly) #
+EC-29425fc4b1,Flight Operation,Security,Security,Weapon Display or use #
+EC-6a26bbbc9e,Flight Operation,Security,Security,Weapon/ammunition
+EC-252779791b,Flight Operation,Security,Unruly Passenger,Alcohol
+EC-81630dc6f2,Flight Operation,Security,Unruly Passenger,Assault of crew member [#]
+EC-76e78d987b,Flight Operation,Security,Unruly Passenger,Assault of other passenger [#]
+EC-91be8b77b7,Flight Operation,Security,Unruly Passenger,Assault of staff member [#]
+EC-b6bbb4361b,Flight Operation,Security,Unruly Passenger,Attempt or actual break into the flight Deck #
+EC-070338f94f,Flight Operation,Security,Unruly Passenger,Attempt to open door/exit #
+EC-ed4f222c85,Flight Operation,Security,Unruly Passenger,Intentional disobeying of crew orders [#]
+EC-eda9d356d4,Flight Operation,Security,Unruly Passenger,Intoxication
+EC-fc3fe7a3e3,Flight Operation,Security,Unruly Passenger,Pet in cabin (PETC)
+EC-e41c50df2c,Flight Operation,Security,Unruly Passenger,Physical aggression; threatening [#]
+EC-7c433916f2,Flight Operation,Security,Unruly Passenger,Property damage
+EC-8cb3974375,Flight Operation,Security,Unruly Passenger,Self-Upgrade
+EC-5fbb59898c,Flight Operation,Security,Unruly Passenger,Sexual harrassment #
+EC-e62f3483e9,Flight Operation,Security,Unruly Passenger,Smoking [#]
+EC-6c528778ef,Flight Operation,Security,Unruly Passenger,Theft
+EC-3fc938156f,Flight Operation,Security,Unruly Passenger,Verbally abusive
+EC-7a5d8c3b3d,Flight Operation,External Influence,Interference,Drone #
+EC-01f48ecd4a,Flight Operation,External Influence,Interference,Laser #
+EC-19db6a4202,Flight Operation,External Influence,Interference,Other Interference (Military Influence; Balloon; …) #
+EC-500ba249a9,Flight Operation,Air Traffic Control,Air Traffic Control,ATC Barometric Information Error/ Wrong Altimeter Setting #
+EC-556036f772,Flight Operation,Air Traffic Control,Air Traffic Control,ATC Communication lost #
+EC-f1d4f11b88,Flight Operation,Air Traffic Control,Air Traffic Control,ATC Deviation from Clearance (intentional) #
+EC-3c92ad6747,Flight Operation,Air Traffic Control,Air Traffic Control,ATC Deviation from Clearance (unintentional) #
+EC-e9b640ed96,Flight Operation,Air Traffic Control,Air Traffic Control,ATC Emergency Declaration #
+EC-98fa033d3c,Flight Operation,Air Traffic Control,Air Traffic Control,ATC Service Standard (Callsign Confusion; English; Congestion; ...) [#]
+EC-198637cb6a,Flight Operation,Air Traffic Control,Air Traffic Control,ATC Take Off Clearance Cancelled [#]
+EC-fdc02d971b,Flight Operation,Air Traffic Control,Air Traffic Control,ATC Unsafe Clearance/ Inadequate Separation #
+EC-3102433356,Flight Operation,Area Navigation System,Area Navigation System,GNSS/GPS interference/ Jamming [#]
+EC-c0fdddc9ca,Flight Operation,Area Navigation System,Area Navigation System,PBN Event (Mapshift; Nav Accuracy; RNP...) #
+EC-24e5449d92,Flight Operation,Birdstrike or Wildlife Strike,Birdstrike or Wildlife Strike,Birdstrike/Wildlife Strike - Damage #
+EC-822c194451,Flight Operation,Birdstrike or Wildlife Strike,Birdstrike or Wildlife Strike,Birdstrike/Wildlife Strike - No Damage #
+EC-38b1723f18,Flight Operation,Commanders Discretion,Commanders Discretion,Commanders Discretion increase Rest Time #
+EC-52f7d0de0d,Flight Operation,Commanders Discretion,Commanders Discretion,Commanders Discretion LAW greater than 60 mins #
+EC-015ef65613,Flight Operation,Commanders Discretion,Commanders Discretion,Commanders Discretion LAW up to 60 mins
+EC-38a37591a9,Flight Operation,Commanders Discretion,Commanders Discretion,Commanders Discretion MTV
+EC-fba37df6d8,Flight Operation,Commanders Discretion,Commanders Discretion,Commanders Discretion reduction Briefing Time
+EC-357e6c2b55,Flight Operation,Crew Issues,Crew Issues,CRM Issues (Discrimination; Teamwork; …)
+EC-7ca3d96968,Flight Operation,Crew Issues,Crew Issues,Flight below minimum cabin crew #
+EC-8ae18ecca2,Flight Operation,Crew Issues,Crew Issues,Human Performance Inadequate #
+EC-a6bc292b7e,Flight Operation,Crew Issues,Crew Issues,Operational Debriefing
+EC-50e16acbeb,Flight Operation,Crew Issues,Crew Issues,Special Effort of Crew
+EC-f4986c4af2,Flight Operation,Dangerous Goods Occurrence,Dangerous Goods Occurrence,Dangerous Goods Occurrence - In Flight #
+EC-0ac35006c6,Flight Operation,Diversion,Diversion,Diversion - Airport Closure
+EC-58d0f42125,Flight Operation,Diversion,Diversion,Diversion - Fuel Dumping/ Jettison #
+EC-536ad707a1,Flight Operation,Diversion,Diversion,Diversion - Fuel Shortage
+EC-d62f2d9266,Flight Operation,Diversion,Diversion,Diversion - Medical Emergency
+EC-fd931b8785,Flight Operation,Diversion,Diversion,Diversion - Night Curfew
+EC-d09fe29067,Flight Operation,Diversion,Diversion,Diversion - Weather
+EC-249e111bce,Flight Operation,Documentation,Operation Manuals,eOPS - Manual [#]
+EC-0d0fb76cf7,Flight Operation,Documentation,Operation Manuals,FSM [#]
+EC-424f190dd0,Flight Operation,Documentation,Operation Manuals,OM-A [#]
+EC-075cb2f90e,Flight Operation,Documentation,Operation Manuals,OM-B [#]
+EC-166d34f436,Flight Operation,Documentation,Operation Manuals,OM-C [#]
+EC-5848d40b2c,Flight Operation,Documentation,Operation Manuals,OM-D
+EC-e5353641e7,Flight Operation,Fire/Smoke/Smell/Fumes,Fire/Smoke/Smell/Fumes,Fire #
+EC-1b0ca486f2,Flight Operation,Fire/Smoke/Smell/Fumes,Fire/Smoke/Smell/Fumes,PED / Lithium Battery
+EC-40f435662e,Flight Operation,Fire/Smoke/Smell/Fumes,Fire/Smoke/Smell/Fumes,Smell/ Fumes #
+EC-99e57889c0,Flight Operation,Fire/Smoke/Smell/Fumes,Fire/Smoke/Smell/Fumes,Smoke #
+EC-f545272d6f,Flight Operation,Flight Management,Aircraft Configuration,Configuration - Flaps; Slats [#]
+EC-e236418911,Flight Operation,Flight Management,Aircraft Configuration,Configuration - Gear [#]
+EC-8a3f8e9b2e,Flight Operation,Flight Management,Aircraft Configuration,Configuration - Other [#]
+EC-a5b2e6d6de,Flight Operation,Flight Management,Crew / Aircraft Rotation and Planning,Dead Head Flight
+EC-d482023747,Flight Operation,Flight Management,Crew / Aircraft Rotation and Planning,Flightlog Correction
+EC-52f89b42f9,Flight Operation,Flight Management,Crew / Aircraft Rotation and Planning,Rotation (Crew; Aircraft; Delay; Ground Time; Nightcurfew; Flight Cancellation; A/C Positoning; …)
+EC-39a0120eec,Flight Operation,Flight Management,Crew / Aircraft Rotation and Planning,Special Flights (Ferry; Hospital; Organ Transport; ...)
+EC-b51a5dd667,Flight Operation,Flight Management,Flight Management,Activation of Flight Envelope Protection #
+EC-84abc23872,Flight Operation,Flight Management,Flight Management,Auto Flight Handling #
+EC-446cd1cb0a,Flight Operation,Flight Management,Flight Management,Collision with Other Aircraft #
+EC-300889cce4,Flight Operation,Flight Management,Flight Management,Degraded Performance #
+EC-ad43ddfad6,Flight Operation,Flight Management,Flight Management,Depressurisation #
+EC-3e6b52240a,Flight Operation,Flight Management,Flight Management,Evacuation #
+EC-ea0938402d,Flight Operation,Flight Management,Flight Management,Fuel Management [#]
+EC-6672b658cc,Flight Operation,Flight Management,Flight Management,Go Around [#]
+EC-c496169bd6,Flight Operation,Flight Management,Flight Management,High Bank Angle #
+EC-7767da96c2,Flight Operation,Flight Management,Flight Management,Jet Blast #
+EC-cc46eaa891,Flight Operation,Flight Management,Flight Management,Landing (Hard/ Heavy) #
+EC-bbd6ed0643,Flight Operation,Flight Management,Flight Management,Landing (Short; Long; Undershoot) #
+EC-1293fd93fe,Flight Operation,Flight Management,Flight Management,Landing Overweight #
+EC-794b652785,Flight Operation,Flight Management,Flight Management,Level Bust #
+EC-28a339a801,Flight Operation,Flight Management,Flight Management,Loss of Situational Awareness #
+EC-663db18a2d,Flight Operation,Flight Management,Flight Management,LVO Approach (System Malfunction; Go Around;…)
+EC-5b6a12e4e2,Flight Operation,Flight Management,Flight Management,Manual Flight Handling [#]
+EC-d9578eaef9,Flight Operation,Flight Management,Flight Management,Mission Support/ Dispatch assistance
+EC-cae911eee7,Flight Operation,Flight Management,Flight Management,Precautionary/Forced Landing #
+EC-729c88d41b,Flight Operation,Flight Management,Flight Management,Rejected Take-Off (RTO) #
+EC-03a3f45a92,Flight Operation,Flight Management,Flight Management,Standard Operating Procedures (SOP) (Deviation; Feedback;…) [#]
+EC-06b656448c,Flight Operation,Flight Management,Flight Management,Tail Strike/ Nacelle Strike/ Wingtip Strike #
+EC-f69430ac69,Flight Operation,Flight Management,Flight Management,Unstabilized Approach [#]
+EC-1a2a781a6b,Flight Operation,Flight Management,Flight Management,Upset (Loss of Control; Stall;…) #
+EC-113fea9625,Flight Operation,Flight Management,Flight Management,Wake Turbulence Encountered #
+EC-f3840c4cde,Flight Operation,Flight Management,Sustainability,Single / Reduced Engine Taxi In
+EC-6610d2614f,Flight Operation,Flight Management,Sustainability,Single / Reduced Engine Taxi Out
+EC-26b329ff2d,Flight Operation,Safety and Emergency Procedures,Safety and Emergency Procedures,Safety and Emergency Procedure not followed #
+EC-c5c9d72e3e,Flight Operation,Warning Triggered,EGPWS/GPWS - Warnings,Bankangle #
+EC-736058d13f,Flight Operation,Warning Triggered,EGPWS/GPWS - Warnings,Don't Sink #
+EC-03316227e9,Flight Operation,Warning Triggered,EGPWS/GPWS - Warnings,Glideslope #
+EC-72bf843fa5,Flight Operation,Warning Triggered,EGPWS/GPWS - Warnings,Pull Up #
+EC-28561b84a3,Flight Operation,Warning Triggered,EGPWS/GPWS - Warnings,Sink Rate #
+EC-632a3fc19a,Flight Operation,Warning Triggered,EGPWS/GPWS - Warnings,Terrain Terrain #
+EC-a7f45c2dae,Flight Operation,Warning Triggered,EGPWS/GPWS - Warnings,Too low Gear/ Too low Flaps #
+EC-c0716a3fd9,Flight Operation,Warning Triggered,False Warning,False Warning (Toilet Smoke; TCAS; PWS; EGPWS; ...) [#]
+EC-68633362ab,Flight Operation,Warning Triggered,Flight Envelope Warnings,Limit Exceedence (Stall; Overspeed; Bank Angle; …) #
+EC-5b1e48f3d1,Flight Operation,Warning Triggered,TCAS; Airprox,Airprox w/o TCAS #
+EC-0a9ef5a199,Flight Operation,Warning Triggered,TCAS; Airprox,TCAS - RA #
+EC-77107a79ad,Flight Operation,Warning Triggered,TCAS; Airprox,TCAS - TA
+EC-4be22b419e,Flight Operation,Warning Triggered,Windshear Warning,Windshear Predictive Manouvre #
+EC-440d774343,Flight Operation,Warning Triggered,Windshear Warning,Windshear Reactive Manouvre #
+EC-4f554da447,Flight Operation,Weather and Environmental Encounters,Weather,Crosswind [#]
+EC-366d0312e9,Flight Operation,Weather and Environmental Encounters,Weather,Hail #
+EC-08ad4311f2,Flight Operation,Weather and Environmental Encounters,Weather,Lightning Strike #
+EC-52bba4106e,Flight Operation,Weather and Environmental Encounters,Weather,Microburst #
+EC-6e339f684d,Flight Operation,Weather and Environmental Encounters,Weather,Severe Icing [#]
+EC-33db4cc9d7,Flight Operation,Weather and Environmental Encounters,Weather,Severe Weather (Fog; Sandstorm; Tailwind; …)
+EC-e56e6e641e,Flight Operation,Weather and Environmental Encounters,Weather,Thunderstorm [#]
+EC-133e148bd0,Flight Operation,Weather and Environmental Encounters,Weather,Turbulence #
+EC-e2ce738911,Flight Operation,Weather and Environmental Encounters,Weather,Volcanic Ash #
+EC-2ddf40f3b5,Flight Operation,Organisational Documentation,Operational Documentation,Nav. Database (FMS Data; RNAV Data; ...) [#]
+EC-2bf9646bd3,Flight Operation,Organisational Documentation,Operational Documentation,Other Operational Data [#]
+EC-aaaf020f02,Ground Operation,Security,Security,Aircraft Protection (not secured / Security Seal / Access Control)
+EC-cc07418fca,Ground Operation,Security,Security,Aircraft Security Search
+EC-b63e152c15,Ground Operation,Security,Security,Airport Security
+EC-db1d3c69b7,Ground Operation,Security,Security,DEPA/DEPU
+EC-f13475ff0f,Ground Operation,Security,Security,Discovery or use of prohibited item #
+EC-1363ff2f9d,Ground Operation,Security,Security,Identification Card (No/Not-valid/Not-visible)
+EC-791141a32c,Ground Operation,Security,Security,INAD
+EC-e7c5886c40,Ground Operation,Security,Security,Insider Threat
+EC-49295b16b7,Ground Operation,Security,Security,Other
+EC-9a4c13c624,Ground Operation,Security,Security,Passenger - Refusal of embarkation
+EC-b1acef3a39,Ground Operation,Security,Security,Passenger - Refusal of embarkation due to Illness
+EC-42b4d28c9f,Ground Operation,Security,Security,"Sabotage, Vandalism to LHG assets"
+EC-36ecbbbe91,Ground Operation,Security,Security,Unauthorized Access to Aircraft (unauthorized persons/providers entering aircraft unrelated to boarding process)
+EC-97a9e41d82,Ground Operation,Security,Security,Unauthorized Access to Aircraft at active Boarding Gate (Person had the Right to enter the Restricted Area but no Right to Enter the Flight)
+EC-79dc6c6d1e,Ground Operation,Security,Security,Unauthorized access to LHG premise (incl. burglary)
+EC-8edd1d4f04,Ground Operation,Security,Security,Unauthorized access to Security Restricted Area (unescorted Passenger on Ramp)
+EC-e27f8e2ccd,Ground Operation,Dangerous Goods Occurrence,Dangerous Goods Occurrence,Dangerous Goods Occurrence - Ground #
+EC-17de228788,Ground Operation,Safety and Emergency Procedures,Safety and Emergency Procedures,Slide Deployment #
+EC-294a4fe66c,Ground Operation,Aerodrome Operation,Airport Management,Airport Operation (Operational hrs.; Approach Aids; Bird/Animal Control; …)
+EC-689ff433ba,Ground Operation,Aerodrome Operation,Airport Management,Apron Condition (Pavement; FOD; Markings;…) [#]
+EC-940f8d6a49,Ground Operation,Aerodrome Operation,Airport Management,Parking Guidance
+EC-709671ebd3,Ground Operation,Aerodrome Operation,Airport Management,Runway Condition [#]
+EC-2e98aed265,Ground Operation,Aerodrome Operation,Airport Management,Runway Excursion #
+EC-940c75942e,Ground Operation,Aerodrome Operation,Airport Management,Runway Incursion (FATO;...) #
+EC-ca92d90581,Ground Operation,Aerodrome Operation,Airport Management,Tarmac Delay
+EC-cd0f5ceae0,Ground Operation,Aerodrome Operation,Airport Management,Taxiway Condition [#]
+EC-ff31f9b5c4,Ground Operation,Aerodrome Operation,Airport Management,Taxiway Excursion #
+EC-7be6771770,Ground Operation,Aerodrome Operation,Airport Management,Taxiway Incursion #
+EC-6774c08327,Ground Operation,Aerodrome Operation,Ground Handling,Air Starter
+EC-2ae52117a6,Ground Operation,Aerodrome Operation,Ground Handling,Airbridge / Stairs
+EC-2e1d210cdb,Ground Operation,Aerodrome Operation,Ground Handling,Baggage / Cargo Handling and Loading (Procedure; Equipment; Nets; Locks;…) [#]
+EC-ccb4f92232,Ground Operation,Aerodrome Operation,Ground Handling,Catering (Procedure; Vehicle; …) [#]
+EC-809ba3957d,Ground Operation,Aerodrome Operation,Ground Handling,Chocking
+EC-55eaf3abb7,Ground Operation,Aerodrome Operation,Ground Handling,Cleaning - Cabin
+EC-9fabbcf090,Ground Operation,Aerodrome Operation,Ground Handling,Cleaning - Window
+EC-44c25666b2,Ground Operation,Aerodrome Operation,Ground Handling,Collision / Impact damage to Ground Vehicles / Ground Equipment #
+EC-e88cb1d654,Ground Operation,Aerodrome Operation,Ground Handling,Crew Bus on Apron
+EC-f35b9ed38a,Ground Operation,Aerodrome Operation,Ground Handling,Damaged or Lost Crew Baggage
+EC-c063664a1b,Ground Operation,Aerodrome Operation,Ground Handling,"De- / Anti Icing (Procedure, Fluid, ...) [#]"
+EC-073bafcde6,Ground Operation,Aerodrome Operation,Ground Handling,Fueling (Procedure; Spillage; Type; Contaminated Fuel; Vehicle; …) [#]
+EC-a37fac8430,Ground Operation,Aerodrome Operation,Ground Handling,Ground Power Unit (GPU)
+EC-5f6cfbd92c,Ground Operation,Aerodrome Operation,Ground Handling,Heating or Cooling
+EC-49df8eeba0,Ground Operation,Aerodrome Operation,Ground Handling,Load Control / Planning [#]
+EC-140477c85c,Ground Operation,Aerodrome Operation,Ground Handling,Loadsheet (Compilation; Load Distribution; …) [#]
+EC-25c1d06277,Ground Operation,Aerodrome Operation,Ground Handling,NOTOC [#]
+EC-cfea713e9b,Ground Operation,Aerodrome Operation,Ground Handling,Pushback (Procedure; Communication; Tow Bar; Truck; ...) [#]
+EC-f07c3cd5e3,Ground Operation,Aerodrome Operation,Ground Handling,Ramp Operations (Agent; Procedures; Documents …)
+EC-c1d060e923,Ground Operation,Aerodrome Operation,Ground Handling,Waste Service / Toilet Service
+EC-f831f7b73d,Ground Operation,Aerodrome Operation,Ground Handling,Water Service
+EC-23503a6b41,Ground Operation,Authorities,Ramp / SAFA Inspection,Ramp Inspection (acc. OM-A 2.4.3)
+EC-2eecf47361,Ground Operation,Company Support,Company Support,Company Frequency / HCC Support
+EC-30423e9e35,Ground Operation,Company Support,Company Support,Ramp Transfer Crew
+EC-a62d0fd02e,Ground Operation,Passenger Handling,Passenger Processes,ID Travel/PAD - Passenger
+EC-188e9078a6,Ground Operation,Passenger Handling,Passenger Processes,Passenger Boarding / De-Boarding
+EC-6a36337cc4,Ground Operation,Passenger Handling,Passenger Processes,Passenger Failed to Board - Bag in Hold
+EC-33a83ef91f,Ground Operation,Passenger Handling,Passenger Processes,Passenger Handling
+EC-44794ba847,Ground Operation,Passenger Handling,Passenger Processes,Passenger Offloaded - Bag in Hold
+EC-9276511b28,Ground Operation,Passenger Handling,Passenger Processes,PRM Handling (Wheelchair Service;…)
+EC-b3f563ced4,Ground Operation,Passenger Handling,Passenger Processes,Stretcher / Medical Transport
+EC-efbc991c92,Ground Operation,Briefing Documents,Briefing Documents,Briefing Package - (Weather Information; Security Information; ILOS; OMEGA; FDZ Viewer; …)
+EC-a819bae267,Ground Operation,Briefing Documents,Briefing Documents,OFP Quality - Routing / Flight Level / Alternate …
+EC-954b6b8ffa,Ground Operation,Crewfood Catering,Crewfood,Crew Refreshments
+EC-200fdcf346,Ground Operation,Crewfood Catering,Crewfood,Crewfood external Station
+EC-a928fec006,Ground Operation,Crewfood Catering,Crewfood,Crewfood/Beverages
+EC-08aa22fe6c,Homebase,Homebase,Homebase,FRA - Infrastructure/Facilities (BG2; P43; Crew-Tiefgarage; …)
+EC-a37377adae,Homebase,Homebase,Homebase,MUC - Infrastructure/Facilities (FOC; Crew-Parken; ...)
+EC-80fdcfee73,IT,CSP,Device,Device CSP
+EC-1c0603ff75,IT,CSP,General Feedback,General Feedback CSP
+EC-ec638991ae,IT,CSP,Software Content / Behaviour,Checklist
+EC-f84a1cd087,IT,CSP,Software Content / Behaviour,CoFee
+EC-a4fd7a50b4,IT,CSP,Software Content / Behaviour,Crew Bus
+EC-9540ff1079,IT,CSP,Software Content / Behaviour,Crew Flight App
+EC-a9f8890d5f,IT,CSP,Software Content / Behaviour,Hub
+EC-5ad3fc0f0c,IT,CSP,Software Content / Behaviour,IGCC
+EC-4defe7badb,IT,CSP,Software Content / Behaviour,Layover App
+EC-c431e138b0,IT,CSP,Software Content / Behaviour,LMS
+EC-49caee0ca4,IT,CSP,Software Content / Behaviour,Mobile Crew Portal
+EC-ae26d5e805,IT,CSP,Software Content / Behaviour,myTime
+EC-1c678237eb,IT,CSP,Software Content / Behaviour,OPS Messenger
+EC-48f7fe5391,IT,CSP,Software Content / Behaviour,OPSC
+EC-895ab86af6,IT,CSP,Software Content / Behaviour,Passport Card
+EC-8694b14fa3,IT,CSP,Software Content / Behaviour,Register Device
+EC-569518f0db,IT,CSP,Software Content / Behaviour,Safe Password
+EC-450b1a0ff2,IT,CSP,Software Content / Behaviour,Safety News
+EC-4b920d04f8,IT,CSP,Software Content / Behaviour,Sen List
+EC-4e347daf0f,IT,CSP,Software Content / Behaviour,TAC (Turnaround Companion)
+EC-9c766e7a49,IT,CSP,Software Content / Behaviour,Taste and More
+EC-5e8241a8da,IT,CSP,Software Content / Behaviour,TPMS
+EC-3b38824645,IT,CSP,Software Content / Behaviour,Tunnel
+EC-fe8c4b44ce,IT,CSP,Software Content / Behaviour,Workapps
+EC-9e6fdaf5f4,IT,EFB,Device,Device EFB
+EC-96d679702f,IT,EFB,General Feedback,General Feedback EFB
+EC-821ea919c7,IT,EFB,Operational Documentation,Checklist [#]
+EC-108be3739d,IT,EFB,Operational Documentation,Enroute/ Flyaway Quick Feedback [#]
+EC-547056dec9,IT,EFB,Operational Documentation,eQRH / QRH Content [#]
+EC-37b1471542,IT,EFB,Operational Documentation,LoA/ Airport Briefing Tool Detailed Report [#]
+EC-28eb20fe7b,IT,EFB,Operational Documentation,LoA/ Airport Briefing Tool Quick Feedback [#]
+EC-80c024022c,IT,EFB,Operational Documentation,Performance Calculation [#]
+EC-7c4ece7c54,IT,EFB,Software Content / Behaviour,Airport Briefing Tool [#]
+EC-062bd06dbc,IT,EFB,Software Content / Behaviour,Approach Wind
+EC-83d5a91e95,IT,EFB,Software Content / Behaviour,eDesk [#]
+EC-80f9136447,IT,EFB,Software Content / Behaviour,EFB Shell / Platform
+EC-91dc4032d0,IT,EFB,Software Content / Behaviour,eFF electronic Flight Folder [#]
+EC-fa31515d8f,IT,EFB,Software Content / Behaviour,eQRH [#]
+EC-878e3d6324,IT,EFB,Software Content / Behaviour,eRoute Manual [#]
+EC-cb6a52f568,IT,EFB,Software Content / Behaviour,eRoute Manual Weather
+EC-558b86a819,IT,EFB,Software Content / Behaviour,eTLB [#]
+EC-441e2a4523,IT,EFB,Software Content / Behaviour,Flight Profile
+EC-8587b882df,IT,EFB,Software Content / Behaviour,Fuel Order Mask 2.0
+EC-745c785c6e,IT,EFB,Software Content / Behaviour,Inflight Weather / EDR Reporting
+EC-53ba66c09c,IT,EFB,Software Content / Behaviour,LAPA Landing Performance Application [#]
+EC-5a9298e6d9,IT,EFB,Software Content / Behaviour,LNAS
+EC-bfd1a42203,IT,EFB,Software Content / Behaviour,LoA List of Airports [#]
+EC-b7dd5b00ce,IT,EFB,Software Content / Behaviour,Loadsheet
+EC-a563d5a473,IT,EFB,Software Content / Behaviour,Pegma Library [#]
+EC-80161b36a9,IT,EFB,Software Content / Behaviour,Pegma Library Revision [#]
+EC-cdeaf1d0c3,IT,EFB,Software Content / Behaviour,SureHOT
+EC-373347a0bc,IT,EFB,Software Content / Behaviour,Tools
+EC-a4f6355397,IT,EFB,Software Content / Behaviour,TOPA Take-Off Performance Application [#]
+EC-ea4de96227,IT,EFB,Software Content / Behaviour,VSA Video
+EC-a0e619a277,IT,FBT,FBT,FBT
+EC-9bd6023483,IT,Flight Reporting,Flight Reporting,Flight Reporting Client (exIQSMS)
+EC-141d001cd2,IT,PART IS / Information Security Breach,PART IS / Information Security Breach,ISEC: Information Security related
+EC-098068d976,Layover,Security,Security,Crew Attempt or actual hijacking
+EC-d9d1ae6baa,Layover,Security,Security,Crew Security Control
+EC-53e54f5c62,Layover,Security,Security,Crew Security Incident during layover (Theft; Assault; Hotel)
+EC-463ab0223a,Layover,Documentation,Crewwege,Crewwege (Documentation; Immigration; Security; Duration;…)
+EC-c2c44a1e49,Layover,Hotel and Transport,Hotel,Crew Hotel - Detailed Report
+EC-0a222fc7cb,Layover,Hotel and Transport,Hotel,Crew Hotel - Quick Feedback
+EC-12e87225df,Layover,Hotel and Transport,Transport,Crew Hotel -Transport
+EC-741f47b0ed,Layover,Pick Up,Pick Up,Crew Hotel - Pick Up Time
+EC-d894d1f9bc,Medical,Crew Health,Crew Health,Crew Illness [#]
+EC-a2aebe56d3,Medical,Crew Health,Crew Health,Crew Incapacitation #
+EC-4ac78e7306,Medical,Crew Health,Crew Health,Crew Injury (Flight Duty; Layover; …)
+EC-f08ea18f1d,Medical,Crew Health,Crew Health,Crew Suspected Food Poisoning
+EC-c54c7c08fc,Medical,Passenger Health,Passenger Health,Passenger Death
+EC-0ccda1f486,Medical,Passenger Health,Passenger Health,Passenger Illness [#]
+EC-10fc6945cf,Medical,Passenger Health,Passenger Health,Passenger Injury
+EC-4b7498f520,Technical,Maintenance,Maintenance Service,Maintenance/ Troubleshooting Service (Aircraft Acceptance; …) [#]
+EC-802a1e08b9,Technical,Maintenance,Technical Documentation,Technical Documentation (AMOS; eTLB; HIL; …) [#]
+EC-1eaf15cb40,Technical,Air Cond and Pressn,Air Cond and Pressn,Air Conditioning System (Pack; Overheat; Recirculation; ...) [#]
+EC-2edc8b5499,Technical,Air Cond and Pressn,Air Cond and Pressn,Avionics Equipment Ventilation (Blower/ Extract Fan; Noise; Cooling; …) [#]
+EC-a33c2f1bde,Technical,Air Cond and Pressn,Air Cond and Pressn,Cabin Pressure Control (Valve; Indication; Decompression; …) #
+EC-a2618d33d4,Technical,Air Cond and Pressn,Air Cond and Pressn,Temperature Control Cabin / Cockpit [#]
+EC-6950298dfb,Technical,APU,APU,APU - Bleed Air System (Low Press; Contaminated; Surge; …) [#]
+EC-8ef6e9c19c,Technical,APU,APU,APU - Exhaust System [#]
+EC-a5664361a4,Technical,APU,APU,APU - Fail (Damage; Flame Out; Uncontained Failure; …) [#]
+EC-d17e972a3e,Technical,APU,APU,APU - Fuel and Control System (Fuel Leak; …) [#]
+EC-248ffc3c03,Technical,APU,APU,APU - Oil System (Oil Leak; …) [#]
+EC-5c402a3edf,Technical,APU,APU,APU - Start and Ignition System [#]
+EC-04e3d4de66,Technical,Autoflight,Autoflight,Autoflight Technical Issue / Misbehaviour [#]
+EC-c32155e7f5,Technical,Autoflight,Autoflight,Autoland [#]
+EC-e808f6088f,Technical,Communication,Communication,Communication - System Data (ACARS; SELCAL; SATCOM; CPDLC; …) [#]
+EC-568d08ba3a,Technical,Communication,Communication,Communication - System IT (no com. EFB; eRM; eFF; eTLB; …) [#]
+EC-a9404ff2d2,Technical,Communication,Communication,Communication - System Voice (VHF; HF) [#]
+EC-cf50114277,Technical,Communication,Communication,Headsets / Microphones [#]
+EC-5c24af549f,Technical,Communication,Communication,PA or Interphone [#]
+EC-aaec91be83,Technical,Doors,Doors,Door - Cargo / Bulk Door [#]
+EC-53e5617cba,Technical,Doors,Doors,Door - Emergency Exit [#]
+EC-f4e91ce0cf,Technical,Doors,Doors,Door - Passenger- / Crew - / Flight Deck Door [#]
+EC-6f296ac154,Technical,Doors,Doors,Door - Service Doors [#]
+EC-86d403da65,Technical,Electrics,Electrics,Electric AC (Engine / Apu Generator; Ext. Power; …) #
+EC-48d2a1f215,Technical,Electrics,Electrics,Electric DC (Battery; T/R; …) #
+EC-b231926df7,Technical,Electrics,Electrics,Electric General (Emergency / Standby; CB's; Wiring; ...) [#]
+EC-3815410e21,Technical,Engine,Engine,Engine - Asymmetric Power (Fluctuating; ...) #
+EC-52b4794790,Technical,Engine,Engine,Engine - Bleed (Leak; Bleed Valve; Fail; ...) #
+EC-960aa7009a,Technical,Engine,Engine,Engine - Controls #
+EC-e1f3612f5f,Technical,Engine,Engine,Engine - Fail (Damage; Flame Out; Uncontained Failure; …) #
+EC-635720c8a5,Technical,Engine,Engine,Engine - Failed to Shutdown #
+EC-680b19bcb0,Technical,Engine,Engine,Engine - Fuel (Pump; Temp; Clogging; Leak; …) #
+EC-da5cc39347,Technical,Engine,Engine,Engine - High Oil Consumption #
+EC-8a0095eb48,Technical,Engine,Engine,Engine - Ignition #
+EC-890353e62a,Technical,Engine,Engine,Engine - Indication #
+EC-b3b51cab18,Technical,Engine,Engine,Engine - Limit Exceedence #
+EC-958f94c852,Technical,Engine,Engine,Engine - Low Thrust / Power #
+EC-467e9c2b14,Technical,Engine,Engine,Engine - Oil Indication (Qty; Temp; Press.; …) #
+EC-aad067da40,Technical,Engine,Engine,Engine - Oil Leak #
+EC-2cdda9efed,Technical,Engine,Engine,Engine - Start (Hot; Wet; Fail; …) #
+EC-5c15529aae,Technical,Engine,Engine,Engine - Surge / Stall #
+EC-9f05228fd1,Technical,Engine,Engine,Engine - Thrust Reverser (Unlock; Unstow; Fail; …) #
+EC-e7ee730798,Technical,Engine,Engine,Engine - Vibration and Noise [#]
+EC-8e85147082,Technical,Equipment,Equipment,Cabin Technical / Equipment (Galley Equipment; Crew Rest (CRC); Galley Latch; Crew Seats; …) [#]
+EC-03c3891aa3,Technical,Equipment,Equipment,Cargo Compartment (Hook; Lock; Ceiling Panel; Loading Syst; …) [#]
+EC-de23e47c4a,Technical,Equipment,Equipment,Crew Oxygen (Used; Mask; Leak; Qty; ...) #
+EC-1a1d246132,Technical,Equipment,Equipment,Inflight Entertainment (Screens; Connectivity; …)
+EC-f906589263,Technical,Fire Protection and Detection,Fire Protection and Detection,Fire - Detection System (APU; Engine; Hold; Avionics; Toilet; ...) #
+EC-84c8312478,Technical,Fire Protection and Detection,Fire Protection and Detection,Fire - Extinguishing System (APU; Engine; Hold; Toilet; …) #
+EC-d5de2e4622,Technical,Fire Protection and Detection,Fire Protection and Detection,Fire - False Warning (APU; Engine; Hold; Avionics; Toilet; ...) [#]
+EC-652edbbc85,Technical,Flight Controls,Flight Controls,Elevator/ Aileron/ Rudder (Trim; Pedal; Indication; Control Column; …) [#]
+EC-696e40d038,Technical,Flight Controls,Flight Controls,Flaps/ Slats / Spoiler/ Speed Brake (Asymmetric; Split Flaps; … ) [#]
+EC-16e9134bd5,Technical,Flight Controls,Flight Controls,Flight Control Computer [#]
+EC-55cf044cbb,Technical,Fuel,Fuel,Fuel - Distribution (Load Imbalance; Filter; Dump; Press; ...) #
+EC-65ca3973bc,Technical,Fuel,Fuel,Fuel - Indication System (Oty; Temp; Press; ...) [#]
+EC-1029920023,Technical,Fuel,Fuel,Fuel - Leak (Spilling; …) #
+EC-434001c700,Technical,Fuel,Fuel,Fuel - Storage (Contamination; Oty; Temp; Valve Pump; ...) [#]
+EC-e18ac09c74,Technical,Hydraulics,Hydraulics,Hydraulic - Indicating (Press; Temp; Qty; ...) [#]
+EC-2dff8bbe02,Technical,Hydraulics,Hydraulics,Hydraulic - System (Pump; Leak; Loss; Filter; Noise; …) #
+EC-e2cc5d1b03,Technical,Ice and Rain Protection,Ice and Rain Protection,Anti Ice - Engine Air Intake (Vlv; Temp; …) #
+EC-d56d7968a1,Technical,Ice and Rain Protection,Ice and Rain Protection,Anti Ice - Pitot / Static #
+EC-6740c588f4,Technical,Ice and Rain Protection,Ice and Rain Protection,Anti Ice - Windshield / Cockpit Window / Door #
+EC-4f15c445a5,Technical,Ice and Rain Protection,Ice and Rain Protection,Wipers [#]
+EC-6e45a92a38,Technical,Instruments,Instruments,Display Unit (Brightness; Darkness; …) [#]
+EC-ac6c16ac75,Technical,Instruments,Instruments,Display Unit Indication (Symbols; Values; Valve Position; ...) [#]
+EC-66010ed1e3,Technical,Instruments,Instruments,EIS - Computer [#]
+EC-c03d47be21,Technical,Landing Gear,Landing Gear,Brakes (Anti Skid; Auto Brake; Overheat; Parking; …) #
+EC-c4b3fc05e6,Technical,Landing Gear,Landing Gear,Gear - False Warning and Indication #
+EC-84cca55a08,Technical,Landing Gear,Landing Gear,Gear - MLG System (Lever; Doors; Locking; …) [#]
+EC-fd3bb7c3ae,Technical,Landing Gear,Landing Gear,Gear - NLG System (Steering; Handling Issues; …) [#]
+EC-5c66d98a77,Technical,Landing Gear,Landing Gear,Tyres (Pressure; Indications; Deflating; …) [#]
+EC-7a7baf816a,Technical,Lighting,Lighting,Lightning - Exterior (Anti-Collision; Landing; Taxi; Navigation; …) [#]
+EC-d4f80f75a7,Technical,Lighting,Lighting,Lightning - Interior (Emergency; Passenger Signs; …) [#]
+EC-7a09f0bab2,Technical,Navigation Systems,Navigation Systems,EGPWS/ GPWS [#]
+EC-a4031abfa9,Technical,Navigation Systems,Navigation Systems,Navigation System (GPS; Radio NAV; ILS; FMS; IRS; …) [#]
+EC-5195ee26dd,Technical,Navigation Systems,Navigation Systems,Radio Altimeter [#]
+EC-c831904416,Technical,Navigation Systems,Navigation Systems,TCAS [#]
+EC-468e85daba,Technical,Navigation Systems,Navigation Systems,Transponder [#]
+EC-30a74eaa2e,Technical,Navigation Systems,Navigation Systems,Weather Radar [#]
+EC-936726b48f,Technical,Oxygen Equipment,Oxygen Equipment,Oxygen - Crew (Mask; Leak; Qty; ...) #
+EC-3b0a416ada,Technical,Oxygen Equipment,Oxygen Equipment,Oxygen - Passenger (Mask; Leak; Qty; ...) [#]
+EC-66c038e6c3,Technical,Oxygen Equipment,Oxygen Equipment,Oxygen - Portable [#]
+EC-1d0b65e1ef,Technical,Pneumatics,Pneumatics,Pneumatic - Distribution (Press. Valve; Leak; Overheat; …) #
+EC-0c154ea1df,Technical,Pneumatics,Pneumatics,Pneumatic - Indicating [#]
+EC-31ecac0c33,Technical,Safety and Emergency Equipment,Safety and Emergency Equipment,Safety and Emergency Equipment (Used; Missing; Unservicable; …) #
+EC-75581d1be4,Technical,Sensor Failure,Sensor Failure,Sensor/ Probe (Static; Pitot; AOA; ...) #
+EC-cefd8612f3,Technical,Structures,Structures,Airframe Vibration and Noise [#]
+EC-b7f9173ecc,Technical,Structures,Structures,Structure - Engine (Cowl; Nacelle; Pylon; Panels; ...) [#]
+EC-607ddc2503,Technical,Structures,Structures,Structure - Fuselage (Radome; Doors; Wing; Tail; ...) [#]
+EC-aea19ff84c,Technical,Structures,Structures,Structure - Interior Cabin (Floor Panels; Galley; …) [#]
+EC-0d0a6a31d2,Technical,Water and Waste,Water and Waste,Toilet System (Leak; Spillage; …) [#]
+EC-ee1614d5c4,Technical,Water and Waste,Water and Waste,Water System (Contaminated; Leak; Indicating; …) [#]
+EC-1cf2d784bd,Technical,Windows,Windows,Window - Cabin Damage [#]
+EC-95be14060a,Technical,Windows,Windows,Window - Cockpit Damage (Sliding; Fixed Lateral; ...) [#]
+EC-c6aa7ac0fb,Technical,Windows,Windows,Windshield - Cockpit Cracking (Delamination; Overheat; ...) [#]
+EC-9d12ce96ad,Training,Training,Ground Training,Ground Training
+EC-7592587fae,Training,Training,Line Training,LIFUS
+EC-f8d685fcaa,Training,Training,Line Training,Recurrent Training Line
+EC-3928dba3f9,Training,Training,Simulator Training,Conversion Training
+EC-3f20c005fb,Training,Training,Simulator Training,Recurrent Training SIM
+EC-a50d8e7f53,Training,Training,Training Documentation,Training Documentation
+EC-a5e773a4e8,Miscellaneous,Miscellaneous,Miscellaneous,Miscellaneous
+EC-2f76c2c70d,Fallback,Fallback,Fallback,Report to reclassify
+EC-540aedc46b,Dispatch FRA / MUC,FRA - Mission Support,Confidential Dispatch - FRA / MUC,Confidential Dispatch - FRA / MUC
+EC-b2166166e5,Dispatch FRA / MUC,FRA - Mission Support,Non-Confidential Dispatch - FRA / MUC,Non-Confidential Dispatch - FRA / MUC
+EC-ab40bd06d2,Dispatch FRA / MUC,Dispatch General,Confidential Dispatch - FRA / MUC,Confidential Dispatch - FRA / MUC
+EC-837536a0a0,Dispatch FRA / MUC,Dispatch General,Non-Confidential Dispatch - FRA / MUC,Non-Confidential Dispatch - FRA / MUC
+EC-7ce314c156,Dispatch FRA / MUC,FRA - Dispatch,Confidential Dispatch - FRA / MUC,Confidential Dispatch - FRA / MUC
+EC-fe3331b31f,Dispatch FRA / MUC,FRA - Dispatch,Non-Confidential Dispatch - FRA / MUC,Non-Confidential Dispatch - FRA / MUC
+EC-4ab2f10acd,Dispatch FRA / MUC,MUC - Nav Office,Confidential Dispatch - FRA / MUC,Confidential Dispatch - FRA / MUC
+EC-899e078d3c,Dispatch FRA / MUC,MUC - Nav Office,Non-Confidential Dispatch - FRA / MUC,Non-Confidential Dispatch - FRA / MUC
+EC-b88408148f,Dispatch FRA / MUC,MUC - Dispatch,Confidential Dispatch - FRA / MUC,Confidential Dispatch - FRA / MUC
+EC-256b417a92,Dispatch FRA / MUC,MUC - Dispatch,Non-Confidential Dispatch - FRA / MUC,Non-Confidential Dispatch - FRA / MUC
+EC-7d17cefeab,Current Topics / Feedback,Feedback PCA Useage Frankfurt,Feedback PCA Useage Frankfurt,Feedback PCA Useage Frankfurt
+EC-47f4ccfabb,Network Control FRA / MUC,FRA - Network Control,Confidential Network Control - FRA,Confidential Network Control - FRA
+EC-86704a80e6,Network Control FRA / MUC,FRA - Network Control,Non-Confidential Network Control - FRA,Non-Confidential Network Control - FRA
+EC-ccbdc4a70b,Network Control FRA / MUC,MUC - Network Control,Confidential Network Control - MUC,Confidential Network Control - MUC
+EC-47783ec4bd,Network Control FRA / MUC,MUC - Network Control,Non-Confidential Network Control - MUC,Non-Confidential Network Control - MUC
+EC-52cca32820,Crew Control FRA / MUC,FRA - Crew Control,Confidential Crew Control - FRA,Confidential Crew Control - FRA
+EC-bb892e4756,Crew Control FRA / MUC,FRA - Crew Control,Non-Confidential Crew Control - FRA,Non-Confidential Crew Control - FRA
+EC-b84f3145ca,Crew Control FRA / MUC,MUC - Crew Control,Confidential Crew Control - MUC,Confidential Crew Control - MUC
+EC-80a905b248,Crew Control FRA / MUC,MUC - Crew Control,Non-Confidential Crew Control - MUC,Non-Confidential Crew Control - MUC
