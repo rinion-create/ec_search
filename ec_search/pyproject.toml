@@ -7,7 +7,11 @@ name = "ec-search"
 version = "1.0.0"
 description = "Event classification keyword generation and search for SM365 / iQSMS taxonomies"
 requires-python = ">=3.11"
-dependencies = ["openpyxl>=3.1", "rapidfuzz>=3.0"]
+dependencies = [
+    "rapidfuzz",
+    "pandas",
+    "openpyxl",
+]
 
 [project.optional-dependencies]
 dev = ["pytest>=8"]
@@ -23,8 +27,4 @@ where = ["src"]
 testpaths = ["tests"]
 pythonpath = ["src"]
 
-dependencies = [
-    "rapidfuzz",
-    "pandas",
-    "openpyxl",
-]
+
