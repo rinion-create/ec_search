@@ -1,2 +1,2 @@
--e .
+-e ./ec_search
 streamlit>=1.50
