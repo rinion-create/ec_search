@@ -1,0 +1,14 @@
+{
+ "languages": [
+  "EN",
+  "DE"
+ ],
+ "invalid_values": {
+  "0": [
+   "Crew Control FRA / MUC",
+   "Current Topics / Feedback",
+   "Network Control FRA / MUC",
+   "Non-Cockpit-Reports"
+  ]
+ }
+}

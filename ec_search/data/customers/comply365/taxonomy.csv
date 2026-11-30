@@ -1,0 +1,2018 @@
+node_key,Kind of Report,Area of Occurrence,Type of Occurrence,Event Classification
+EC-22113ad3f0,Air Safety Report,Flight Safety,Air Traffic Management,ATC Congestion
+EC-4a56798803,Air Safety Report,Flight Safety,Air Traffic Management,ATC Service Standard
+EC-99ee6eb8a7,Air Safety Report,Flight Safety,Air Traffic Management,ATC Speed Control
+EC-35239f32bc,Air Safety Report,Flight Safety,Air Traffic Management,ATC Standard of English
+EC-ccb70a05e4,Air Safety Report,Flight Safety,Air Traffic Management,ATC Under Training
+EC-aa709bfcb7,Air Safety Report,Flight Safety,Air Traffic Management,ATC Use of Non-English Communication
+EC-75e962ab67,Air Safety Report,Flight Safety,Air Traffic Management,ATM - Other
+EC-0a58c41f73,Air Safety Report,Flight Safety,Air Traffic Management,Barometric Information Error
+EC-ea19c801db,Air Safety Report,Flight Safety,Air Traffic Management,Callsign Confusion
+EC-11068f5fa1,Air Safety Report,Flight Safety,Air Traffic Management,Clearance Confusion
+EC-dabfa3921b,Air Safety Report,Flight Safety,Air Traffic Management,Communication with ATC Lost
+EC-25e85c2b52,Air Safety Report,Flight Safety,Air Traffic Management,Emergency Declaration
+EC-d0b28a71ce,Air Safety Report,Flight Safety,Air Traffic Management,Excessive Hold Delays
+EC-38b0ba8375,Air Safety Report,Flight Safety,Air Traffic Management,Inadequate Separation
+EC-9d47fa8c5e,Air Safety Report,Flight Safety,Air Traffic Management,Landing Clearance Not Received
+EC-863ecf6499,Air Safety Report,Flight Safety,Air Traffic Management,Landing Clearance with Runway in Use
+EC-9503d5354c,Air Safety Report,Flight Safety,Air Traffic Management,Late Clearance Received
+EC-fabf494201,Air Safety Report,Flight Safety,Air Traffic Management,Loss of Communications
+EC-48a30b19d0,Air Safety Report,Flight Safety,Air Traffic Management,Met Info/Briefing
+EC-0a096e0b26,Air Safety Report,Flight Safety,Air Traffic Management,Military Influence
+EC-ec84da467f,Air Safety Report,Flight Safety,Air Traffic Management,Take-off Clearance Canceled
+EC-b47a4043ed,Air Safety Report,Flight Safety,Air Traffic Management,Take-off Clearance with Runway in Use
+EC-59d4d088a3,Air Safety Report,Flight Safety,Airport Management,Airport Closed
+EC-751ba1a9c0,Air Safety Report,Flight Safety,Airport Management,Airport Congestion
+EC-0ee0906352,Air Safety Report,Flight Safety,Airport Management,Airport Fire Service
+EC-c72467fa71,Air Safety Report,Flight Safety,Airport Management,Airport Management - Other
+EC-5bd61aa114,Air Safety Report,Flight Safety,Airport Management,Approach/Landing Aids
+EC-64c1418830,Air Safety Report,Flight Safety,Airport Management,Bird/Animal Control (Excluding Bird/Animal Strike)
+EC-fc7d8a464c,Air Safety Report,Flight Safety,Airport Management,FOD (Runway/Taxiway)
+EC-87f64082b9,Air Safety Report,Flight Safety,Airport Management,Incorrect Runway/Taxiway
+EC-e674af85b8,Air Safety Report,Flight Safety,Airport Management,Parking Guidance Control
+EC-cc41999cd9,Air Safety Report,Flight Safety,Airport Management,Ramp - Contamination
+EC-86a371fdd6,Air Safety Report,Flight Safety,Airport Management,Ramp - Lighting
+EC-3145840219,Air Safety Report,Flight Safety,Airport Management,Ramp - Markings
+EC-2cf8dc0d32,Air Safety Report,Flight Safety,Airport Management,Ramp - Surface Conditions
+EC-b885489ae1,Air Safety Report,Flight Safety,Airport Management,Runway - Contamination
+EC-b88eaaf75b,Air Safety Report,Flight Safety,Airport Management,Runway - Lighting
+EC-2efedf086f,Air Safety Report,Flight Safety,Airport Management,Runway - Surface Conditions
+EC-b54131999f,Air Safety Report,Flight Safety,Airport Management,Runway Excursion
+EC-543e2e4efa,Air Safety Report,Flight Safety,Airport Management,Runway Incursion
+EC-ef196eeca6,Air Safety Report,Flight Safety,Airport Management,Taxiway - Contamination
+EC-667dbf88a5,Air Safety Report,Flight Safety,Airport Management,Taxiway - Lighting
+EC-afaa84f5c7,Air Safety Report,Flight Safety,Airport Management,Taxiway - Markings
+EC-1419564c10,Air Safety Report,Flight Safety,Airport Management,Taxiway - Surface Conditions
+EC-a73b24d3bd,Air Safety Report,Flight Safety,Airport Management,Taxiway Excursion
+EC-690458e22a,Air Safety Report,Flight Safety,Airport Management,Taxiway Incursion
+EC-32b350284c,Air Safety Report,Flight Safety,Airport Management,Taxiway Incursion by Ground Vehicle
+EC-8d080303c0,Air Safety Report,Flight Safety,Configuration Warnings,Configuration - False/Nuisance Warning
+EC-bef569c5ec,Air Safety Report,Flight Safety,Configuration Warnings,Configuration - Flaps
+EC-aa1b30a632,Air Safety Report,Flight Safety,Configuration Warnings,Configuration - Gear
+EC-595987462e,Air Safety Report,Flight Safety,Configuration Warnings,Configuration - Not Specific
+EC-9351f6d455,Air Safety Report,Flight Safety,Configuration Warnings,Configuration - Other
+EC-fe4f6ac83a,Air Safety Report,Flight Safety,Configuration Warnings,Configuration - Speedbrake
+EC-d9330368bf,Air Safety Report,Flight Safety,Configuration Warnings,Configuration - Take-off
+EC-a12e26466a,Air Safety Report,Flight Safety,Configuration Warnings,Configuration - Trim
+EC-3ead96a074,Air Safety Report,Flight Safety,Documentation/Data,Aerodrome Charts
+EC-66396cc142,Air Safety Report,Flight Safety,Documentation/Data,Aeronautical Information Service (AIS)
+EC-f723dc0ef2,Air Safety Report,Flight Safety,Documentation/Data,Aircraft Library
+EC-e907f44835,Air Safety Report,Flight Safety,Documentation/Data,Aircraft Technical Log
+EC-796b850a3c,Air Safety Report,Flight Safety,Documentation/Data,Checklist
+EC-ff4771c84a,Air Safety Report,Flight Safety,Documentation/Data,Documentation/Data - Other
+EC-ce67660022,Air Safety Report,Flight Safety,Documentation/Data,Electronic Flight Bag (EFB)
+EC-85ea2bfc14,Air Safety Report,Flight Safety,Documentation/Data,Flight Plan
+EC-15c2b6142e,Air Safety Report,Flight Safety,Documentation/Data,FMS/RNAV Data
+EC-aaf81aa24e,Air Safety Report,Flight Safety,Documentation/Data,Fuel Plan
+EC-d37b0296a7,Air Safety Report,Flight Safety,Documentation/Data,Incorrect Performance Data
+EC-e4f8ce26cf,Air Safety Report,Flight Safety,Documentation/Data,MEL/CDL
+EC-c353d12d2f,Air Safety Report,Flight Safety,Documentation/Data,Meteorological Data
+EC-3d8964ee77,Air Safety Report,Flight Safety,Documentation/Data,Navigation Charts
+EC-0e640884a3,Air Safety Report,Flight Safety,Documentation/Data,NOTAM
+EC-0111660b0d,Air Safety Report,Flight Safety,Documentation/Data,Operations Manual
+EC-a47e5f8c11,Air Safety Report,Flight Safety,Documentation/Data,Quick Reference Handbook (QRH)
+EC-6974668ad8,Air Safety Report,Flight Safety,EGPWS/GPWS,Don't Sink
+EC-10d77663d7,Air Safety Report,Flight Safety,EGPWS/GPWS,False Warning
+EC-25625e17b3,Air Safety Report,Flight Safety,EGPWS/GPWS,Gear/Flap
+EC-44f45df9a2,Air Safety Report,Flight Safety,EGPWS/GPWS,Glideslope
+EC-9ff3727d78,Air Safety Report,Flight Safety,EGPWS/GPWS,Nuisance Warning
+EC-087e40b40d,Air Safety Report,Flight Safety,EGPWS/GPWS,Pull Up
+EC-b20dce8209,Air Safety Report,Flight Safety,EGPWS/GPWS,Sink Rate
+EC-5f9438df2c,Air Safety Report,Flight Safety,EGPWS/GPWS,System Limitation
+EC-5568e6e7ba,Air Safety Report,Flight Safety,EGPWS/GPWS,Terrain Closure
+EC-cb258e479f,Air Safety Report,Flight Safety,Environmental - Other External,Drone Encounter
+EC-cc074629a2,Air Safety Report,Flight Safety,Environmental - Other External,Laser Attack
+EC-766c8b6ea6,Air Safety Report,Flight Safety,Environmental - Other External,Suspected GPS/GNSS Jamming
+EC-9d9c9aa2a2,Air Safety Report,Flight Safety,Environmental - Other External,Volcanic Ash Encounter
+EC-03720cf755,Air Safety Report,Flight Safety,Environmental - Other External,Wake Turbulence
+EC-34242618ec,Air Safety Report,Flight Safety,Environmental - Weather,Crosswind
+EC-7e9accc117,Air Safety Report,Flight Safety,Environmental - Weather,Hail
+EC-8b225299ad,Air Safety Report,Flight Safety,Environmental - Weather,Icing
+EC-b99033181a,Air Safety Report,Flight Safety,Environmental - Weather,Insufficient Visual Reference
+EC-95a3563c4a,Air Safety Report,Flight Safety,Environmental - Weather,Lightning Strike
+EC-3b58ae7b81,Air Safety Report,Flight Safety,Environmental - Weather,Microburst
+EC-b3b455c8de,Air Safety Report,Flight Safety,Environmental - Weather,Mist/Fog
+EC-dec8df6a9a,Air Safety Report,Flight Safety,Environmental - Weather,Sandstorm
+EC-9c4a4a83a0,Air Safety Report,Flight Safety,Environmental - Weather,Severe Icing
+EC-7fa4d729ef,Air Safety Report,Flight Safety,Environmental - Weather,Severe Weather
+EC-e79d168135,Air Safety Report,Flight Safety,Environmental - Weather,Tailwind
+EC-c4a486a0c3,Air Safety Report,Flight Safety,Environmental - Weather,Thunderstorm
+EC-65d1c606b3,Air Safety Report,Flight Safety,Environmental - Weather,Turbulence
+EC-7a066674f6,Air Safety Report,Flight Safety,Environmental - Weather,Weather - Other
+EC-85722bbd9d,Air Safety Report,Flight Safety,Environmental - Weather,Windshear
+EC-45a9ff07bc,Air Safety Report,Flight Safety,Environmental - Wildlife/Bird Strike,Birdstrike - Damage
+EC-77eca1e8b1,Air Safety Report,Flight Safety,Environmental - Wildlife/Bird Strike,Birdstrike - No Damage
+EC-53a986a0a8,Air Safety Report,Flight Safety,Environmental - Wildlife/Bird Strike,Wildlife Strike - Other
+EC-42891cee4d,Air Safety Report,Flight Safety,Fatigue Report,Flight Crew Fatigue
+EC-ca5e876a99,Air Safety Report,Flight Safety,Fatigue Report,Flight Crew Fatigue - MOR
+EC-0664f21e68,Air Safety Report,Flight Safety,Fire/Smoke/Smell/Fumes,Chemical/Electrical Smells
+EC-ace3ad6f83,Air Safety Report,Flight Safety,Fire/Smoke/Smell/Fumes,Fire/Sparks
+EC-b25c158e4d,Air Safety Report,Flight Safety,Fire/Smoke/Smell/Fumes,Oil Smell in Cockpit
+EC-bb7d3b4e4d,Air Safety Report,Flight Safety,Fire/Smoke/Smell/Fumes,Smoke/Fumes
+EC-e78cdeef2b,Air Safety Report,Flight Safety,Flight Management,Aircraft Collision with Other Aircraft
+EC-16ffde7ed5,Air Safety Report,Flight Safety,Flight Management,Aircraft Collision with Vehicle/Equipment
+EC-1895e1a2f2,Air Safety Report,Flight Safety,Flight Management,Aircraft Limit Exceedance
+EC-a228152316,Air Safety Report,Flight Safety,Flight Management,Aircraft Upset
+EC-f96d8bf2fd,Air Safety Report,Flight Safety,Flight Management,Airprox/Near Miss
+EC-29631d676a,Air Safety Report,Flight Safety,Flight Management,Altitude Deviation
+EC-14434e74f5,Air Safety Report,Flight Safety,Flight Management,ATC Clearance Not Followed
+EC-7724c2884d,Air Safety Report,Flight Safety,Flight Management,ATC Violation Filed
+EC-a4b21104ca,Air Safety Report,Flight Safety,Flight Management,Checklist/SOP Use
+EC-b108150304,Air Safety Report,Flight Safety,Flight Management,CRM Issues
+EC-e01ce3e6b0,Air Safety Report,Flight Safety,Flight Management,Deep/Long Landing
+EC-4addb5aa24,Air Safety Report,Flight Safety,Flight Management,Discontinued/Missed Approach
+EC-c5323494e4,Air Safety Report,Flight Safety,Flight Management,Flight Crew Auto Handling
+EC-40c2f90d88,Air Safety Report,Flight Safety,Flight Management,Flight Crew Manual Handling
+EC-ec89e260e8,Air Safety Report,Flight Safety,Flight Management,Flight Crew Mis-Selection
+EC-d8ea06655f,Air Safety Report,Flight Safety,Flight Management,Flight Deck Procedures
+EC-929bedfd6f,Air Safety Report,Flight Safety,Flight Management,Flight Management - Other
+EC-d713c097eb,Air Safety Report,Flight Safety,Flight Management,Fuel Jettison
+EC-f6a6b65d15,Air Safety Report,Flight Safety,Flight Management,Fuel Management/Imbalance
+EC-2ecf03e631,Air Safety Report,Flight Safety,Flight Management,Go Around
+EC-4d8576f2fd,Air Safety Report,Flight Safety,Flight Management,Ground Proximity
+EC-0d6ceb4a11,Air Safety Report,Flight Safety,Flight Management,Hard/Heavy Landing
+EC-f5123e6e8f,Air Safety Report,Flight Safety,Flight Management,High Bank Angle
+EC-3d9ce86216,Air Safety Report,Flight Safety,Flight Management,Jet Blast - Encountered
+EC-403cdcaeee,Air Safety Report,Flight Safety,Flight Management,Jet Blast - Generated
+EC-d390fd9e82,Air Safety Report,Flight Safety,Flight Management,Landing at Unplanned Destination
+EC-090f8ed720,Air Safety Report,Flight Safety,Flight Management,MMO/VMO/VFE Exceeded
+EC-ccb4d2000c,Air Safety Report,Flight Safety,Flight Management,Overweight Landing
+EC-150dc4abd9,Air Safety Report,Flight Safety,Flight Management,Rejected Take-off
+EC-03d7f61ae1,Air Safety Report,Flight Safety,Flight Management,Return to Stand - Other
+EC-3f268c3a52,Air Safety Report,Flight Safety,Flight Management,ROW/ROPS
+EC-7bc7643b88,Air Safety Report,Flight Safety,Flight Management,Short Landing
+EC-d0205fbe8d,Air Safety Report,Flight Safety,Flight Management,Skid/Aquaplane
+EC-e9927ab78b,Air Safety Report,Flight Safety,Flight Management,Tailstrike/Tailscrape
+EC-fd8a49ec27,Air Safety Report,Flight Safety,Flight Management,Unstable Approach
+EC-9f801add9c,Air Safety Report,Flight Safety,Flight Management,Windshear Warning
+EC-49f87e49c5,Air Safety Report,Flight Safety,Medical Event,Cabin Crew Incapacitation
+EC-e28377445c,Air Safety Report,Flight Safety,Medical Event,Crew Member Injury
+EC-51f24bd699,Air Safety Report,Flight Safety,Medical Event,Flight Crew Incapacitation
+EC-8d9c8d63db,Air Safety Report,Flight Safety,Medical Event,Medical Event - Other
+EC-451d8005db,Air Safety Report,Flight Safety,Medical Event,Passenger Injury/Sickness
+EC-348e1a4516,Air Safety Report,Flight Safety,TCAS,TCAS - False Warning
+EC-79dc1335a6,Air Safety Report,Flight Safety,TCAS,TCAS - RA
+EC-cec07291af,Air Safety Report,Flight Safety,TCAS,TCAS - TA
+EC-751463ce42,Air Safety Report,Flight Safety,Training,Training
+EC-3046534476,Air Safety Report,Ground Safety,Access to Aircraft,Access to Aircraft - Other
+EC-d9988cc9fd,Air Safety Report,Ground Safety,Access to Aircraft,Aircraft Steps
+EC-40e37c7332,Air Safety Report,Ground Safety,Aircraft Ground Damage,Aircraft Damage - Found
+EC-2a5c052ed1,Air Safety Report,Ground Safety,Aircraft Ground Damage,Aircraft Damaged by Vehicle/Equipment
+EC-35cdbf2c84,Air Safety Report,Ground Safety,Aircraft Handling,Air Conditioning
+EC-601873bdc8,Air Safety Report,Ground Safety,Aircraft Handling,Air Start
+EC-c70fbe7d6a,Air Safety Report,Ground Safety,Aircraft Handling,Aircraft Door Operation
+EC-855cf88d5b,Air Safety Report,Ground Safety,Aircraft Handling,Aircraft Handling - Other
+EC-2311c84df0,Air Safety Report,Ground Safety,Aircraft Handling,Ballast
+EC-2de91d3fb6,Air Safety Report,Ground Safety,Aircraft Handling,Chocking
+EC-0b9e4cfce4,Air Safety Report,Ground Safety,Aircraft Handling,Coning
+EC-a37f4df1d3,Air Safety Report,Ground Safety,Aircraft Handling,Control Loading System (CLS)
+EC-cff4fd7303,Air Safety Report,Ground Safety,Aircraft Handling,Engine Covers
+EC-13876da040,Air Safety Report,Ground Safety,Aircraft Handling,Engine Hazard
+EC-a21ca98d4b,Air Safety Report,Ground Safety,Aircraft Handling,FBO - Ground Equipment Unsecure
+EC-64e11add0e,Air Safety Report,Ground Safety,Aircraft Handling,FBO - Ground Equipment/Vehicle Collision with Aircraft
+EC-099e60c0bf,Air Safety Report,Ground Safety,Aircraft Handling,FBO - Ground Equipment/Vehicle Collision with Other (Non-Aircraft)
+EC-69054ddcc9,Air Safety Report,Ground Safety,Aircraft Handling,FBO - Ground Power
+EC-687349266e,Air Safety Report,Ground Safety,Aircraft Handling,FBO - Incorrectly Positioned Ground Equipment
+EC-ef61864862,Air Safety Report,Ground Safety,Aircraft Handling,FBO - Other
+EC-4134ea4a96,Air Safety Report,Ground Safety,Aircraft Handling,FBO Inside Safety Area
+EC-51b145f0fd,Air Safety Report,Ground Safety,Aircraft Handling,FBO Operation (Near the Aircraft)
+EC-10a10a726b,Air Safety Report,Ground Safety,Aircraft Handling,Foreign Object Debris (FOD)
+EC-9d3f9a5941,Air Safety Report,Ground Safety,Aircraft Handling,Gear Pins
+EC-7e46871802,Air Safety Report,Ground Safety,Aircraft Handling,GSE - Ground Equipment Unsecure
+EC-d4a031b77d,Air Safety Report,Ground Safety,Aircraft Handling,GSE - Ground Equipment/Vehicle Collision with Aircraft
+EC-219df2da19,Air Safety Report,Ground Safety,Aircraft Handling,GSE - Ground Equipment/Vehicle Collision with Other (Non-Aircraft)
+EC-4b34163ad3,Air Safety Report,Ground Safety,Aircraft Handling,GSE - Ground Power
+EC-df57008254,Air Safety Report,Ground Safety,Aircraft Handling,GSE - Incorrectly Positioned Ground Equipment
+EC-6314e2a8e0,Air Safety Report,Ground Safety,Aircraft Handling,GSE - Inside Safety Area
+EC-0d176d782f,Air Safety Report,Ground Safety,Aircraft Handling,GSE - Operation (Near the Aircraft)
+EC-c161daf593,Air Safety Report,Ground Safety,Aircraft Handling,GSE - Other
+EC-dff8f02128,Air Safety Report,Ground Safety,Aircraft Handling,Hold Locks
+EC-5160deb51b,Air Safety Report,Ground Safety,Aircraft Handling,Incorrect Data
+EC-0bf90002bd,Air Safety Report,Ground Safety,Aircraft Handling,Marshalling/Wingwalkers
+EC-d2ee8b08ee,Air Safety Report,Ground Safety,Aircraft Handling,Pre-Arrival Actions
+EC-d526b02ede,Air Safety Report,Ground Safety,Aircraft Handling,Ramp/Apron Spills
+EC-5037ae9fe0,Air Safety Report,Ground Safety,Aircraft Handling,Staff Approach Aircraft with Anti-Collision Beacon Illuminated
+EC-4b447a0307,Air Safety Report,Ground Safety,Aircraft Handling,Stand Obstruction
+EC-87538835b1,Air Safety Report,Ground Safety,Aircraft Handling,Unserviceable Vehicle
+EC-5dae262929,Air Safety Report,Ground Safety,Aircraft Handling,Vehicle Operating Standards
+EC-fcede7fd0c,Air Safety Report,Ground Safety,Aircraft Loading/Unloading,A/C Lock Broken
+EC-b7cf95b2a4,Air Safety Report,Ground Safety,Aircraft Loading/Unloading,A/C Lock Missing
+EC-0e842100be,Air Safety Report,Ground Safety,Aircraft Loading/Unloading,A/C Lock(s) Broken During Loading
+EC-60e43624d7,Air Safety Report,Ground Safety,Aircraft Loading/Unloading,Aircraft Loading/Unloading - Other
+EC-987e9edb37,Air Safety Report,Ground Safety,Aircraft Loading/Unloading,Ballast
+EC-c72e7c46d6,Air Safety Report,Ground Safety,Aircraft Loading/Unloading,Cargo Damage (Non DGO)
+EC-10322aa6a7,Air Safety Report,Ground Safety,Aircraft Loading/Unloading,Cargo Locks Not Secure - Main Locks
+EC-4e64df9289,Air Safety Report,Ground Safety,Aircraft Loading/Unloading,Cargo Locks Not Secure - Side Locks
+EC-f65871f125,Air Safety Report,Ground Safety,Aircraft Loading/Unloading,Cargo Nets Not Secure
+EC-bd4f0ee1f1,Air Safety Report,Ground Safety,Aircraft Loading/Unloading,Load Error - Loading Not in Accordance with Load Sequence
+EC-d5c0c9a33e,Air Safety Report,Ground Safety,Aircraft Loading/Unloading,Load Error - Lower Cargo Deck - Load in Wrong Position
+EC-2637cec5ec,Air Safety Report,Ground Safety,Aircraft Loading/Unloading,Load Error - Lower Cargo Deck - Other
+EC-4a9eb5d499,Air Safety Report,Ground Safety,Aircraft Loading/Unloading,Load Error - Lower Cargo Deck - Weight Difference
+EC-6fb6ad330e,Air Safety Report,Ground Safety,Aircraft Loading/Unloading,Load Error - Main Cargo Deck - Load in Wrong Position
+EC-87eab3a192,Air Safety Report,Ground Safety,Aircraft Loading/Unloading,Load Error - Main Cargo Deck - Other
+EC-691c3f6fac,Air Safety Report,Ground Safety,Aircraft Loading/Unloading,Load Error - Main Cargo Deck - Weight Difference
+EC-5d9aa93375,Air Safety Report,Ground Safety,Aircraft Loading/Unloading,Load Found from Previous Sector
+EC-ab8e3e8a07,Air Safety Report,Ground Safety,Aircraft Loading/Unloading,Loading Errors
+EC-9ec0bd3c9a,Air Safety Report,Ground Safety,Aircraft Loading/Unloading,Loading Irregularity
+EC-f154ed3ca9,Air Safety Report,Ground Safety,Aircraft Loading/Unloading,Loading Paperwork - Loadplan/Loadsheet
+EC-4075e1262c,Air Safety Report,Ground Safety,Aircraft Loading/Unloading,Loading Paperwork - Locks Up Certificate
+EC-d63fd70d81,Air Safety Report,Ground Safety,Aircraft Loading/Unloading,Loading Paperwork - Other
+EC-0c552a1c29,Air Safety Report,Ground Safety,Aircraft Loading/Unloading,SOP Not Followed (Not Load Error)
+EC-cf6cf005ba,Air Safety Report,Ground Safety,Aircraft Loading/Unloading,ULD - Build Up
+EC-8042184c62,Air Safety Report,Ground Safety,Aircraft Loading/Unloading,ULD - Damage
+EC-7a9be7507d,Air Safety Report,Ground Safety,Aircraft Loading/Unloading,ULD - Loading/Offloading
+EC-b925cf01e8,Air Safety Report,Ground Safety,Aircraft Loading/Unloading,ULD - Missing Stud
+EC-923fb522d4,Air Safety Report,Ground Safety,Aircraft Loading/Unloading,ULD - Net Unsecured
+EC-37c9dcaf6f,Air Safety Report,Ground Safety,Aircraft Loading/Unloading,ULD - Other
+EC-fb043dde32,Air Safety Report,Ground Safety,Aircraft Loading/Unloading,ULD - Ramp/ULD Issues
+EC-d4bb522ef4,Air Safety Report,Ground Safety,Aircraft Loading/Unloading,Uncommanded Movement
+EC-db2421dfa8,Air Safety Report,Ground Safety,Aircraft Loading/Unloading,Uncontained Shipment Spills
+EC-22ff910323,Air Safety Report,Ground Safety,Aircraft Pushback/Towing,Aircraft Pushback/Towing - Other
+EC-98995a0d6e,Air Safety Report,Ground Safety,Aircraft Pushback/Towing,Communication Failure
+EC-fac19799ea,Air Safety Report,Ground Safety,Aircraft Pushback/Towing,Engine Start Up Procedures
+EC-2e2877c670,Air Safety Report,Ground Safety,Aircraft Pushback/Towing,Pushback Procedural Error
+EC-4f50061e19,Air Safety Report,Ground Safety,Aircraft Pushback/Towing,Steering/Ground Lock Pin
+EC-0937a84650,Air Safety Report,Ground Safety,Aircraft Pushback/Towing,Struck by Pushed/Towed Aircraft
+EC-ef2ce310b6,Air Safety Report,Ground Safety,Aircraft Pushback/Towing,Towbar Shear Pin Failed
+EC-962d74cb4c,Air Safety Report,Ground Safety,Aircraft Pushback/Towing,Undercarriage Pin Found Installed
+EC-f2eed94b3f,Air Safety Report,Ground Safety,Aircraft Pushback/Towing,Wing Struck Object While on Tow
+EC-ca21948bd0,Air Safety Report,Ground Safety,Aircraft Servicing,Aircraft Anti-Icing/De-Icing
+EC-64f9b762cf,Air Safety Report,Ground Safety,Aircraft Servicing,Aircraft Cleaning/Disinfection
+EC-fa2870591a,Air Safety Report,Ground Safety,Aircraft Servicing,Aircraft Servicing - Other
+EC-83a10e8b80,Air Safety Report,Ground Safety,Aircraft Servicing,Electronic - Defective Vehicle/Equipment
+EC-b1470ef92d,Air Safety Report,Ground Safety,Aircraft Servicing,Electronic - Other
+EC-a698982dd7,Air Safety Report,Ground Safety,Aircraft Servicing,Electronic - Procedural Error
+EC-d85ce3a07f,Air Safety Report,Ground Safety,Aircraft Servicing,Electronic - Spillage
+EC-325f9641ee,Air Safety Report,Ground Safety,Aircraft Servicing,External Wash
+EC-25573d1313,Air Safety Report,Ground Safety,Aircraft Servicing,Toilet Service
+EC-54c128f9ac,Air Safety Report,Ground Safety,Aircraft Servicing,Water Service
+EC-e67d3acc2a,Air Safety Report,Ground Safety,Airport Management,Airport Management - Other
+EC-1a37079460,Air Safety Report,Ground Safety,Airport Management,Bridge Serviceability
+EC-48d4ce5c27,Air Safety Report,Ground Safety,Airport Management,Bridge/Fixed Ground Power
+EC-615a44728c,Air Safety Report,Ground Safety,Airport Management,Bridge/PCA
+EC-3164797954,Air Safety Report,Ground Safety,Airport Management,Parking Guidance Control
+EC-fb806003ba,Air Safety Report,Ground Safety,Airport Management,Ramp - Contamination
+EC-12ad03f828,Air Safety Report,Ground Safety,Airport Management,Ramp - Markings
+EC-64cbc6c815,Air Safety Report,Ground Safety,Baggage Handling,Baggage Acceptance
+EC-4edc3262a2,Air Safety Report,Ground Safety,Baggage Handling,Baggage Handling - Other
+EC-f8b07e6fbc,Air Safety Report,Ground Safety,Baggage Handling,Baggage Loading/Offloading
+EC-bd43d21a36,Air Safety Report,Ground Safety,Dangerous Goods,Baggage - Misdeclared/Undeclared/Hidden
+EC-ffe2222f53,Air Safety Report,Ground Safety,Dangerous Goods,Cargo - Misdeclared/Undeclared/Hidden
+EC-0e28f79247,Air Safety Report,Ground Safety,Dangerous Goods,Damaged/Leaking Shipment - Damaged Shipment
+EC-a2f76af9dc,Air Safety Report,Ground Safety,Dangerous Goods,Damaged/Leaking Shipment - Leaking Shipment
+EC-e7f4869c6b,Air Safety Report,Ground Safety,Dangerous Goods,Dangerous Goods - Other
+EC-d4dfcf0d38,Air Safety Report,Ground Safety,Dangerous Goods,Ground Handling Failure - Incorrect Documentation
+EC-31abba9649,Air Safety Report,Ground Safety,Dangerous Goods,Ground Handling Failure - Incorrect Label/Marking
+EC-60770c495a,Air Safety Report,Ground Safety,Dangerous Goods,Ground Handling Failure - Incorrect Loading
+EC-d67dacbcc8,Air Safety Report,Ground Safety,Dangerous Goods,Ground Handling Failure - Incorrect Packaging
+EC-294281f18e,Air Safety Report,Ground Safety,Dangerous Goods,Ground Handling Failure - Incorrect Paperwork (Excluding NOTOC) - AWB
+EC-34cc377396,Air Safety Report,Ground Safety,Dangerous Goods,Ground Handling Failure - Incorrect Separation/Segregation
+EC-00d02c81e2,Air Safety Report,Ground Safety,Dangerous Goods,Mail - Misdeclared/Undeclared/Hidden
+EC-fc4ebebcc7,Air Safety Report,Ground Safety,Dangerous Goods,NOTOC Failure - Incorrect Paperwork
+EC-a0ac56c3fd,Air Safety Report,Ground Safety,Dangerous Goods,NOTOC Failure - Other
+EC-77513f409e,Air Safety Report,Ground Safety,Dangerous Goods,Operator Approval
+EC-862d195938,Air Safety Report,Ground Safety,Dangerous Goods,Operator Variations
+EC-0fbe9305cc,Air Safety Report,Ground Safety,Dangerous Goods,Shipment - Damaged
+EC-44fdd89686,Air Safety Report,Ground Safety,Dangerous Goods,Shipment - Leak/Spill
+EC-e4553e9f11,Air Safety Report,Ground Safety,Dangerous Goods,Suspected DGO - Confirmed Not Hidden DGO
+EC-cd8cc81b52,Air Safety Report,Ground Safety,Dangerous Goods,Suspected DGO - Pending Confirmation
+EC-8c54bbf913,Air Safety Report,Ground Safety,Dangerous Goods,Suspected DGO - Unable to Confirm
+EC-45a18e68d8,Air Safety Report,Ground Safety,Flight Crew Transport,Flight Crew Transport
+EC-73ef937dda,Air Safety Report,Ground Safety,Ground Handling Service Standard,Aircraft Anti-Icing/De-Icing
+EC-96c2423151,Air Safety Report,Ground Safety,Ground Handling Service Standard,Aircraft Chocking
+EC-d15b5a8c72,Air Safety Report,Ground Safety,Ground Handling Service Standard,Aircraft Cleaning/Disinfection
+EC-7faa1cef74,Air Safety Report,Ground Safety,Ground Handling Service Standard,Boarding Bridge and Stairs
+EC-06095cf3f3,Air Safety Report,Ground Safety,Ground Handling Service Standard,Catering
+EC-fb2e994a19,Air Safety Report,Ground Safety,Ground Handling Service Standard,Ground Handling Service Standard - Other
+EC-85a7a32390,Air Safety Report,Ground Safety,Ground Handling Service Standard,Marshalling/Wingwalkers
+EC-26d7153d12,Air Safety Report,Ground Safety,Ground Handling Service Standard,Person(s) Without High Visibility Vest
+EC-94e0fbe56f,Air Safety Report,Ground Safety,Ground Handling Service Standard,PRM Assistance
+EC-b190855cb1,Air Safety Report,Ground Safety,Ground Handling Service Standard,Ramp Handling
+EC-6791518a21,Air Safety Report,Ground Safety,Ground Handling Service Standard,Toilet and Water Servicing
+EC-235010dcd4,Air Safety Report,Ground Safety,Load Control,Communications with Load Control
+EC-f2dcbc5ed5,Air Safety Report,Ground Safety,Load Control,Load Control - Other
+EC-b90f06b4e9,Air Safety Report,Ground Safety,Load Control,Planning of Loadsheet and LIR
+EC-0566cca3dd,Air Safety Report,Ground Safety,Load Control,Production of Loadsheet and LIR
+EC-c4984557b9,Air Safety Report,Ground Safety,Passenger Handling,Passenger Acceptance
+EC-17acb19425,Air Safety Report,Ground Safety,Passenger Handling,Passenger Boarding/Gate
+EC-97bc4a7c90,Air Safety Report,Ground Safety,Passenger Handling,Passenger Disembarkation
+EC-d608fa1b5c,Air Safety Report,Ground Safety,Passenger Handling,Passenger Guidance - Apron
+EC-1dfe221908,Air Safety Report,Ground Safety,Passenger Handling,Passenger Handling - Other
+EC-b6a4717807,Air Safety Report,Ground Safety,Passenger Handling,Passenger Transportation
+EC-fffb1a68dd,Air Safety Report,Other,Human Factors/Confidential Report,Human Factors
+EC-f3eee32de4,Air Safety Report,Other,Miscellaneous,Miscellaneous
+EC-e40944897b,Air Safety Report,Technical Safety,Air Conditioning & Pressurization,Air Conditioning and Pressurization - Other
+EC-990d47b8f6,Air Safety Report,Technical Safety,Air Conditioning & Pressurization,Air Conditioning Double System Failure
+EC-efa8db55cb,Air Safety Report,Technical Safety,Air Conditioning & Pressurization,Air Conditioning Noise/Vibration
+EC-4b42b87edd,Air Safety Report,Technical Safety,Air Conditioning & Pressurization,Air Conditioning Overheat
+EC-ebb4706391,Air Safety Report,Technical Safety,Air Conditioning & Pressurization,Auto Pressurization
+EC-e76c3d1c4d,Air Safety Report,Technical Safety,Air Conditioning & Pressurization,Cabin Altitude Control
+EC-5e4f57baa8,Air Safety Report,Technical Safety,Air Conditioning & Pressurization,Equipment Cooling
+EC-e9ef1781e9,Air Safety Report,Technical Safety,Air Conditioning & Pressurization,Outflow Valve
+EC-b1cead92f2,Air Safety Report,Technical Safety,Air Conditioning & Pressurization,Pressurization Control Erratic
+EC-4f80d62081,Air Safety Report,Technical Safety,Air Conditioning & Pressurization,Recirculation Fan
+EC-e4dcb578e5,Air Safety Report,Technical Safety,Air Conditioning & Pressurization,Temperature Control
+EC-97b98cc33e,Air Safety Report,Technical Safety,APU,APU - Air Supply Contaminated
+EC-cbd1676e35,Air Safety Report,Technical Safety,APU,APU - Air Supply Pressure Low
+EC-822e1dae64,Air Safety Report,Technical Safety,APU,APU - Failure
+EC-ef88ec9caf,Air Safety Report,Technical Safety,APU,APU - Fire
+EC-607e47538f,Air Safety Report,Technical Safety,APU,APU - Fuel Leak
+EC-5d8486cc10,Air Safety Report,Technical Safety,APU,APU - Oil Leak
+EC-e6aef9fbfc,Air Safety Report,Technical Safety,APU,APU - Operated Outside Limits
+EC-487b02f547,Air Safety Report,Technical Safety,APU,APU - Other
+EC-3b5a17687b,Air Safety Report,Technical Safety,APU,APU - Surge
+EC-3d7e67f9c4,Air Safety Report,Technical Safety,APU,APU - Uncontained Failure
+EC-00c50a91ea,Air Safety Report,Technical Safety,Autoflight,ADC/CADC
+EC-80639a56d1,Air Safety Report,Technical Safety,Autoflight,Autoflight - Other
+EC-e7da766c17,Air Safety Report,Technical Safety,Autoflight,Autoland
+EC-646a1d8ef1,Air Safety Report,Technical Safety,Autoflight,Autopilot (A/P) or Flight Director (F/D) Height Control
+EC-48c6e4d969,Air Safety Report,Technical Safety,Autoflight,Autopilot (A/P) or Flight Director (F/D) ILS Capture
+EC-4a7886c27c,Air Safety Report,Technical Safety,Autoflight,Autopilot (A/P) or Flight Director (F/D) Lateral Control
+EC-068ce221e9,Air Safety Report,Technical Safety,Autoflight,Autopilot (A/P) or Flight Director (F/D) Mode Control Panel
+EC-996a285cf8,Air Safety Report,Technical Safety,Autoflight,Autopilot (A/P) or Flight Director (F/D) Pitch Up/Down
+EC-5966cc1014,Air Safety Report,Technical Safety,Autoflight,Autopilot (A/P) or Flight Director (F/D) Roll Exceedance
+EC-8569439b81,Air Safety Report,Technical Safety,Autoflight,Autostab System
+EC-081b215db8,Air Safety Report,Technical Safety,Autoflight,Autothrottle/Autothrust
+EC-75b4451b90,Air Safety Report,Technical Safety,Autoflight,Dutch Roll
+EC-34964501d2,Air Safety Report,Technical Safety,Autoflight,False Autoland Warnings
+EC-d3175bfe80,Air Safety Report,Technical Safety,Autoflight,False Autopilot Indications
+EC-91d433d9e3,Air Safety Report,Technical Safety,Autoflight,Total Autopilot Failure
+EC-4a41770eb7,Air Safety Report,Technical Safety,Autoflight,Unable to Disengage Autopilot
+EC-e13ff6a335,Air Safety Report,Technical Safety,Autoflight,Uncommanded Autopilot (A/P) Disconnect
+EC-e109d5b54d,Air Safety Report,Technical Safety,Autoflight,Unselected Autoflight Commands
+EC-be399d9407,Air Safety Report,Technical Safety,Communication Systems,Aircraft Communications Addressing and Reporting System (ACARS)
+EC-ce09e4bc9e,Air Safety Report,Technical Safety,Communication Systems,Audio Integrating System
+EC-b305cea043,Air Safety Report,Technical Safety,Communication Systems,Audio Select Panels
+EC-f3c42131dc,Air Safety Report,Technical Safety,Communication Systems,Breakthrough/Crosstalk
+EC-a529312ed1,Air Safety Report,Technical Safety,Communication Systems,Cockpit Voice Recorder
+EC-18296f88fa,Air Safety Report,Technical Safety,Communication Systems,Communication Systems - Other
+EC-4b766d0f96,Air Safety Report,Technical Safety,Communication Systems,Flight Data Recorder
+EC-54252cbb45,Air Safety Report,Technical Safety,Communication Systems,Flight Deck Volume Control
+EC-c4c756a0b1,Air Safety Report,Technical Safety,Communication Systems,Headsets/Microphones
+EC-0624699e5a,Air Safety Report,Technical Safety,Communication Systems,HF System
+EC-8fab98ea9c,Air Safety Report,Technical Safety,Communication Systems,Interphone
+EC-9587e07aea,Air Safety Report,Technical Safety,Communication Systems,Loss of Communications
+EC-16d61dee7a,Air Safety Report,Technical Safety,Communication Systems,Multiple Radio Communications Failure
+EC-88dd8ac0cc,Air Safety Report,Technical Safety,Communication Systems,Radio Interference
+EC-f80764ba25,Air Safety Report,Technical Safety,Communication Systems,Radio PTT Switch
+EC-cd650bf7dd,Air Safety Report,Technical Safety,Communication Systems,SATCOM
+EC-982b569e99,Air Safety Report,Technical Safety,Communication Systems,Selective Calling System (SELCAL)
+EC-111b029c8b,Air Safety Report,Technical Safety,Communication Systems,VHF System
+EC-5307bc0e2f,Air Safety Report,Technical Safety,Defective Component,Auxiliary Power Unit (APU)
+EC-5da5243e5c,Air Safety Report,Technical Safety,Defective Component,Defective Component - Other
+EC-8dff7530ac,Air Safety Report,Technical Safety,Defective Component,Electronic Flight Bag (EFB) Mounting/Charging Device
+EC-cf5d1289b6,Air Safety Report,Technical Safety,Defective Component,Flight Data Acquisition Unit
+EC-4189b00260,Air Safety Report,Technical Safety,Defective Component,Flight Data Recorder
+EC-1bca8db26e,Air Safety Report,Technical Safety,Defective Component,Propulsion
+EC-ed32cdbbdb,Air Safety Report,Technical Safety,Defective Component,Structural
+EC-181f189022,Air Safety Report,Technical Safety,Defective Component,Systems
+EC-5dd4f7eddf,Air Safety Report,Technical Safety,Doors,Door - Crew Access
+EC-e1bc139486,Air Safety Report,Technical Safety,Doors,Door - Flight Deck
+EC-42e26b738f,Air Safety Report,Technical Safety,Doors,Door - Hold
+EC-ad4123ef36,Air Safety Report,Technical Safety,Doors,Door - Seals
+EC-85477ddde2,Air Safety Report,Technical Safety,Doors,Door Handle - Exterior/Interior
+EC-230cf50c79,Air Safety Report,Technical Safety,Doors,Door/Hatch - Emergency Exit
+EC-e7525084d0,Air Safety Report,Technical Safety,Doors,Door/Hatch - False Warning
+EC-6274ac08ec,Air Safety Report,Technical Safety,Doors,Doors - Other
+EC-f875864c10,Air Safety Report,Technical Safety,Doors,Hatches/Ports
+EC-760b1c94eb,Air Safety Report,Technical Safety,Doors,Main Cargo Door
+EC-6e0fb76577,Air Safety Report,Technical Safety,Electrics,Battery
+EC-feac115d32,Air Safety Report,Technical Safety,Electrics,Circuit Breaker Tripped
+EC-c43faa1451,Air Safety Report,Technical Safety,Electrics,CSD/IDG
+EC-4f820c4090,Air Safety Report,Technical Safety,Electrics,Electrical Relay
+EC-74908edfa0,Air Safety Report,Technical Safety,Electrics,Electrics Other
+EC-c92fe28c44,Air Safety Report,Technical Safety,Electrics,Emergency/Standby Electrics
+EC-be020dea10,Air Safety Report,Technical Safety,Electrics,Multiple Electrical Failures
+EC-0dbff920a0,Air Safety Report,Technical Safety,Electrics,Multiple Generator Failure
+EC-0351aa9f6f,Air Safety Report,Technical Safety,Electrics,Single Generator Failure
+EC-a81943128c,Air Safety Report,Technical Safety,Electrics,Total Electrical Failure
+EC-b78c376887,Air Safety Report,Technical Safety,Electrics,Wiring Damage
+EC-351098a77a,Air Safety Report,Technical Safety,Engine,EEC/FADEC
+EC-d50b4c61e6,Air Safety Report,Technical Safety,Engine,EGT Gauge Failure
+EC-c491f162f5,Air Safety Report,Technical Safety,Engine,Engine - Asymmetric Power
+EC-a72eb039ee,Air Safety Report,Technical Safety,Engine,Engine - Cowl/Panels Insecure/Detach
+EC-b142034941,Air Safety Report,Technical Safety,Engine,Engine - Damage
+EC-b092954a20,Air Safety Report,Technical Safety,Engine,Engine - Failed to Shutdown
+EC-c7e4057102,Air Safety Report,Technical Safety,Engine,Engine - Failure
+EC-c5e39862bd,Air Safety Report,Technical Safety,Engine,Engine - Fluctuating Power
+EC-6a5a52f548,Air Safety Report,Technical Safety,Engine,Engine - Fuel Leak
+EC-825a296661,Air Safety Report,Technical Safety,Engine,Engine - High Oil Consumption
+EC-4d910b3707,Air Safety Report,Technical Safety,Engine,Engine - Hot Start
+EC-6e5f7bc24d,Air Safety Report,Technical Safety,Engine,Engine - Indication
+EC-d7b3f090ee,Air Safety Report,Technical Safety,Engine,Engine - Intake Doors/Ramps
+EC-f0768f592a,Air Safety Report,Technical Safety,Engine,Engine - Limit Exceedance
+EC-bcf2972ab6,Air Safety Report,Technical Safety,Engine,Engine - Low Thrust/Power
+EC-0c9b5f510a,Air Safety Report,Technical Safety,Engine,Engine - Oil Contamination
+EC-9d12043432,Air Safety Report,Technical Safety,Engine,Engine - Oil Leak
+EC-e2b73bc698,Air Safety Report,Technical Safety,Engine,Engine - Oil Overfill
+EC-74fa3faaa9,Air Safety Report,Technical Safety,Engine,Engine - Oil Pressure
+EC-0539856b66,Air Safety Report,Technical Safety,Engine,Engine - Oil Quantity
+EC-84cf0aaefb,Air Safety Report,Technical Safety,Engine,Engine - Oil Temperature
+EC-25fe6cc229,Air Safety Report,Technical Safety,Engine,Engine - Other
+EC-1a858b6566,Air Safety Report,Technical Safety,Engine,Engine - Placard Incorrect
+EC-4331a29ea0,Air Safety Report,Technical Safety,Engine,Engine - Start/Ignition
+EC-92a5a9f559,Air Safety Report,Technical Safety,Engine,Engine - Surge/Stall
+EC-a4f6e07336,Air Safety Report,Technical Safety,Engine,Engine - Thrust Reverser Unlock/Unstow
+EC-4eacce6e0d,Air Safety Report,Technical Safety,Engine,Engine - Uncommanded Power Change
+EC-11a88d4670,Air Safety Report,Technical Safety,Engine,Engine - Uncontained Failure
+EC-e7e6a91082,Air Safety Report,Technical Safety,Engine,Engine - Vibration
+EC-a50d55483b,Air Safety Report,Technical Safety,Engine,EPR/Power Shortfall
+EC-26bcc63a4b,Air Safety Report,Technical Safety,Engine,Throttle Stagger
+EC-cb67e9358d,Air Safety Report,Technical Safety,Engine,Thrust Lever/Throttle Jam/Stiff
+EC-0834c19cc0,Air Safety Report,Technical Safety,Fire Protection/Detection,APU - Fire Detection System
+EC-13d6f9b43c,Air Safety Report,Technical Safety,Fire Protection/Detection,APU - Fire False Warning
+EC-7901f86c84,Air Safety Report,Technical Safety,Fire Protection/Detection,APU - Fire Protection System
+EC-c1d7747feb,Air Safety Report,Technical Safety,Fire Protection/Detection,Fire Detection System - Avionics Bay
+EC-a6cad6ad4e,Air Safety Report,Technical Safety,Fire Protection/Detection,Fire Detection System - Engine
+EC-ee39910652,Air Safety Report,Technical Safety,Fire Protection/Detection,Fire Detection System - Hold
+EC-f4220d805a,Air Safety Report,Technical Safety,Fire Protection/Detection,Fire Detection System - Toilet
+EC-22d50e1846,Air Safety Report,Technical Safety,Fire Protection/Detection,Fire Detection System - Wheel Well
+EC-638d3ca587,Air Safety Report,Technical Safety,Fire Protection/Detection,Fire False Warning - Avionics Bay
+EC-0bc51bfc5f,Air Safety Report,Technical Safety,Fire Protection/Detection,Fire False Warning - Engine
+EC-7723451966,Air Safety Report,Technical Safety,Fire Protection/Detection,Fire False Warning - Hold
+EC-bc2e9991fa,Air Safety Report,Technical Safety,Fire Protection/Detection,Fire False Warning - Toilet
+EC-81432dfb81,Air Safety Report,Technical Safety,Fire Protection/Detection,Fire False Warning - Wheel Well
+EC-2a37bf82ad,Air Safety Report,Technical Safety,Fire Protection/Detection,Fire Protection System - Engine
+EC-b5b85a617b,Air Safety Report,Technical Safety,Fire Protection/Detection,Fire Protection System - Hold
+EC-16ada7c204,Air Safety Report,Technical Safety,Fire Protection/Detection,Fire Protection System - Toilet
+EC-76e2f58d99,Air Safety Report,Technical Safety,Fire Protection/Detection,Fire Protection/Detection - Other
+EC-578c2e1e04,Air Safety Report,Technical Safety,Fire Protection/Detection,Overhead False Warning - Engine
+EC-c513434ed0,Air Safety Report,Technical Safety,Flight Controls,Aileron/Aileron Trim
+EC-83e6ca44f7,Air Safety Report,Technical Safety,Flight Controls,Asymmetric/Split Flaps
+EC-0f9eabefd2,Air Safety Report,Technical Safety,Flight Controls,Control Column
+EC-881eb78519,Air Safety Report,Technical Safety,Flight Controls,Elevator/Elevator Trim
+EC-1f01a6c1ff,Air Safety Report,Technical Safety,Flight Controls,Flap - Leading Edge
+EC-79c14443ac,Air Safety Report,Technical Safety,Flight Controls,Flap - Trailing Edge
+EC-a9a9f8999d,Air Safety Report,Technical Safety,Flight Controls,Flight Control Computer
+EC-db1213a239,Air Safety Report,Technical Safety,Flight Controls,Flight Controls - Other
+EC-100186a8c3,Air Safety Report,Technical Safety,Flight Controls,Indicator Gauge
+EC-c6bb0701d4,Air Safety Report,Technical Safety,Flight Controls,Rudder Pedal
+EC-f756a44dee,Air Safety Report,Technical Safety,Flight Controls,Rudder/Rudder Trim
+EC-38952b4bbe,Air Safety Report,Technical Safety,Flight Controls,Spoiler/Speed Brake
+EC-a9455d6a32,Air Safety Report,Technical Safety,Flight Controls,Stabilizer Trim
+EC-b8fb74f753,Air Safety Report,Technical Safety,Flight Controls,Stick Shaker
+EC-9a0afd3208,Air Safety Report,Technical Safety,Flight Controls,Yaw Damper
+EC-fa451bbb70,Air Safety Report,Technical Safety,Fuel,Fuel - Other
+EC-eb90a82581,Air Safety Report,Technical Safety,Fuel,Fuel Contamination
+EC-10e09d4fda,Air Safety Report,Technical Safety,Fuel,Fuel Crossfeed Valve
+EC-5db9fd0320,Air Safety Report,Technical Safety,Fuel,Fuel Filter
+EC-0589c7cf65,Air Safety Report,Technical Safety,Fuel,Fuel Imbalance/Distribution
+EC-ea20408207,Air Safety Report,Technical Safety,Fuel,Fuel Leak
+EC-d7bd7279d4,Air Safety Report,Technical Safety,Fuel,Fuel Pressure
+EC-2981d0264c,Air Safety Report,Technical Safety,Fuel,Fuel Pump
+EC-ce5534d672,Air Safety Report,Technical Safety,Fuel,Fuel Quantity Indication
+EC-2f7300285a,Air Safety Report,Technical Safety,Fuel,Fuel Temperature
+EC-30885fb5cb,Air Safety Report,Technical Safety,Fuel,Fuel Valve
+EC-f04d364992,Air Safety Report,Technical Safety,Hydraulics,Hydraulic - Total System Loss
+EC-9fa8620f66,Air Safety Report,Technical Safety,Hydraulics,Hydraulic Electric Pump
+EC-305b405ddf,Air Safety Report,Technical Safety,Hydraulics,Hydraulic Fluid Temperature
+EC-a35286b5a7,Air Safety Report,Technical Safety,Hydraulics,Hydraulic Leak
+EC-b6282f51aa,Air Safety Report,Technical Safety,Hydraulics,Hydraulic Low Pressure
+EC-81da6db4b3,Air Safety Report,Technical Safety,Hydraulics,Hydraulic Low Reservoir Pressure
+EC-2d4b548caa,Air Safety Report,Technical Safety,Hydraulics,Hydraulic Main Pump
+EC-ff6c1b7b3e,Air Safety Report,Technical Safety,Hydraulics,Hydraulic Noise
+EC-3d49caeebe,Air Safety Report,Technical Safety,Hydraulics,Hydraulic Quantity
+EC-827db7df56,Air Safety Report,Technical Safety,Hydraulics,Hydraulic Standby Pump
+EC-5801268705,Air Safety Report,Technical Safety,Hydraulics,Hydraulics - Other
+EC-47864f66b5,Air Safety Report,Technical Safety,Ice/Rain Protection,Angle of Attack (AOA) Probe Heat
+EC-4c498efd36,Air Safety Report,Technical Safety,Ice/Rain Protection,Engine Anti-Icing
+EC-36f4100992,Air Safety Report,Technical Safety,Ice/Rain Protection,Engine De-Icing
+EC-7e6ec764eb,Air Safety Report,Technical Safety,Ice/Rain Protection,Ice/Rain Protection - Other
+EC-82e75e959c,Air Safety Report,Technical Safety,Ice/Rain Protection,Pitot Heat Failure
+EC-1fc23af338,Air Safety Report,Technical Safety,Ice/Rain Protection,Rain Repellent
+EC-518b15bcec,Air Safety Report,Technical Safety,Ice/Rain Protection,Total Air Temperature (TAT) Probe Heat
+EC-d2be8d5b65,Air Safety Report,Technical Safety,Ice/Rain Protection,Windscreen Heating
+EC-5068d0af9c,Air Safety Report,Technical Safety,Ice/Rain Protection,Windscreen Wipers
+EC-5ff2aed54b,Air Safety Report,Technical Safety,Instruments,ADI/PFD
+EC-8eebd7dda6,Air Safety Report,Technical Safety,Instruments,Airspeed Indicator
+EC-b05b830af9,Air Safety Report,Technical Safety,Instruments,Altimeter
+EC-e4255468f9,Air Safety Report,Technical Safety,Instruments,CDU Failure
+EC-c5a3af1319,Air Safety Report,Technical Safety,Instruments,Central Warning System
+EC-019e906585,Air Safety Report,Technical Safety,Instruments,Clock
+EC-49b6ed93c5,Air Safety Report,Technical Safety,Instruments,EICAS/ECAM
+EC-eee7bf20ae,Air Safety Report,Technical Safety,Instruments,Electronic Flight Instrument System
+EC-79d9bc38d8,Air Safety Report,Technical Safety,Instruments,Fuel Gauge Failure
+EC-597a1722e8,Air Safety Report,Technical Safety,Instruments,Horizontal Situation Indicator (HSI)
+EC-bbfbac97f3,Air Safety Report,Technical Safety,Instruments,Instrument Panel
+EC-5d1a3839a0,Air Safety Report,Technical Safety,Instruments,Instruments - Other
+EC-540639bb8a,Air Safety Report,Technical Safety,Instruments,Mach Meter
+EC-d04a93567a,Air Safety Report,Technical Safety,Instruments,Multiple Instrument Failures
+EC-f26d6aa16e,Air Safety Report,Technical Safety,Instruments,Pitot Probe
+EC-a8654b699b,Air Safety Report,Technical Safety,Instruments,Standby Instruments
+EC-72ab356ebf,Air Safety Report,Technical Safety,Instruments,Static Vents
+EC-55c460f07b,Air Safety Report,Technical Safety,Instruments,Vertical Speed Indicator (VSI)
+EC-329e054a8d,Air Safety Report,Technical Safety,Landing Gear,Anti-Skid
+EC-983293435c,Air Safety Report,Technical Safety,Landing Gear,Autobrake
+EC-6c53e3d3b9,Air Safety Report,Technical Safety,Landing Gear,Brake Overheat
+EC-8ffcb350de,Air Safety Report,Technical Safety,Landing Gear,Brakes
+EC-2257b99390,Air Safety Report,Technical Safety,Landing Gear,Gear - False Indication
+EC-a1de90f260,Air Safety Report,Technical Safety,Landing Gear,Gear - Vibration/Shimmy
+EC-d3fc1ebe83,Air Safety Report,Technical Safety,Landing Gear,Gear Collapse
+EC-ef4d9d85a3,Air Safety Report,Technical Safety,Landing Gear,Gear Doors Insecure
+EC-487894384a,Air Safety Report,Technical Safety,Landing Gear,Gear Failed to Extend
+EC-9b626229b9,Air Safety Report,Technical Safety,Landing Gear,Gear Failed to Lock Down/Up
+EC-783b96a15d,Air Safety Report,Technical Safety,Landing Gear,Gear Failed to Retract
+EC-3ea5c6f0a3,Air Safety Report,Technical Safety,Landing Gear,Gear Slow to Retract/Extend
+EC-7d760e2f91,Air Safety Report,Technical Safety,Landing Gear,Indication Lights
+EC-9011d4af57,Air Safety Report,Technical Safety,Landing Gear,Landing Gear - Other
+EC-ab88d9a680,Air Safety Report,Technical Safety,Landing Gear,Landing Gear Doors
+EC-7994344601,Air Safety Report,Technical Safety,Landing Gear,Landing Gear Lever
+EC-f12d75117c,Air Safety Report,Technical Safety,Landing Gear,Nose Wheel Steering
+EC-e25f17fc89,Air Safety Report,Technical Safety,Landing Gear,Parking Brake
+EC-b8a233ce53,Air Safety Report,Technical Safety,Landing Gear,Tire Deflated
+EC-5938c4b5c1,Air Safety Report,Technical Safety,Landing Gear,Tires/Wheels
+EC-a5be093a19,Air Safety Report,Technical Safety,Landing Gear,Viewing Port
+EC-bb3888bef9,Air Safety Report,Technical Safety,Landing Gear,Warning Horn
+EC-061f068adb,Air Safety Report,Technical Safety,Lighting,Anti-Collision Light
+EC-cada3c1ee0,Air Safety Report,Technical Safety,Lighting,Emergency Lights
+EC-087e89c4e0,Air Safety Report,Technical Safety,Lighting,Flight Deck/Instrument Lighting
+EC-fec26b88e7,Air Safety Report,Technical Safety,Lighting,Landing/Taxi Lights
+EC-3b993d0ec1,Air Safety Report,Technical Safety,Lighting,Lighting - Other
+EC-a336b65c17,Air Safety Report,Technical Safety,Lighting,Lower Hold/Servicing Compartment Lights
+EC-b98db166b9,Air Safety Report,Technical Safety,Lighting,Main Cargo Deck Lighting
+EC-a297b90a5e,Air Safety Report,Technical Safety,Lighting,Navigation/Position Lights
+EC-8ec926995d,Air Safety Report,Technical Safety,Navigation Systems,Air Data Computing (ADC) System
+EC-cf53875361,Air Safety Report,Technical Safety,Navigation Systems,CDU/MCDU
+EC-1e1a663693,Air Safety Report,Technical Safety,Navigation Systems,Distance Measuring Equipment (DME)
+EC-b6ccd5c29a,Air Safety Report,Technical Safety,Navigation Systems,EGPWS/GPWS Failure
+EC-7ac61b532c,Air Safety Report,Technical Safety,Navigation Systems,FMS/FMC
+EC-b322b815c3,Air Safety Report,Technical Safety,Navigation Systems,Global Positioning System (GPS)
+EC-e6d4b54470,Air Safety Report,Technical Safety,Navigation Systems,ILS/MLS
+EC-4958d63d76,Air Safety Report,Technical Safety,Navigation Systems,INS/IRS
+EC-337967aee2,Air Safety Report,Technical Safety,Navigation Systems,Map Shift
+EC-ca99d38ed4,Air Safety Report,Technical Safety,Navigation Systems,Navigation Systems - Other
+EC-40724a8f4b,Air Safety Report,Technical Safety,Navigation Systems,Radio Altimeter
+EC-0e6577d4fc,Air Safety Report,Technical Safety,Navigation Systems,TCAS Failure
+EC-eab910c3e6,Air Safety Report,Technical Safety,Navigation Systems,Transponder
+EC-5440ba70bd,Air Safety Report,Technical Safety,Navigation Systems,Very High Frequency Omnirange Station (VOR)
+EC-94c8f8b02e,Air Safety Report,Technical Safety,Navigation Systems,Weather Radar
+EC-3c985a54c2,Air Safety Report,Technical Safety,Oxygen Equipment,Crew Mask
+EC-ae7d9d339d,Air Safety Report,Technical Safety,Oxygen Equipment,Crew Oxygen
+EC-8b43688015,Air Safety Report,Technical Safety,Oxygen Equipment,Jumpseat Mask
+EC-9d637a660c,Air Safety Report,Technical Safety,Oxygen Equipment,Jumpseat Oxygen
+EC-3b95c649f4,Air Safety Report,Technical Safety,Oxygen Equipment,Oxygen - Leak
+EC-8b5d4f4fd8,Air Safety Report,Technical Safety,Oxygen Equipment,Oxygen - Low Quantity
+EC-7a1c70a5e7,Air Safety Report,Technical Safety,Oxygen Equipment,Oxygen Equipment - Other
+EC-eb1bd6e479,Air Safety Report,Technical Safety,Oxygen Equipment,Portable Oxygen
+EC-e2eed38f74,Air Safety Report,Technical Safety,Pneumatics,Bleed Valve
+EC-b93fbdd906,Air Safety Report,Technical Safety,Pneumatics,Duct - Contaminated
+EC-4ec6003298,Air Safety Report,Technical Safety,Pneumatics,Duct - Failure
+EC-4c5d4e0d06,Air Safety Report,Technical Safety,Pneumatics,Duct - Leak
+EC-bd11ba6d91,Air Safety Report,Technical Safety,Pneumatics,Duct - Overheat
+EC-ba0404573e,Air Safety Report,Technical Safety,Pneumatics,Pneumatics - Other
+EC-72f4bb23d2,Air Safety Report,Technical Safety,Pneumatics,Strut Overheat
+EC-1ad84f589f,Air Safety Report,Technical Safety,Pneumatics,Valve Failure
+EC-da76d90598,Air Safety Report,Technical Safety,Pneumatics,Wing/Body Overheat
+EC-23740f4298,Air Safety Report,Technical Safety,Safety/Emergency Equipment,Crash/Fire Axe
+EC-85eb47d66b,Air Safety Report,Technical Safety,Safety/Emergency Equipment,Emergency Locator Transmitter (ELT)
+EC-ad1b5aebfe,Air Safety Report,Technical Safety,Safety/Emergency Equipment,Escape Rope
+EC-851d03ccae,Air Safety Report,Technical Safety,Safety/Emergency Equipment,Escape Slide/Raft
+EC-4139b0717f,Air Safety Report,Technical Safety,Safety/Emergency Equipment,Flashlight/Torch
+EC-583b7c74c4,Air Safety Report,Technical Safety,Safety/Emergency Equipment,Lifejackets
+EC-1c77506550,Air Safety Report,Technical Safety,Safety/Emergency Equipment,Medical Kit/First Aid Kit
+EC-3146f351c8,Air Safety Report,Technical Safety,Safety/Emergency Equipment,Portable Fire Extinguishers
+EC-9703ca7d5b,Air Safety Report,Technical Safety,Safety/Emergency Equipment,Protective Breathing Equipment (PBE) / Smoke Hood
+EC-8d87f14f7b,Air Safety Report,Technical Safety,Safety/Emergency Equipment,Safety Equipment - Other
+EC-86edd1aef1,Air Safety Report,Technical Safety,Safety/Emergency Equipment,Safety Equipment Incorrectly Stowed
+EC-276694395e,Air Safety Report,Technical Safety,Safety/Emergency Equipment,Safety Equipment Missing
+EC-3bcddbe360,Air Safety Report,Technical Safety,Safety/Emergency Equipment,Safety Equipment of Incorrect Type
+EC-2fca9abdb5,Air Safety Report,Technical Safety,Safety/Emergency Equipment,Seats and Seatbelts
+EC-d9d9a0dfdc,Air Safety Report,Technical Safety,Sensor Failure,Angle of Attack (AOA) Sensor Failure
+EC-57ca4602b1,Air Safety Report,Technical Safety,Sensor Failure,Sensor Failure -Other
+EC-e60b70107b,Air Safety Report,Technical Safety,Structures,Cowl/Panels Insecure/Detached
+EC-1a3780303a,Air Safety Report,Technical Safety,Structures,Door and Door Area
+EC-041befd1cd,Air Safety Report,Technical Safety,Structures,Elevator
+EC-ce192108c1,Air Safety Report,Technical Safety,Structures,Fuselage
+EC-abd922c2f6,Air Safety Report,Technical Safety,Structures,Hold
+EC-855b5f841a,Air Safety Report,Technical Safety,Structures,Horizontal Stabilizer
+EC-e234fd2d65,Air Safety Report,Technical Safety,Structures,Interior and Exterior Finishes
+EC-a998d7e998,Air Safety Report,Technical Safety,Structures,Landing Gear
+EC-8ed2273680,Air Safety Report,Technical Safety,Structures,Main Cargo Deck Floor
+EC-a061ed727b,Air Safety Report,Technical Safety,Structures,Nacelle/Pylon
+EC-eb8707971f,Air Safety Report,Technical Safety,Structures,Radome
+EC-49db5fb420,Air Safety Report,Technical Safety,Structures,Rudder
+EC-c79dbf5453,Air Safety Report,Technical Safety,Structures,Stabilizer
+EC-85eaf0ab50,Air Safety Report,Technical Safety,Structures,Structures - Other
+EC-bac3297092,Air Safety Report,Technical Safety,Structures,Tail Scrape Damage
+EC-e9e44b573b,Air Safety Report,Technical Safety,Structures,Vertical Stabilizer
+EC-ac05c1d619,Air Safety Report,Technical Safety,Structures,Wings
+EC-2bcc85021a,Air Safety Report,Technical Safety,Water/Waste,Blue Ice Shed from Aircraft
+EC-58d73123b8,Air Safety Report,Technical Safety,Water/Waste,Evidence of Blue Ice
+EC-0488e958b5,Air Safety Report,Technical Safety,Water/Waste,Potable Water Contaminated
+EC-d844552af9,Air Safety Report,Technical Safety,Water/Waste,Potable Water Leak
+EC-0302155b08,Air Safety Report,Technical Safety,Water/Waste,Toilet Fluid Leak
+EC-377c5c949b,Air Safety Report,Technical Safety,Water/Waste,Toilets Full/Inoperative
+EC-31f6322686,Air Safety Report,Technical Safety,Water/Waste,Water/Waste - Other
+EC-01b77b9883,Air Safety Report,Technical Safety,Windows,Flight Deck Window Crack/Craze/Delam
+EC-3025ea4010,Air Safety Report,Technical Safety,Windows,Window - Dirty/Obscured
+EC-2944eb995f,Air Safety Report,Technical Safety,Windows,Window - Leak
+EC-aeb8bf8e56,Air Safety Report,Technical Safety,Windows,Window - Other
+EC-a0c67b8685,Air Safety Report,Technical Safety,Windows,Window - Overheat
+EC-65191d3f01,Air Safety Report,Technical Safety,Windows,Window - Seals
+EC-6e5bfe1e71,Cabin Safety Report,Cabin Safety,Cabin Crew Normal Procedures,Boarding - Exit Row Briefing
+EC-b00a369d13,Cabin Safety Report,Cabin Safety,Cabin Crew Normal Procedures,Boarding - Exit Row Seating Criteria
+EC-f6a10859a5,Cabin Safety Report,Cabin Safety,Cabin Crew Normal Procedures,Boarding - Fueling Procedures
+EC-88e1cefbc9,Cabin Safety Report,Cabin Safety,Cabin Crew Normal Procedures,Cabin Crew Performance - Failure to Follow Sops
+EC-2233692197,Cabin Safety Report,Cabin Safety,Cabin Crew Normal Procedures,Cabin Documentation - Missing/Insufficient
+EC-f6e213b759,Cabin Safety Report,Cabin Safety,Cabin Crew Normal Procedures,Cruise - Cabin Crew Rest Procedures
+EC-2a18afd106,Cabin Safety Report,Cabin Safety,Cabin Crew Normal Procedures,Cruise - Cabin Monitoring
+EC-f0d399199b,Cabin Safety Report,Cabin Safety,Cabin Crew Normal Procedures,Cruise - Delivery of Service
+EC-b5e5bcd9a5,Cabin Safety Report,Cabin Safety,Cabin Crew Normal Procedures,Cruise - Flight Deck Monitoring
+EC-0f269e5588,Cabin Safety Report,Cabin Safety,Cabin Crew Normal Procedures,Cruise - Toilet/Lavatory Safety Checks
+EC-fc6ae8ee7c,Cabin Safety Report,Cabin Safety,Cabin Crew Normal Procedures,Departure and Taxi - Cabin Not Secure for Take-off
+EC-a7ba632c86,Cabin Safety Report,Cabin Safety,Cabin Crew Normal Procedures,Departure and Taxi - Crew Not Seated for Take-off
+EC-44b90bc8a6,Cabin Safety Report,Cabin Safety,Cabin Crew Normal Procedures,Departure and Taxi - Return of Cabin Equipment to Stowage
+EC-00fdea2766,Cabin Safety Report,Cabin Safety,Cabin Crew Normal Procedures,Departure and Taxi - Safety Demonstration
+EC-a83892f689,Cabin Safety Report,Cabin Safety,Cabin Crew Normal Procedures,Descent - Cabin Not Secure for Landing
+EC-cc305b39b2,Cabin Safety Report,Cabin Safety,Cabin Crew Normal Procedures,Flight Deck Access - Breaches of Flight Deck Access Policy
+EC-e43fdf79d5,Cabin Safety Report,Cabin Safety,Cabin Crew Normal Procedures,Landing - Cabin Not Secure for Landing
+EC-79d8b7623b,Cabin Safety Report,Cabin Safety,Cabin Crew Normal Procedures,Landing - Crew Not Seated for Landing
+EC-6d3d7a9913,Cabin Safety Report,Cabin Safety,Cabin Crew Normal Procedures,Landing - Silent Review
+EC-5ab531d500,Cabin Safety Report,Cabin Safety,Cabin Crew Normal Procedures,Pre-Flight - Briefing
+EC-a9e8845c9b,Cabin Safety Report,Cabin Safety,Cabin Crew Normal Procedures,Pre-Flight - Pre-Flight Checks
+EC-3ece129083,Cabin Safety Report,Cabin Safety,Cabin Crew Normal Procedures,Pre-Flight - Reporting for Duty
+EC-ec0099dae5,Cabin Safety Report,Cabin Safety,Cabin Crew Normal Procedures,Pre-Flight - Transit to Aircraft
+EC-e502b51b38,Cabin Safety Report,Cabin Safety,Cabin Management,Animals in the Cabin - Emotional Support Animal (ESAN)
+EC-c8230f7f7b,Cabin Safety Report,Cabin Safety,Cabin Management,Animals in the Cabin - Pets (PETC)
+EC-3506b75cb5,Cabin Safety Report,Cabin Safety,Cabin Management,Animals in the Cabin - Service Animal (SVAN)
+EC-db57547adb,Cabin Safety Report,Cabin Safety,Cabin Management,Animals in the Cabin - Unattributed
+EC-75fa2b8570,Cabin Safety Report,Cabin Safety,Cabin Management,Animals in the Cabin - Undeclared Carriage
+EC-b59a072825,Cabin Safety Report,Cabin Safety,Cabin Management,Cabin Baggage - Incorrect Stowage
+EC-5fde54df31,Cabin Safety Report,Cabin Safety,Cabin Management,Cabin Baggage - Limits Exceeded
+EC-a4aa53be7a,Cabin Safety Report,Cabin Safety,Cabin Management,Cabin Management - Other
+EC-8f022dfd99,Cabin Safety Report,Cabin Safety,Cabin Management,Comfort Devices
+EC-a13662f24a,Cabin Safety Report,Cabin Safety,Cabin Management,Crew Complement - Minimum Crew
+EC-159e53b894,Cabin Safety Report,Cabin Safety,Cabin Management,Crew Complement - Reduced Minimum Crew
+EC-eb8b75b89c,Cabin Safety Report,Cabin Safety,Cabin Management,In-Flight Turbulence - Forecast/Expected
+EC-f5478d727c,Cabin Safety Report,Cabin Safety,Cabin Management,In-Flight Turbulence - Unanticipated
+EC-31e555bc05,Cabin Safety Report,Cabin Safety,Cabin Management,Medical Equipment - Defibrillator/AED
+EC-03fd8a16a9,Cabin Safety Report,Cabin Safety,Cabin Management,Medical Equipment - Emergency Medical Kit
+EC-f7c12f8004,Cabin Safety Report,Cabin Safety,Cabin Management,Medical Equipment - First Aid Kit
+EC-2600e2f9bb,Cabin Safety Report,Cabin Safety,Cabin Management,Medical Equipment - Onboard Wheelchair
+EC-aa257fc7df,Cabin Safety Report,Cabin Safety,Cabin Management,Medical Equipment - Oxygen Bottles/Masks
+EC-7c745a574b,Cabin Safety Report,Cabin Safety,Cabin Management,Medical Equipment - Passenger Owned Equipment
+EC-983adc6052,Cabin Safety Report,Cabin Safety,Cabin Management,Medical Equipment - Stretcher
+EC-90efefc6af,Cabin Safety Report,Cabin Safety,Cabin Management,Medical Equipment - Supplemental Restraint
+EC-5aa7618fb0,Cabin Safety Report,Cabin Safety,Cabin Management,Medical Equipment - Telemedicine Equipment
+EC-4cf691481e,Cabin Safety Report,Cabin Safety,Cabin Management,Medical Equipment - Universal Precaution Kit
+EC-a428b3f010,Cabin Safety Report,Cabin Safety,Cabin Management,Musical Instruments
+EC-8150bb7277,Cabin Safety Report,Cabin Safety,Cabin Management,Performance - Failure to Follow Sops - Intentional
+EC-4e8a9a62c4,Cabin Safety Report,Cabin Safety,Cabin Management,Performance - Failure to Follow Sops - Unintentional
+EC-459d9a5b2a,Cabin Safety Report,Cabin Safety,Cabin Management,Personal Electronic Devices (PED)
+EC-98513768ff,Cabin Safety Report,Cabin Safety,Door/Exit,Arming - Arming Command Not Given
+EC-8df3ffa5cc,Cabin Safety Report,Cabin Safety,Door/Exit,Arming - Arming Cross Check Not Completed
+EC-8c506a18a1,Cabin Safety Report,Cabin Safety,Door/Exit,Arming - Not Armed
+EC-d3d8c44991,Cabin Safety Report,Cabin Safety,Door/Exit,Arming - Verification of Arming Not Completed
+EC-bc1acea2be,Cabin Safety Report,Cabin Safety,Door/Exit,Closing - Door Sill Area Not Clear of Debris
+EC-82bf46351c,Cabin Safety Report,Cabin Safety,Door/Exit,Closing - Incorrect Positioning of Steps/Jetway/Servicing Vehicles
+EC-47845f0599,Cabin Safety Report,Cabin Safety,Door/Exit,Closing - Not Approved
+EC-3a32a6a838,Cabin Safety Report,Cabin Safety,Door/Exit,Disarming - Disarming Command Not Given
+EC-1ce717ebd4,Cabin Safety Report,Cabin Safety,Door/Exit,Disarming - Disarming Cross Check Not Completed
+EC-71fea0acf6,Cabin Safety Report,Cabin Safety,Door/Exit,Disarming - Not Disarmed
+EC-0dac33f0d2,Cabin Safety Report,Cabin Safety,Door/Exit,Disarming - Verification of Disarming Not Completed
+EC-48db69e112,Cabin Safety Report,Cabin Safety,Door/Exit,Door Mode Selector - Door in Incorrect Mode
+EC-8d0eced1a7,Cabin Safety Report,Cabin Safety,Door/Exit,Door Obstruction - External
+EC-eb11c65aae,Cabin Safety Report,Cabin Safety,Door/Exit,Door Obstruction - Internal
+EC-1f3cbccc7b,Cabin Safety Report,Cabin Safety,Door/Exit,Emergency Operation - Door Jammed
+EC-fb8e9e11ef,Cabin Safety Report,Cabin Safety,Door/Exit,Emergency Operation - Power Assist Fail
+EC-fb7faa7ba4,Cabin Safety Report,Cabin Safety,Door/Exit,Emergency Operation - Slide Deployed
+EC-0a707ff888,Cabin Safety Report,Cabin Safety,Door/Exit,Emergency Operation - Slide Not Deployed
+EC-f37c7bf88b,Cabin Safety Report,Cabin Safety,Door/Exit,Inadvertent Slide Deployment - Near Miss
+EC-c459c482fc,Cabin Safety Report,Cabin Safety,Door/Exit,Inadvertent Slide Deployment - Power Assist Activated
+EC-445d999734,Cabin Safety Report,Cabin Safety,Door/Exit,Inadvertent Slide Deployment - Slide Fully Deployed/Inflated
+EC-aa5e2395af,Cabin Safety Report,Cabin Safety,Door/Exit,Inadvertent Slide Deployment - Slide Pack Dropped - Slide Not Deployed
+EC-02ca0a5572,Cabin Safety Report,Cabin Safety,Door/Exit,Inadvertent Slide Deployment - Slide Partially Deployed/Inflated
+EC-36f1671873,Cabin Safety Report,Cabin Safety,Door/Exit,Manning/Monitoring Procedures - Boarding
+EC-afa3740064,Cabin Safety Report,Cabin Safety,Door/Exit,Manning/Monitoring Procedures - Disembarkation
+EC-14b26140f7,Cabin Safety Report,Cabin Safety,Door/Exit,Opening - Gust Lock Not Engaged
+EC-d693717569,Cabin Safety Report,Cabin Safety,Door/Exit,Opening - Incorrect Positioning of Steps/Jetway/Servicing Vehicles
+EC-423e4780ae,Cabin Safety Report,Cabin Safety,Door/Exit,"Opening - No Steps, Jetway, or Service Vehicle Present"
+EC-c3dd284139,Cabin Safety Report,Cabin Safety,Door/Exit,Opening - Not Approved
+EC-c3e4b1b747,Cabin Safety Report,Cabin Safety,Door/Exit,Pre-Flight Check - Door Not Fully Closed
+EC-8235666320,Cabin Safety Report,Cabin Safety,Door/Exit,Pre-Flight Check - Pressure Gauge
+EC-ce1f5966c5,Cabin Safety Report,Cabin Safety,Fatigue Report,Cabin Crew Fatigue
+EC-6a946852d4,Cabin Safety Report,Cabin Safety,Fire/Smoke/Smell/Fumes,Chemical/Electrical Smells
+EC-57c74da622,Cabin Safety Report,Cabin Safety,Fire/Smoke/Smell/Fumes,Fire/Sparks
+EC-b2c828b0f4,Cabin Safety Report,Cabin Safety,Fire/Smoke/Smell/Fumes,Smoke/Fumes
+EC-b8d06fba46,Cabin Safety Report,Cabin Safety,Medical Event,Cabin Crew Incapacitation
+EC-730424c838,Cabin Safety Report,Cabin Safety,Medical Event,Crew Member Injury
+EC-c82f441d0b,Cabin Safety Report,Cabin Safety,Medical Event,Medical Event - Other
+EC-669a7e7d96,Cabin Safety Report,Cabin Safety,Medical Event,Passenger Injury/Sickness
+EC-c69e038edc,Cabin Safety Report,Cabin Safety,Non-Normal Procedures and Emergency Procedures,Fire Fighting - Cabin
+EC-b205bb0327,Cabin Safety Report,Cabin Safety,Non-Normal Procedures and Emergency Procedures,Fire Fighting - Crew Rest Area
+EC-c39e76b118,Cabin Safety Report,Cabin Safety,Non-Normal Procedures and Emergency Procedures,Fire Fighting - Flight Deck
+EC-aee02683be,Cabin Safety Report,Cabin Safety,Non-Normal Procedures and Emergency Procedures,Fire Fighting - Galley
+EC-a7e92e966b,Cabin Safety Report,Cabin Safety,Non-Normal Procedures and Emergency Procedures,Fire Fighting - Lithium Battery/PED
+EC-60e4c9c8c7,Cabin Safety Report,Cabin Safety,Non-Normal Procedures and Emergency Procedures,Fire Fighting - Other
+EC-b1cabb0172,Cabin Safety Report,Cabin Safety,Non-Normal Procedures and Emergency Procedures,Fire Fighting - Toilet/Lavatory
+EC-28a245d8ee,Cabin Safety Report,Cabin Safety,Training,Training
+EC-25c7bc0b5a,Cabin Safety Report,Cabin Safety,Unruly/Disruptive Behavior,Intoxication - Confirmed
+EC-45b73b967d,Cabin Safety Report,Cabin Safety,Unruly/Disruptive Behavior,Intoxication - Suspected
+EC-afddfb5feb,Cabin Safety Report,Cabin Safety,Unruly/Disruptive Behavior,Life Threatening Behavior
+EC-44786cb690,Cabin Safety Report,Cabin Safety,Unruly/Disruptive Behavior,Non-Compliance - Bassinet/Cradle/Cot
+EC-f0b7a4826d,Cabin Safety Report,Cabin Safety,Unruly/Disruptive Behavior,Non-Compliance - Cabin Baggage
+EC-e89e86de98,Cabin Safety Report,Cabin Safety,Unruly/Disruptive Behavior,Non-Compliance - Consuming Own Alcohol
+EC-1b920d81e1,Cabin Safety Report,Cabin Safety,Unruly/Disruptive Behavior,Non-Compliance - Electronic Devices (PED) Policy
+EC-373d90f284,Cabin Safety Report,Cabin Safety,Unruly/Disruptive Behavior,Non-Compliance - Fasten Seatbelts
+EC-5572c8aa48,Cabin Safety Report,Cabin Safety,Unruly/Disruptive Behavior,Non-Compliance - Flight Deck Intrusion
+EC-3816aff3a7,Cabin Safety Report,Cabin Safety,Unruly/Disruptive Behavior,Non-Compliance - Infant/Child Restraint
+EC-a3416ab5d8,Cabin Safety Report,Cabin Safety,Unruly/Disruptive Behavior,Non-Compliance - Seat Recline
+EC-40c94eafbb,Cabin Safety Report,Cabin Safety,Unruly/Disruptive Behavior,Non-Compliance - Smoking E-Cigarette/Vaporizer
+EC-02917d791e,Cabin Safety Report,Cabin Safety,Unruly/Disruptive Behavior,Non-Compliance - Smoking in Cabin
+EC-65280251b6,Cabin Safety Report,Cabin Safety,Unruly/Disruptive Behavior,Non-Compliance - Smoking in Toilet/Lavatory
+EC-2bac0a6040,Cabin Safety Report,Cabin Safety,Unruly/Disruptive Behavior,Physically Abusive - Assault of Crew Member
+EC-29011c32e8,Cabin Safety Report,Cabin Safety,Unruly/Disruptive Behavior,Physically Abusive - Assault of Passenger
+EC-470a331984,Cabin Safety Report,Cabin Safety,Unruly/Disruptive Behavior,Physically Abusive - Attempt to Open Door/Exit
+EC-4bf9d5441e,Cabin Safety Report,Cabin Safety,Unruly/Disruptive Behavior,Physically Abusive - Physical Aggression
+EC-22e3c1c31c,Cabin Safety Report,Cabin Safety,Unruly/Disruptive Behavior,Physically Abusive - Property Damage
+EC-62afe63c07,Cabin Safety Report,Cabin Safety,Unruly/Disruptive Behavior,Physically Abusive - Sexual Harassment
+EC-9a2c4be263,Cabin Safety Report,Cabin Safety,Unruly/Disruptive Behavior,Verbally Abusive - Dissatisfaction
+EC-926db33b9b,Cabin Safety Report,Cabin Safety,Unruly/Disruptive Behavior,Verbally Abusive - Inappropriate Verbal Behavior
+EC-3a0cd4207f,Cabin Safety Report,Ground Safety,Access to Aircraft,Access to Aircraft - Other
+EC-dc89b072f0,Cabin Safety Report,Ground Safety,Access to Aircraft,Aircraft Steps
+EC-9c90fb4cf1,Cabin Safety Report,Ground Safety,Ground Handling Service Standard,Aircraft Cleaning/Disinfection
+EC-12c64d8ce6,Cabin Safety Report,Ground Safety,Ground Handling Service Standard,Boarding Bridge and Stairs
+EC-e38569d42c,Cabin Safety Report,Ground Safety,Ground Handling Service Standard,Catering
+EC-f05184f276,Cabin Safety Report,Ground Safety,Ground Handling Service Standard,Ground Handling Service Standard - Other
+EC-934a4c9c82,Cabin Safety Report,Ground Safety,Ground Handling Service Standard,PRM Assistance
+EC-8e9ac1f07d,Cabin Safety Report,Ground Safety,Ground Handling Service Standard,Ramp Handling
+EC-96ecc260d6,Cabin Safety Report,Ground Safety,Ground Handling Service Standard,Toilet and Water Servicing
+EC-70769d9b4b,Cabin Safety Report,Ground Safety,Passenger Handling,Passenger Acceptance
+EC-6987040b42,Cabin Safety Report,Ground Safety,Passenger Handling,Passenger Boarding/Gate
+EC-45d8bbb6c8,Cabin Safety Report,Ground Safety,Passenger Handling,Passenger Disembarkation
+EC-1c51d03924,Cabin Safety Report,Ground Safety,Passenger Handling,Passenger Handling - Other
+EC-d5cec74c55,Cabin Safety Report,Ground Safety,Passenger Handling,Passenger Transportation
+EC-c1c41156c2,Cabin Safety Report,Other,Human Factors/Confidential Report,Human Factors
+EC-f61ec5fec7,Cabin Safety Report,Other,Miscellaneous,Miscellaneous
+EC-32e47f8120,Cabin Safety Report,Technical Safety,Cabin Fixed Equipment,Cabin Fixtures
+EC-aab17fe5eb,Cabin Safety Report,Technical Safety,Cabin Fixed Equipment,Fridge/Cooler
+EC-696c676f2a,Cabin Safety Report,Technical Safety,Cabin Fixed Equipment,Galley Chilling Systems
+EC-11b0aec6b8,Cabin Safety Report,Technical Safety,Cabin Fixed Equipment,Inflight Entertainment (IFE)
+EC-8de75fdad2,Cabin Safety Report,Technical Safety,Cabin Fixed Equipment,Oven
+EC-0afbc4386a,Cabin Safety Report,Technical Safety,Cabin Fixed Equipment,Passenger Seat
+EC-58491e8257,Cabin Safety Report,Technical Safety,Cabin Fixed Equipment,Trash Compactor
+EC-feab35a532,Cabin Safety Report,Technical Safety,Cabin Service Equipment,Cabin Fixtures - Bulkhead/Cabin Divider
+EC-f87d323bc2,Cabin Safety Report,Technical Safety,Cabin Service Equipment,Cabin Fixtures - Stowage Compartment
+EC-fc7d416120,Cabin Safety Report,Technical Safety,Cabin Service Equipment,Cabin Fixtures - Wardrobe/Closet
+EC-d0810c5ddf,Cabin Safety Report,Technical Safety,Cabin Service Equipment,Cart/Trolley - Brake Inoperative
+EC-e67102aed1,Cabin Safety Report,Technical Safety,Cabin Service Equipment,Cart/Trolley - Door Inoperative/Missing
+EC-9cb64264e9,Cabin Safety Report,Technical Safety,Cabin Service Equipment,Cart/Trolley - Loaded Incorrectly/Missing
+EC-fc214073a2,Cabin Safety Report,Technical Safety,Cabin Service Equipment,Cart/Trolley - Tipped
+EC-113ee9b374,Cabin Safety Report,Technical Safety,Cabin Service Equipment,Cart/Trolley - Unclean
+EC-c2e94bb2c9,Cabin Safety Report,Technical Safety,Cabin Service Equipment,Cart/Trolley - Unrestrained
+EC-f639692498,Cabin Safety Report,Technical Safety,Cabin Service Equipment,Cart/Trolley - Unsafe Loading
+EC-add53bc8c0,Cabin Safety Report,Technical Safety,Cabin Service Equipment,Cart/Trolley - Warped
+EC-4b85d505c1,Cabin Safety Report,Technical Safety,Cabin Service Equipment,Chinaware - Broken
+EC-7ff4f4cfa3,Cabin Safety Report,Technical Safety,Cabin Service Equipment,Dry Stores - Damaged/Missing
+EC-838afaa1df,Cabin Safety Report,Technical Safety,Cabin Service Equipment,Fold Down Tables
+EC-92fc08ab57,Cabin Safety Report,Technical Safety,Cabin Service Equipment,Foldable Trolley - Brake Inoperative
+EC-ae5824d6fc,Cabin Safety Report,Technical Safety,Cabin Service Equipment,Foldable Trolley - Unrestrained
+EC-1534553da5,Cabin Safety Report,Technical Safety,Cabin Service Equipment,Foldable Trolley - Warped
+EC-4326eb7cf2,Cabin Safety Report,Technical Safety,Cabin Service Equipment,Glassware - Broken Glass
+EC-5831d3e874,Cabin Safety Report,Technical Safety,Cabin Service Equipment,Hot Beverage Container - Damaged/Missing
+EC-a2719fd88c,Cabin Safety Report,Technical Safety,Cabin Service Equipment,Oven Insert - Damaged
+EC-179433d074,Cabin Safety Report,Technical Safety,Cabin Service Equipment,Oven Insert - Dirty
+EC-05302243c9,Cabin Safety Report,Technical Safety,Cabin Service Equipment,Oven Insert - Missing
+EC-b0df4b1903,Cabin Safety Report,Technical Safety,Cabin Service Equipment,Supplemental Hygiene Equipment
+EC-521a6d838b,Cabin Safety Report,Technical Safety,Cabin Service Equipment,Trash Compactor
+EC-7d6675c4c4,Cabin Safety Report,Technical Safety,Safety/Emergency Equipment,Cabin Crew Seat
+EC-85f849123c,Cabin Safety Report,Technical Safety,Safety/Emergency Equipment,Cabin Crew Seatbelt/Harness
+EC-c4d6978eea,Cabin Safety Report,Technical Safety,Safety/Emergency Equipment,Circuit Breaker
+EC-c1c8fb3968,Cabin Safety Report,Technical Safety,Safety/Emergency Equipment,Crash/Fire Axe
+EC-5cf0afbf6b,Cabin Safety Report,Technical Safety,Safety/Emergency Equipment,Demo Kit
+EC-1683144715,Cabin Safety Report,Technical Safety,Safety/Emergency Equipment,Emergency Locator Transmitter (ELT)
+EC-26fa344fd1,Cabin Safety Report,Technical Safety,Safety/Emergency Equipment,Escape Path Lighting System
+EC-c8d82bc26a,Cabin Safety Report,Technical Safety,Safety/Emergency Equipment,Escape Slide/Raft
+EC-029a1fb97d,Cabin Safety Report,Technical Safety,Safety/Emergency Equipment,Exit Marking/Signs
+EC-9bd7f4b2a5,Cabin Safety Report,Technical Safety,Safety/Emergency Equipment,Fire Extinguishing Equipment
+EC-a9539484ee,Cabin Safety Report,Technical Safety,Safety/Emergency Equipment,Flashlight/Torch
+EC-73ea18aec5,Cabin Safety Report,Technical Safety,Safety/Emergency Equipment,Floor Proximity Lighting System
+EC-6f82f0e3d1,Cabin Safety Report,Technical Safety,Safety/Emergency Equipment,Infant Flotation Equipment
+EC-f40d92001f,Cabin Safety Report,Technical Safety,Safety/Emergency Equipment,Lifejackets
+EC-12a8c0a494,Cabin Safety Report,Technical Safety,Safety/Emergency Equipment,Megaphone
+EC-28411fc33c,Cabin Safety Report,Technical Safety,Safety/Emergency Equipment,Portable Fire Extinguishers
+EC-25186db10e,Cabin Safety Report,Technical Safety,Safety/Emergency Equipment,Portable Oxygen
+EC-f112069419,Cabin Safety Report,Technical Safety,Safety/Emergency Equipment,Protective Breathing Equipment (PBE) / Smoke Hood
+EC-b9f801e629,Cabin Safety Report,Technical Safety,Safety/Emergency Equipment,Restraint Kit
+EC-1e8641007f,Cabin Safety Report,Technical Safety,Safety/Emergency Equipment,Safety Information Cards
+EC-c3dbdb5d89,Cabin Safety Report,Technical Safety,Safety/Emergency Equipment,Seatbelt Extender
+EC-77cab6d62b,Cabin Safety Report,Technical Safety,Safety/Emergency Equipment,Seats and Seatbelts
+EC-2a20ccedbf,Cabin Safety Report,Technical Safety,Safety/Emergency Equipment,Smoke Detector
+EC-285dbc3035,Cabin Safety Report,Technical Safety,Safety/Emergency Equipment,Supplemental Briefing Cards
+EC-8de3f516b6,Cabin Safety Report,Technical Safety,Safety/Emergency Equipment,Supplementary Survival Equipment
+EC-8c9a57fd11,Cabin Safety Report,Technical Safety,Safety/Emergency Equipment,Water/Liquid Waste System
+EC-c8d0458627,CAMO Safety Report,Technical Safety,CAMO - Aircraft Documentation,Aircraft Documentation - Other
+EC-5fdb6263f4,CAMO Safety Report,Technical Safety,CAMO - Aircraft Documentation,Component Shop Visit Documentation
+EC-4670fa591a,CAMO Safety Report,Technical Safety,CAMO - Aircraft Documentation,Onboard Documents
+EC-d8f2ae6e24,CAMO Safety Report,Technical Safety,CAMO - Aircraft Documentation,Service Bulletin Deviation
+EC-4ddda2f0fe,CAMO Safety Report,Technical Safety,CAMO - Aircraft Documentation,Undocumented Repair - Incorrect Dent & Buckle Chart
+EC-58461b8229,CAMO Safety Report,Technical Safety,CAMO - Contracts,Line/Base Maintenance Contracts
+EC-14026a3c89,CAMO Safety Report,Technical Safety,CAMO - Contracts,Supplier Contracts - Other
+EC-56938e3b23,CAMO Safety Report,Technical Safety,CAMO - Incorrect Data,E/C Compliance - Aircraft Mod Status
+EC-70006aad43,CAMO Safety Report,Technical Safety,CAMO - Incorrect Data,Incorrect Data - Other
+EC-40fbcb7733,CAMO Safety Report,Technical Safety,CAMO - Incorrect Data,Incorrect Time Control
+EC-617cd66c79,CAMO Safety Report,Technical Safety,CAMO - Incorrect Data,Maintenance Work Not Recorded
+EC-acd6436615,CAMO Safety Report,Technical Safety,CAMO - Incorrect Data,Missing Information - No Task Cards/Parts/Any Other Missing Data
+EC-d2dedf6bba,CAMO Safety Report,Technical Safety,CAMO - Incorrect Data,Parts Interchangeability
+EC-e90cca0998,CAMO Safety Report,Technical Safety,CAMO - Maintenance Documentation,Documentation Missing or Not Available
+EC-206c71d577,CAMO Safety Report,Technical Safety,CAMO - Maintenance Documentation,Errors in Etcs
+EC-44700634be,CAMO Safety Report,Technical Safety,CAMO - Maintenance Documentation,Errors in Maintenance Documentation - Other
+EC-f705156a70,CAMO Safety Report,Technical Safety,CAMO - Maintenance Documentation,"Errors in OEM Documentation (AMM, IPC, etc…)"
+EC-73940eb67f,CAMO Safety Report,Technical Safety,CAMO - Maintenance Documentation,Errors in STC Documentation (Supplements)
+EC-7774edb1ab,CAMO Safety Report,Technical Safety,CAMO - Maintenance Documentation,Errors in Task Cards
+EC-b8e8ea6ea0,CAMO Safety Report,Technical Safety,CAMO - Maintenance Planning,Defect Rectification and Troubleshooting
+EC-0073ba27c3,CAMO Safety Report,Technical Safety,CAMO - Maintenance Planning,Long-Term Planning - Non-Scheduled Maintenance
+EC-d4cd0aee64,CAMO Safety Report,Technical Safety,CAMO - Maintenance Planning,Long-Term Planning - Scheduled Maintenance
+EC-e1f6b0c48d,CAMO Safety Report,Technical Safety,CAMO - Maintenance Planning,Overdue Maintenance
+EC-6cda0e6fd2,CAMO Safety Report,Technical Safety,CAMO - Maintenance Planning,Planning Errors - Other
+EC-55705185a4,CAMO Safety Report,Technical Safety,CAMO - Maintenance Planning,Short-Term Planning - Non-Scheduled Maintenance
+EC-3cc71f5011,CAMO Safety Report,Technical Safety,CAMO - Maintenance Planning,Short-Term Planning - Scheduled Maintenance
+EC-e9588f4134,CAMO Safety Report,Technical Safety,CAMO - Procedures,Continuing Airworthiness Management Exposition (CAME)
+EC-8cdf6e3d9e,CAMO Safety Report,Technical Safety,CAMO - Procedures,Engineering Procedures EPD/DAEP
+EC-495a6ba152,CAMO Safety Report,Technical Safety,CAMO - Procedures,Incorrect Forms
+EC-d4d5ed862c,CAMO Safety Report,Technical Safety,CAMO - Procedures,Procedures - Other
+EC-e8ad8a665b,General Safety Concern,Cabin Safety,Hazard Identification,Hazard Identification
+EC-1a738d223c,General Safety Concern,Cargo Safety,Hazard Identification,Hazard Identification
+EC-1bb1ba5728,General Safety Concern,Flight Safety,Hazard Identification,Hazard Identification
+EC-455fe33058,General Safety Concern,Ground Safety,Hazard Identification,Hazard Identification
+EC-f7a0ae8099,General Safety Concern,OCC Safety,Hazard Identification,Hazard Identification
+EC-344f1e498b,General Safety Concern,Security,Hazard Identification,Hazard Identification
+EC-341dd7c75a,General Safety Concern,Technical Safety,Hazard Identification,Hazard Identification
+EC-2e81665e02,General Safety Concern,Training,Hazard Identification,Hazard Identification
+EC-959ab87756,Ground & Cargo Safety Report,Cargo Safety,Cargo Handling,Cargo Handling - Other
+EC-e28d9f491e,Ground & Cargo Safety Report,Cargo Safety,Cargo Handling,Special Cargo Handling
+EC-b43658c79e,Ground & Cargo Safety Report,Cargo Safety,Cargo Handling,ULD - Build Up
+EC-3be0520d74,Ground & Cargo Safety Report,Cargo Safety,Cargo Handling,ULD - Ramp/ULD Issues
+EC-14e7573559,Ground & Cargo Safety Report,Cargo Safety,Cargo Trucking,Cargo Trucking - Other
+EC-cf1f0da44b,Ground & Cargo Safety Report,Cargo Safety,Cargo Trucking,Damage or Leaking Packages
+EC-aa599576c5,Ground & Cargo Safety Report,Cargo Safety,Cargo Trucking,Improperly Loaded/Secured
+EC-66a76cee49,Ground & Cargo Safety Report,Cargo Safety,Cargo Trucking,Incorrect Handling
+EC-895bacc0ec,Ground & Cargo Safety Report,Cargo Safety,Cargo Trucking,Incorrect Segregation
+EC-88ebf38114,Ground & Cargo Safety Report,Cargo Safety,Cargo Trucking,Incorrect Strapping
+EC-dc070b7ce1,Ground & Cargo Safety Report,Cargo Safety,Cargo Trucking,Spillage
+EC-860bf3a634,Ground & Cargo Safety Report,Cargo Safety,Dangerous Goods,Cargo - Misdeclared/Undeclared/Hidden
+EC-2e8db0aac4,Ground & Cargo Safety Report,Cargo Safety,Dangerous Goods,Cargo Handling Failure - Incorrect Documentation
+EC-f5306760e8,Ground & Cargo Safety Report,Cargo Safety,Dangerous Goods,Cargo Handling Failure - Incorrect Label/Marking
+EC-b3c33c03f7,Ground & Cargo Safety Report,Cargo Safety,Dangerous Goods,Cargo Handling Failure - Incorrect Loading
+EC-e05ba37ca4,Ground & Cargo Safety Report,Cargo Safety,Dangerous Goods,Cargo Handling Failure - Incorrect Packaging
+EC-41569dcab3,Ground & Cargo Safety Report,Cargo Safety,Dangerous Goods,Cargo Handling Failure - Incorrect Segregation
+EC-e5d28a19bf,Ground & Cargo Safety Report,Cargo Safety,Dangerous Goods,Dangerous Goods - Other
+EC-fd7c7735e8,Ground & Cargo Safety Report,Cargo Safety,Dangerous Goods,Mail - Misdeclared/Undeclared/Hidden
+EC-046302173d,Ground & Cargo Safety Report,Cargo Safety,Dangerous Goods,Operator Variations
+EC-4c442716e4,Ground & Cargo Safety Report,Cargo Safety,Dangerous Goods,Shipment - Damaged
+EC-dd08894d56,Ground & Cargo Safety Report,Cargo Safety,Dangerous Goods,Shipment - Leak/Spill
+EC-f939f7e2c5,Ground & Cargo Safety Report,Cargo Safety,Mail Handling,Mail Handling
+EC-99c50d99a7,Ground & Cargo Safety Report,Cargo Safety,Mail Handling,Mail Handling - Other
+EC-fc104c5bf5,Ground & Cargo Safety Report,Cargo Safety,Training,Training
+EC-226d23a683,Ground & Cargo Safety Report,Ground Safety,Access to Aircraft,Access to Aircraft - Other
+EC-9af965706f,Ground & Cargo Safety Report,Ground Safety,Access to Aircraft,Aircraft Steps
+EC-94e45d3f2a,Ground & Cargo Safety Report,Ground Safety,Aircraft Ground Damage,Aircraft Damage - Found
+EC-130ad49928,Ground & Cargo Safety Report,Ground Safety,Aircraft Ground Damage,Aircraft Damaged by Vehicle/Equipment
+EC-b46b4109de,Ground & Cargo Safety Report,Ground Safety,Aircraft Handling,Air Conditioning
+EC-c903bce7d2,Ground & Cargo Safety Report,Ground Safety,Aircraft Handling,Air Start
+EC-f0a3642a6c,Ground & Cargo Safety Report,Ground Safety,Aircraft Handling,Aircraft Door Operation
+EC-96e8f4fd7c,Ground & Cargo Safety Report,Ground Safety,Aircraft Handling,Aircraft Handling - Other
+EC-c4d5417b71,Ground & Cargo Safety Report,Ground Safety,Aircraft Handling,Ballast
+EC-5a07da6035,Ground & Cargo Safety Report,Ground Safety,Aircraft Handling,Chocking
+EC-2a0e963531,Ground & Cargo Safety Report,Ground Safety,Aircraft Handling,Coning
+EC-51070d85f4,Ground & Cargo Safety Report,Ground Safety,Aircraft Handling,Control Loading System (CLS)
+EC-3a5147781a,Ground & Cargo Safety Report,Ground Safety,Aircraft Handling,Engine Covers
+EC-d8ccf05320,Ground & Cargo Safety Report,Ground Safety,Aircraft Handling,Engine Hazard
+EC-fca962c3c9,Ground & Cargo Safety Report,Ground Safety,Aircraft Handling,FBO - Ground Equipment Unsecure
+EC-56acc0bad7,Ground & Cargo Safety Report,Ground Safety,Aircraft Handling,FBO - Ground Equipment/Vehicle Collision with Aircraft
+EC-9f89094235,Ground & Cargo Safety Report,Ground Safety,Aircraft Handling,FBO - Ground Equipment/Vehicle Collision with Other (Non-Aircraft)
+EC-ca66a27179,Ground & Cargo Safety Report,Ground Safety,Aircraft Handling,FBO - Ground Power
+EC-aa1dde7112,Ground & Cargo Safety Report,Ground Safety,Aircraft Handling,FBO - Incorrectly Positioned Ground Equipment
+EC-9a62b703bd,Ground & Cargo Safety Report,Ground Safety,Aircraft Handling,FBO - Other
+EC-ac57477561,Ground & Cargo Safety Report,Ground Safety,Aircraft Handling,FBO Inside Safety Area
+EC-42086f3625,Ground & Cargo Safety Report,Ground Safety,Aircraft Handling,FBO Operation (Near the Aircraft)
+EC-f01c7579bb,Ground & Cargo Safety Report,Ground Safety,Aircraft Handling,Foreign Object Debris (FOD)
+EC-193e6fc38f,Ground & Cargo Safety Report,Ground Safety,Aircraft Handling,Gear Pins
+EC-231a5dc340,Ground & Cargo Safety Report,Ground Safety,Aircraft Handling,GSE - Ground Equipment Unsecure
+EC-f2ff1296ae,Ground & Cargo Safety Report,Ground Safety,Aircraft Handling,GSE - Ground Equipment/Vehicle Collision with Aircraft
+EC-66500d09e5,Ground & Cargo Safety Report,Ground Safety,Aircraft Handling,GSE - Ground Equipment/Vehicle Collision with Other (Non-Aircraft)
+EC-93da99b10b,Ground & Cargo Safety Report,Ground Safety,Aircraft Handling,GSE - Ground Power
+EC-61c0465dff,Ground & Cargo Safety Report,Ground Safety,Aircraft Handling,GSE - Incorrectly Positioned Ground Equipment
+EC-e470c9158a,Ground & Cargo Safety Report,Ground Safety,Aircraft Handling,GSE - Inside Safety Area
+EC-ee276af805,Ground & Cargo Safety Report,Ground Safety,Aircraft Handling,GSE - Operation (Near the Aircraft)
+EC-878a3ff718,Ground & Cargo Safety Report,Ground Safety,Aircraft Handling,GSE - Other
+EC-43286557a0,Ground & Cargo Safety Report,Ground Safety,Aircraft Handling,Hold Locks
+EC-5317d3eb7d,Ground & Cargo Safety Report,Ground Safety,Aircraft Handling,Incorrect Data
+EC-50ba5c2f78,Ground & Cargo Safety Report,Ground Safety,Aircraft Handling,Marshalling/Wingwalkers
+EC-319a5a35b9,Ground & Cargo Safety Report,Ground Safety,Aircraft Handling,Pre-Arrival Actions
+EC-83cf690d07,Ground & Cargo Safety Report,Ground Safety,Aircraft Handling,Ramp/Apron Spills
+EC-8ff940eabd,Ground & Cargo Safety Report,Ground Safety,Aircraft Handling,Staff Approach Aircraft with Anti-Collision Beacon Illuminated
+EC-ab749f27aa,Ground & Cargo Safety Report,Ground Safety,Aircraft Handling,Stand Obstruction
+EC-db3eeb8b97,Ground & Cargo Safety Report,Ground Safety,Aircraft Handling,Unserviceable Vehicle
+EC-eac4bf9929,Ground & Cargo Safety Report,Ground Safety,Aircraft Handling,Vehicle Operating Standards
+EC-6e3ebfbaa9,Ground & Cargo Safety Report,Ground Safety,Aircraft Loading/Unloading,A/C Lock Broken
+EC-34dc9817a9,Ground & Cargo Safety Report,Ground Safety,Aircraft Loading/Unloading,A/C Lock Missing
+EC-e3cde3bec6,Ground & Cargo Safety Report,Ground Safety,Aircraft Loading/Unloading,A/C Lock(s) Broken During Loading
+EC-7c181be2c8,Ground & Cargo Safety Report,Ground Safety,Aircraft Loading/Unloading,Aircraft Loading/Unloading - Other
+EC-60da32f2ae,Ground & Cargo Safety Report,Ground Safety,Aircraft Loading/Unloading,Ballast
+EC-8dd5ae8aec,Ground & Cargo Safety Report,Ground Safety,Aircraft Loading/Unloading,Cargo Damage (Non DGO)
+EC-dbcf5e4fcc,Ground & Cargo Safety Report,Ground Safety,Aircraft Loading/Unloading,Cargo Locks Not Secure - Main Locks
+EC-5f5ac45599,Ground & Cargo Safety Report,Ground Safety,Aircraft Loading/Unloading,Cargo Locks Not Secure - Side Locks
+EC-efd90c8410,Ground & Cargo Safety Report,Ground Safety,Aircraft Loading/Unloading,Cargo Nets Not Secure
+EC-9992b7ae0f,Ground & Cargo Safety Report,Ground Safety,Aircraft Loading/Unloading,Load Error - Loading Not in Accordance with Load Sequence
+EC-9e7570e8d2,Ground & Cargo Safety Report,Ground Safety,Aircraft Loading/Unloading,Load Error - Lower Cargo Deck - Load in Wrong Position
+EC-fbd0aed0a9,Ground & Cargo Safety Report,Ground Safety,Aircraft Loading/Unloading,Load Error - Lower Cargo Deck - Other
+EC-31bc4f1636,Ground & Cargo Safety Report,Ground Safety,Aircraft Loading/Unloading,Load Error - Lower Cargo Deck - Weight Difference
+EC-949b74572b,Ground & Cargo Safety Report,Ground Safety,Aircraft Loading/Unloading,Load Error - Main Cargo Deck - Load in Wrong Position
+EC-51b1b5ad08,Ground & Cargo Safety Report,Ground Safety,Aircraft Loading/Unloading,Load Error - Main Cargo Deck - Other
+EC-8d1b8c2816,Ground & Cargo Safety Report,Ground Safety,Aircraft Loading/Unloading,Load Error - Main Cargo Deck - Weight Difference
+EC-c34d317662,Ground & Cargo Safety Report,Ground Safety,Aircraft Loading/Unloading,Load Found from Previous Sector
+EC-e5cc2c5d42,Ground & Cargo Safety Report,Ground Safety,Aircraft Loading/Unloading,Loading Errors
+EC-a0a8217c1b,Ground & Cargo Safety Report,Ground Safety,Aircraft Loading/Unloading,Loading Irregularity
+EC-254fd3968c,Ground & Cargo Safety Report,Ground Safety,Aircraft Loading/Unloading,Loading Paperwork - Loadplan/Loadsheet
+EC-3bb1cdcd49,Ground & Cargo Safety Report,Ground Safety,Aircraft Loading/Unloading,Loading Paperwork - Locks Up Certificate
+EC-e12879fd24,Ground & Cargo Safety Report,Ground Safety,Aircraft Loading/Unloading,Loading Paperwork - Other
+EC-5a299ee296,Ground & Cargo Safety Report,Ground Safety,Aircraft Loading/Unloading,SOP Not Followed (Not Load Error)
+EC-70136cc786,Ground & Cargo Safety Report,Ground Safety,Aircraft Loading/Unloading,ULD - Build Up
+EC-4244780134,Ground & Cargo Safety Report,Ground Safety,Aircraft Loading/Unloading,ULD - Damage
+EC-4991287e25,Ground & Cargo Safety Report,Ground Safety,Aircraft Loading/Unloading,ULD - Loading/Offloading
+EC-e4512f4807,Ground & Cargo Safety Report,Ground Safety,Aircraft Loading/Unloading,ULD - Missing Stud
+EC-261f2b2628,Ground & Cargo Safety Report,Ground Safety,Aircraft Loading/Unloading,ULD - Net Unsecured
+EC-a0ac0bc3b7,Ground & Cargo Safety Report,Ground Safety,Aircraft Loading/Unloading,ULD - Other
+EC-5b1fca4ab7,Ground & Cargo Safety Report,Ground Safety,Aircraft Loading/Unloading,ULD - Ramp/ULD Issues
+EC-25c8990c60,Ground & Cargo Safety Report,Ground Safety,Aircraft Loading/Unloading,Uncommanded Movement
+EC-aa95133180,Ground & Cargo Safety Report,Ground Safety,Aircraft Loading/Unloading,Uncontained Shipment Spills
+EC-15192262c4,Ground & Cargo Safety Report,Ground Safety,Aircraft Pushback/Towing,Aircraft Pushback/Towing - Other
+EC-746b82c8dd,Ground & Cargo Safety Report,Ground Safety,Aircraft Pushback/Towing,Communication Failure
+EC-883857cecb,Ground & Cargo Safety Report,Ground Safety,Aircraft Pushback/Towing,Engine Start Up Procedures
+EC-8ac1290547,Ground & Cargo Safety Report,Ground Safety,Aircraft Pushback/Towing,Pushback Procedural Error
+EC-610736f1a6,Ground & Cargo Safety Report,Ground Safety,Aircraft Pushback/Towing,Steering/Ground Lock Pin
+EC-dd73ce4bed,Ground & Cargo Safety Report,Ground Safety,Aircraft Pushback/Towing,Struck by Pushed/Towed Aircraft
+EC-7c5a566c38,Ground & Cargo Safety Report,Ground Safety,Aircraft Pushback/Towing,Towbar Shear Pin Failed
+EC-fc8572957d,Ground & Cargo Safety Report,Ground Safety,Aircraft Pushback/Towing,Undercarriage Pin Found Installed
+EC-8c6c072595,Ground & Cargo Safety Report,Ground Safety,Aircraft Pushback/Towing,Wing Struck Object While on Tow
+EC-d55d9c03a9,Ground & Cargo Safety Report,Ground Safety,Aircraft Servicing,Aircraft Anti-Icing/De-Icing
+EC-a575c08ef7,Ground & Cargo Safety Report,Ground Safety,Aircraft Servicing,Aircraft Cleaning/Disinfection
+EC-650b56ac5a,Ground & Cargo Safety Report,Ground Safety,Aircraft Servicing,Aircraft Servicing - Other
+EC-984c5ab0b3,Ground & Cargo Safety Report,Ground Safety,Aircraft Servicing,Electronic - Defective Vehicle/Equipment
+EC-33a42bee18,Ground & Cargo Safety Report,Ground Safety,Aircraft Servicing,Electronic - Other
+EC-62055b73f0,Ground & Cargo Safety Report,Ground Safety,Aircraft Servicing,Electronic - Procedural Error
+EC-9915eb7d4a,Ground & Cargo Safety Report,Ground Safety,Aircraft Servicing,Electronic - Spillage
+EC-017afa37d5,Ground & Cargo Safety Report,Ground Safety,Aircraft Servicing,External Wash
+EC-c242ba647e,Ground & Cargo Safety Report,Ground Safety,Aircraft Servicing,Toilet Service
+EC-d44ccc9e7d,Ground & Cargo Safety Report,Ground Safety,Aircraft Servicing,Water Service
+EC-556770e94f,Ground & Cargo Safety Report,Ground Safety,Airport Management,Airport Management - Other
+EC-873e11c2ad,Ground & Cargo Safety Report,Ground Safety,Airport Management,Bridge Serviceability
+EC-0709aa4b40,Ground & Cargo Safety Report,Ground Safety,Airport Management,Bridge/Fixed Ground Power
+EC-00c2033195,Ground & Cargo Safety Report,Ground Safety,Airport Management,Bridge/PCA
+EC-6ff5605219,Ground & Cargo Safety Report,Ground Safety,Airport Management,Parking Guidance Control
+EC-32e010aefe,Ground & Cargo Safety Report,Ground Safety,Airport Management,Ramp - Contamination
+EC-dc43702574,Ground & Cargo Safety Report,Ground Safety,Airport Management,Ramp - Markings
+EC-1497cf7d62,Ground & Cargo Safety Report,Ground Safety,Baggage Handling,Baggage Acceptance
+EC-b255565de7,Ground & Cargo Safety Report,Ground Safety,Baggage Handling,Baggage Handling - Other
+EC-915ceba49c,Ground & Cargo Safety Report,Ground Safety,Baggage Handling,Baggage Loading/Offloading
+EC-57bce51919,Ground & Cargo Safety Report,Ground Safety,Dangerous Goods,Baggage - Misdeclared/Undeclared/Hidden
+EC-9ca03bb850,Ground & Cargo Safety Report,Ground Safety,Dangerous Goods,Cargo - Misdeclared/Undeclared/Hidden
+EC-fe815c32ca,Ground & Cargo Safety Report,Ground Safety,Dangerous Goods,Damaged/Leaking Shipment - Damaged Shipment
+EC-d394ef6ab0,Ground & Cargo Safety Report,Ground Safety,Dangerous Goods,Damaged/Leaking Shipment - Leaking Shipment
+EC-4198fc92ee,Ground & Cargo Safety Report,Ground Safety,Dangerous Goods,Dangerous Goods - Other
+EC-c3d1777e00,Ground & Cargo Safety Report,Ground Safety,Dangerous Goods,Ground Handling Failure - Incorrect Documentation
+EC-611cbb16a8,Ground & Cargo Safety Report,Ground Safety,Dangerous Goods,Ground Handling Failure - Incorrect Label/Marking
+EC-a57af99df8,Ground & Cargo Safety Report,Ground Safety,Dangerous Goods,Ground Handling Failure - Incorrect Loading
+EC-27e963d69f,Ground & Cargo Safety Report,Ground Safety,Dangerous Goods,Ground Handling Failure - Incorrect Packaging
+EC-e2be5e3b93,Ground & Cargo Safety Report,Ground Safety,Dangerous Goods,Ground Handling Failure - Incorrect Paperwork (Excluding NOTOC) - AWB
+EC-1c851786b9,Ground & Cargo Safety Report,Ground Safety,Dangerous Goods,Ground Handling Failure - Incorrect Separation/Segregation
+EC-b8c93a516b,Ground & Cargo Safety Report,Ground Safety,Dangerous Goods,Mail - Misdeclared/Undeclared/Hidden
+EC-da0eb5bd72,Ground & Cargo Safety Report,Ground Safety,Dangerous Goods,NOTOC Failure - Incorrect Paperwork
+EC-dd0c1d46fd,Ground & Cargo Safety Report,Ground Safety,Dangerous Goods,NOTOC Failure - Other
+EC-b7e5964c9b,Ground & Cargo Safety Report,Ground Safety,Dangerous Goods,Operator Approval
+EC-700f66c5fb,Ground & Cargo Safety Report,Ground Safety,Dangerous Goods,Operator Variations
+EC-603ac0167b,Ground & Cargo Safety Report,Ground Safety,Dangerous Goods,Shipment - Damaged
+EC-8e3d24ade6,Ground & Cargo Safety Report,Ground Safety,Dangerous Goods,Shipment - Leak/Spill
+EC-2372cac813,Ground & Cargo Safety Report,Ground Safety,Dangerous Goods,Suspected DGO - Confirmed Not Hidden DGO
+EC-f8c6baa68b,Ground & Cargo Safety Report,Ground Safety,Dangerous Goods,Suspected DGO - Pending Confirmation
+EC-4502ac25e3,Ground & Cargo Safety Report,Ground Safety,Dangerous Goods,Suspected DGO - Unable to Confirm
+EC-513704c54b,Ground & Cargo Safety Report,Ground Safety,Ground Handling Service Standard,Aircraft Anti-Icing/De-Icing
+EC-860d30265c,Ground & Cargo Safety Report,Ground Safety,Ground Handling Service Standard,Aircraft Chocking
+EC-b682c6ab23,Ground & Cargo Safety Report,Ground Safety,Ground Handling Service Standard,Aircraft Cleaning/Disinfection
+EC-4a7b70b8d8,Ground & Cargo Safety Report,Ground Safety,Ground Handling Service Standard,Boarding Bridge and Stairs
+EC-74eb2a14b0,Ground & Cargo Safety Report,Ground Safety,Ground Handling Service Standard,Catering
+EC-72c05ec0e0,Ground & Cargo Safety Report,Ground Safety,Ground Handling Service Standard,Ground Handling Service Standard - Other
+EC-5decb44092,Ground & Cargo Safety Report,Ground Safety,Ground Handling Service Standard,Marshalling/Wingwalkers
+EC-8145c10a33,Ground & Cargo Safety Report,Ground Safety,Ground Handling Service Standard,Person(s) Without High Visibility Vest
+EC-61784ee00c,Ground & Cargo Safety Report,Ground Safety,Ground Handling Service Standard,PRM Assistance
+EC-22d9c0024f,Ground & Cargo Safety Report,Ground Safety,Ground Handling Service Standard,Ramp Handling
+EC-f57ae11c4d,Ground & Cargo Safety Report,Ground Safety,Ground Handling Service Standard,Toilet and Water Servicing
+EC-6a2f1ae9de,Ground & Cargo Safety Report,Ground Safety,Load Control,Communications with Load Control
+EC-3a5a240a7d,Ground & Cargo Safety Report,Ground Safety,Load Control,Load Control - Other
+EC-39af8c69ac,Ground & Cargo Safety Report,Ground Safety,Load Control,Planning of Loadsheet and LIR
+EC-f6d23e915a,Ground & Cargo Safety Report,Ground Safety,Load Control,Production of Loadsheet and LIR
+EC-a8b9602b31,Ground & Cargo Safety Report,Ground Safety,Passenger Handling,Passenger Acceptance
+EC-3904cae57c,Ground & Cargo Safety Report,Ground Safety,Passenger Handling,Passenger Boarding/Gate
+EC-73fcf2a3f7,Ground & Cargo Safety Report,Ground Safety,Passenger Handling,Passenger Disembarkation
+EC-e183c03516,Ground & Cargo Safety Report,Ground Safety,Passenger Handling,Passenger Guidance - Apron
+EC-f9b76b2f58,Ground & Cargo Safety Report,Ground Safety,Passenger Handling,Passenger Handling - Other
+EC-80b7fa7352,Ground & Cargo Safety Report,Ground Safety,Passenger Handling,Passenger Transportation
+EC-9e6d233412,Ground & Cargo Safety Report,Ground Safety,Training,Training
+EC-c1763dc145,Ground & Cargo Safety Report,Other,Human Factors/Confidential Report,Human Factors
+EC-390245105b,Ground & Cargo Safety Report,Other,Miscellaneous,Miscellaneous
+EC-62056fd835,Health & Safety Report,Boilers/Pressure Vessels,Accident,Damage That Results in Fire
+EC-e47171dbce,Health & Safety Report,Boilers/Pressure Vessels,Accident,Damage to an Elevating Device
+EC-bdeefded5e,Health & Safety Report,Boilers/Pressure Vessels,Accident,Death of an Employee
+EC-5cf61a185d,Health & Safety Report,Boilers/Pressure Vessels,Accident,Explosion
+EC-e75a5ff186,Health & Safety Report,Boilers/Pressure Vessels,Accident,Permanent Impairment of A Body Function of an Employee
+EC-c17298ad6f,Health & Safety Report,Boilers/Pressure Vessels,Accident,Permanent or Temporary Disabling Injury
+EC-3092681cc4,Health & Safety Report,Boilers/Pressure Vessels,Hazard,"Risk of Boiler or Pressure Vessel, or Elevating Device Is Damaged"
+EC-6fd3700a75,Health & Safety Report,Boilers/Pressure Vessels,Hazard,Risk of Damage to an Elevating Device
+EC-9f026f801e,Health & Safety Report,Boilers/Pressure Vessels,Hazard,Risk of Damage to Boiler/Pressure Vessel
+EC-ab03a94b2e,Health & Safety Report,Boilers/Pressure Vessels,Hazard,Risk of Death
+EC-57695d853f,Health & Safety Report,Boilers/Pressure Vessels,Hazard,Risk of Disabling Injuries (Temporary or Permanent)
+EC-4096e862ae,Health & Safety Report,Boilers/Pressure Vessels,Hazard,Risk of Explosion
+EC-3f4d9eab03,Health & Safety Report,Boilers/Pressure Vessels,Hazard,Risk of Fire or Explosion
+EC-1963bb93de,Health & Safety Report,Boilers/Pressure Vessels,Hazard,Risk of First Aid
+EC-020ee29526,Health & Safety Report,Boilers/Pressure Vessels,Hazard,Risk of Minor Injury
+EC-07823735c8,Health & Safety Report,Boilers/Pressure Vessels,Hazard,Risk of Permanent Disabling Injury
+EC-4acdf575e5,Health & Safety Report,Boilers/Pressure Vessels,Hazard,Risk of Permanent Impairment of A Body Function
+EC-77d578e2dc,Health & Safety Report,Boilers/Pressure Vessels,Hazard,"Risk of Rescue, Revival or Other Emergency Procedures Required"
+EC-51f4cfc864,Health & Safety Report,Boilers/Pressure Vessels,Hazard,Risk of Shock/Toxic Atmosphere/Oxygen Deficient Atmosphere
+EC-90831d019e,Health & Safety Report,Boilers/Pressure Vessels,Incident,"Boiler or Pressure Vessel, or Elevating Device Is Damaged"
+EC-635e7977ce,Health & Safety Report,Boilers/Pressure Vessels,Incident,Disabling Injuries (Temporary or Permanent)
+EC-8e8e43cf50,Health & Safety Report,Boilers/Pressure Vessels,Incident,Fire
+EC-f403da4c94,Health & Safety Report,Boilers/Pressure Vessels,Incident,First Aid
+EC-d9d8a8c6ab,Health & Safety Report,Boilers/Pressure Vessels,Incident,Minor Injury
+EC-a001f41f28,Health & Safety Report,Boilers/Pressure Vessels,Incident,No Injuries
+EC-f255d5f6d1,Health & Safety Report,Boilers/Pressure Vessels,Incident,"Rescue, Revival or Other Similar Emergency Procedures"
+EC-40a182f7fb,Health & Safety Report,Boilers/Pressure Vessels,Incident,Shock/Toxic Atmosphere/Oxygen Deficient Atmosphere
+EC-6266db5164,Health & Safety Report,Boilers/Pressure Vessels,Non-Safety,Opportunity for Non-Safety Related Improvement
+EC-7fbe85407c,Health & Safety Report,Building,Accident,Damage That Results in Fire
+EC-006428632a,Health & Safety Report,Building,Accident,Damage to an Elevating Device
+EC-d81aaba719,Health & Safety Report,Building,Accident,Death of an Employee
+EC-441ef4eccc,Health & Safety Report,Building,Accident,Explosion
+EC-3f19f079ce,Health & Safety Report,Building,Accident,Permanent Impairment of A Body Function of an Employee
+EC-07a02a4a19,Health & Safety Report,Building,Accident,Permanent or Temporary Disabling Injury
+EC-5617e46bfe,Health & Safety Report,Building,Hazard,"Risk of Boiler or Pressure Vessel, or Elevating Device Is Damaged"
+EC-0ba9e5c65f,Health & Safety Report,Building,Hazard,Risk of Damage to an Elevating Device
+EC-bab486cf03,Health & Safety Report,Building,Hazard,Risk of Damage to Boiler/Pressure Vessel
+EC-eb064bff1c,Health & Safety Report,Building,Hazard,Risk of Death
+EC-579b1de1da,Health & Safety Report,Building,Hazard,Risk of Disabling Injuries (Temporary or Permanent)
+EC-8694cb24f5,Health & Safety Report,Building,Hazard,Risk of Explosion
+EC-bbf10d65dd,Health & Safety Report,Building,Hazard,Risk of Fire or Explosion
+EC-feaf18a02f,Health & Safety Report,Building,Hazard,Risk of First Aid
+EC-f426d83304,Health & Safety Report,Building,Hazard,Risk of Minor Injury
+EC-92270df4e4,Health & Safety Report,Building,Hazard,Risk of Permanent Disabling Injury
+EC-049a5572ae,Health & Safety Report,Building,Hazard,Risk of Permanent Impairment of A Body Function
+EC-c8a105de8a,Health & Safety Report,Building,Hazard,"Risk of Rescue, Revival or Other Emergency Procedures Required"
+EC-33619eb1ee,Health & Safety Report,Building,Hazard,Risk of Shock/Toxic Atmosphere/Oxygen Deficient Atmosphere
+EC-213a496624,Health & Safety Report,Building,Incident,"Boiler or Pressure Vessel, or Elevating Device Is Damaged"
+EC-def9dcb7cc,Health & Safety Report,Building,Incident,Disabling Injuries (Temporary or Permanent)
+EC-229eb3e19a,Health & Safety Report,Building,Incident,Fire
+EC-9054f41285,Health & Safety Report,Building,Incident,First Aid
+EC-38a502ea71,Health & Safety Report,Building,Incident,Minor Injury
+EC-405b2ebb7e,Health & Safety Report,Building,Incident,No Injuries
+EC-aabf49843a,Health & Safety Report,Building,Incident,"Rescue, Revival or Other Similar Emergency Procedures"
+EC-7d67f157ea,Health & Safety Report,Building,Incident,Shock/Toxic Atmosphere/Oxygen Deficient Atmosphere
+EC-1779f5734c,Health & Safety Report,Building,Non-Safety,Opportunity for Non-Safety Related Improvement
+EC-6e2ca1ac5b,Health & Safety Report,Confined Spaces,Accident,Damage That Results in Fire
+EC-bc38fa4be2,Health & Safety Report,Confined Spaces,Accident,Damage to an Elevating Device
+EC-036789b980,Health & Safety Report,Confined Spaces,Accident,Death of an Employee
+EC-6c87a6c6c5,Health & Safety Report,Confined Spaces,Accident,Explosion
+EC-eef23bab04,Health & Safety Report,Confined Spaces,Accident,Permanent Impairment of A Body Function of an Employee
+EC-cc5a524ebe,Health & Safety Report,Confined Spaces,Accident,Permanent or Temporary Disabling Injury
+EC-6b849dd1d4,Health & Safety Report,Confined Spaces,Hazard,"Risk of Boiler or Pressure Vessel, or Elevating Device Is Damaged"
+EC-01b56b1958,Health & Safety Report,Confined Spaces,Hazard,Risk of Damage to an Elevating Device
+EC-1183d17ca0,Health & Safety Report,Confined Spaces,Hazard,Risk of Damage to Boiler/Pressure Vessel
+EC-a97a3b6a20,Health & Safety Report,Confined Spaces,Hazard,Risk of Death
+EC-36965f8cc9,Health & Safety Report,Confined Spaces,Hazard,Risk of Disabling Injuries (Temporary or Permanent)
+EC-2c2b7e512f,Health & Safety Report,Confined Spaces,Hazard,Risk of Explosion
+EC-5776cf6dc0,Health & Safety Report,Confined Spaces,Hazard,Risk of Fire or Explosion
+EC-24d96bdb87,Health & Safety Report,Confined Spaces,Hazard,Risk of First Aid
+EC-48cef900f4,Health & Safety Report,Confined Spaces,Hazard,Risk of Minor Injury
+EC-d2f65687fe,Health & Safety Report,Confined Spaces,Hazard,Risk of Permanent Disabling Injury
+EC-39a7fd95f3,Health & Safety Report,Confined Spaces,Hazard,Risk of Permanent Impairment of A Body Function
+EC-ee6f2bae43,Health & Safety Report,Confined Spaces,Hazard,"Risk of Rescue, Revival or Other Emergency Procedures Required"
+EC-14fe710720,Health & Safety Report,Confined Spaces,Hazard,Risk of Shock/Toxic Atmosphere/Oxygen Deficient Atmosphere
+EC-994789c0f0,Health & Safety Report,Confined Spaces,Incident,"Boiler or Pressure Vessel, or Elevating Device Is Damaged"
+EC-d8a9501d78,Health & Safety Report,Confined Spaces,Incident,Disabling Injuries (Temporary or Permanent)
+EC-64b3d10f6d,Health & Safety Report,Confined Spaces,Incident,Fire
+EC-d5111e8544,Health & Safety Report,Confined Spaces,Incident,First Aid
+EC-7e24008dba,Health & Safety Report,Confined Spaces,Incident,Minor Injury
+EC-a734443ffc,Health & Safety Report,Confined Spaces,Incident,No Injuries
+EC-98d56fed19,Health & Safety Report,Confined Spaces,Incident,"Rescue, Revival or Other Similar Emergency Procedures"
+EC-69463ac4f6,Health & Safety Report,Confined Spaces,Incident,Shock/Toxic Atmosphere/Oxygen Deficient Atmosphere
+EC-612b63188a,Health & Safety Report,Confined Spaces,Non-Safety,Opportunity for Non-Safety Related Improvement
+EC-fd71a8d933,Health & Safety Report,Electrical Safety,Accident,Damage That Results in Fire
+EC-1aa57192f0,Health & Safety Report,Electrical Safety,Accident,Damage to an Elevating Device
+EC-2ace575638,Health & Safety Report,Electrical Safety,Accident,Death of an Employee
+EC-85b90d22c4,Health & Safety Report,Electrical Safety,Accident,Explosion
+EC-58cfacf9ff,Health & Safety Report,Electrical Safety,Accident,Permanent Impairment of A Body Function of an Employee
+EC-cf3adf7c95,Health & Safety Report,Electrical Safety,Accident,Permanent or Temporary Disabling Injury
+EC-6a8416aa98,Health & Safety Report,Electrical Safety,Hazard,"Risk of Boiler or Pressure Vessel, or Elevating Device Is Damaged"
+EC-d3c1bf8ebf,Health & Safety Report,Electrical Safety,Hazard,Risk of Damage to an Elevating Device
+EC-61288f2b65,Health & Safety Report,Electrical Safety,Hazard,Risk of Damage to Boiler/Pressure Vessel
+EC-9eb43b51f4,Health & Safety Report,Electrical Safety,Hazard,Risk of Death
+EC-916936d911,Health & Safety Report,Electrical Safety,Hazard,Risk of Disabling Injuries (Temporary or Permanent)
+EC-d6d3c8a2eb,Health & Safety Report,Electrical Safety,Hazard,Risk of Explosion
+EC-77d7e0f859,Health & Safety Report,Electrical Safety,Hazard,Risk of Fire or Explosion
+EC-17015ff902,Health & Safety Report,Electrical Safety,Hazard,Risk of First Aid
+EC-7c975f0bc2,Health & Safety Report,Electrical Safety,Hazard,Risk of Minor Injury
+EC-c85a68e176,Health & Safety Report,Electrical Safety,Hazard,Risk of Permanent Disabling Injury
+EC-70cf719a3d,Health & Safety Report,Electrical Safety,Hazard,Risk of Permanent Impairment of A Body Function
+EC-b687e5bd8a,Health & Safety Report,Electrical Safety,Hazard,"Risk of Rescue, Revival or Other Emergency Procedures Required"
+EC-8c2bfd014e,Health & Safety Report,Electrical Safety,Hazard,Risk of Shock/Toxic Atmosphere/Oxygen Deficient Atmosphere
+EC-c7d2819e25,Health & Safety Report,Electrical Safety,Incident,"Boiler or Pressure Vessel, or Elevating Device Is Damaged"
+EC-ab4123d813,Health & Safety Report,Electrical Safety,Incident,Disabling Injuries (Temporary or Permanent)
+EC-7e51739213,Health & Safety Report,Electrical Safety,Incident,Fire
+EC-0db69ee3a6,Health & Safety Report,Electrical Safety,Incident,First Aid
+EC-59e05603d5,Health & Safety Report,Electrical Safety,Incident,Minor Injury
+EC-9e99dedf15,Health & Safety Report,Electrical Safety,Incident,No Injuries
+EC-d28e50bf4f,Health & Safety Report,Electrical Safety,Incident,"Rescue, Revival or Other Similar Emergency Procedures"
+EC-04fde12e50,Health & Safety Report,Electrical Safety,Incident,Shock/Toxic Atmosphere/Oxygen Deficient Atmosphere
+EC-d2440bbc02,Health & Safety Report,Electrical Safety,Non-Safety,Opportunity for Non-Safety Related Improvement
+EC-35e6da9755,Health & Safety Report,Elevating Devices,Accident,Damage That Results in Fire
+EC-24193d0eb8,Health & Safety Report,Elevating Devices,Accident,Damage to an Elevating Device
+EC-8753fc9b99,Health & Safety Report,Elevating Devices,Accident,Death of an Employee
+EC-3d520474a6,Health & Safety Report,Elevating Devices,Accident,Explosion
+EC-066b235b95,Health & Safety Report,Elevating Devices,Accident,Permanent Impairment of A Body Function of an Employee
+EC-3be3620d29,Health & Safety Report,Elevating Devices,Accident,Permanent or Temporary Disabling Injury
+EC-b611d5a4f5,Health & Safety Report,Elevating Devices,Hazard,"Risk of Boiler or Pressure Vessel, or Elevating Device Is Damaged"
+EC-0cc2f00f3d,Health & Safety Report,Elevating Devices,Hazard,Risk of Damage to an Elevating Device
+EC-fc76fbcfcc,Health & Safety Report,Elevating Devices,Hazard,Risk of Damage to Boiler/Pressure Vessel
+EC-6d815b7df1,Health & Safety Report,Elevating Devices,Hazard,Risk of Death
+EC-5a185d6dae,Health & Safety Report,Elevating Devices,Hazard,Risk of Disabling Injuries (Temporary or Permanent)
+EC-670a6c170b,Health & Safety Report,Elevating Devices,Hazard,Risk of Explosion
+EC-354360dfc9,Health & Safety Report,Elevating Devices,Hazard,Risk of Fire or Explosion
+EC-e20f9c2647,Health & Safety Report,Elevating Devices,Hazard,Risk of First Aid
+EC-d140aa1c3a,Health & Safety Report,Elevating Devices,Hazard,Risk of Minor Injury
+EC-3309a508f9,Health & Safety Report,Elevating Devices,Hazard,Risk of Permanent Disabling Injury
+EC-19786f49da,Health & Safety Report,Elevating Devices,Hazard,Risk of Permanent Impairment of A Body Function
+EC-b3944d817f,Health & Safety Report,Elevating Devices,Hazard,"Risk of Rescue, Revival or Other Emergency Procedures Required"
+EC-a0efd78509,Health & Safety Report,Elevating Devices,Hazard,Risk of Shock/Toxic Atmosphere/Oxygen Deficient Atmosphere
+EC-b90d52ef59,Health & Safety Report,Elevating Devices,Incident,"Boiler or Pressure Vessel, or Elevating Device Is Damaged"
+EC-3e4950200d,Health & Safety Report,Elevating Devices,Incident,Disabling Injuries (Temporary or Permanent)
+EC-ae7bf9015e,Health & Safety Report,Elevating Devices,Incident,Fire
+EC-40a8f1b566,Health & Safety Report,Elevating Devices,Incident,First Aid
+EC-3e067faf5a,Health & Safety Report,Elevating Devices,Incident,Minor Injury
+EC-dc22b65c57,Health & Safety Report,Elevating Devices,Incident,No Injuries
+EC-ee6190835a,Health & Safety Report,Elevating Devices,Incident,"Rescue, Revival or Other Similar Emergency Procedures"
+EC-77ecb4e89c,Health & Safety Report,Elevating Devices,Incident,Shock/Toxic Atmosphere/Oxygen Deficient Atmosphere
+EC-e1e6a8b14f,Health & Safety Report,Elevating Devices,Non-Safety,Opportunity for Non-Safety Related Improvement
+EC-be64227470,Health & Safety Report,Hazardous Substances,Accident,Damage That Results in Fire
+EC-bd14e7d544,Health & Safety Report,Hazardous Substances,Accident,Damage to an Elevating Device
+EC-f5942bfa94,Health & Safety Report,Hazardous Substances,Accident,Death of an Employee
+EC-03af938ebd,Health & Safety Report,Hazardous Substances,Accident,Explosion
+EC-a54bf6de4e,Health & Safety Report,Hazardous Substances,Accident,Permanent Impairment of A Body Function of an Employee
+EC-e7c3f9dde3,Health & Safety Report,Hazardous Substances,Accident,Permanent or Temporary Disabling Injury
+EC-3f2d016c7a,Health & Safety Report,Hazardous Substances,Hazard,"Risk of Boiler or Pressure Vessel, or Elevating Device Is Damaged"
+EC-31e20d17cd,Health & Safety Report,Hazardous Substances,Hazard,Risk of Damage to an Elevating Device
+EC-688f272882,Health & Safety Report,Hazardous Substances,Hazard,Risk of Damage to Boiler/Pressure Vessel
+EC-66331a01f7,Health & Safety Report,Hazardous Substances,Hazard,Risk of Death
+EC-c7c00cd6a8,Health & Safety Report,Hazardous Substances,Hazard,Risk of Disabling Injuries (Temporary or Permanent)
+EC-66c5a6e1a1,Health & Safety Report,Hazardous Substances,Hazard,Risk of Explosion
+EC-046540081a,Health & Safety Report,Hazardous Substances,Hazard,Risk of Fire or Explosion
+EC-1f24460911,Health & Safety Report,Hazardous Substances,Hazard,Risk of First Aid
+EC-f08e64f2c0,Health & Safety Report,Hazardous Substances,Hazard,Risk of Minor Injury
+EC-697f05ef2e,Health & Safety Report,Hazardous Substances,Hazard,Risk of Permanent Disabling Injury
+EC-54aaa9dd2f,Health & Safety Report,Hazardous Substances,Hazard,Risk of Permanent Impairment of A Body Function
+EC-c33221cec8,Health & Safety Report,Hazardous Substances,Hazard,"Risk of Rescue, Revival or Other Emergency Procedures Required"
+EC-276bd3d03d,Health & Safety Report,Hazardous Substances,Hazard,Risk of Shock/Toxic Atmosphere/Oxygen Deficient Atmosphere
+EC-03af233bf9,Health & Safety Report,Hazardous Substances,Incident,"Boiler or Pressure Vessel, or Elevating Device Is Damaged"
+EC-c803f73133,Health & Safety Report,Hazardous Substances,Incident,Disabling Injuries (Temporary or Permanent)
+EC-17cb8c87d5,Health & Safety Report,Hazardous Substances,Incident,Fire
+EC-e920f3e3c4,Health & Safety Report,Hazardous Substances,Incident,First Aid
+EC-1a9dff3c2e,Health & Safety Report,Hazardous Substances,Incident,Minor Injury
+EC-8b9b98ccce,Health & Safety Report,Hazardous Substances,Incident,No Injuries
+EC-e0b63586ea,Health & Safety Report,Hazardous Substances,Incident,"Rescue, Revival or Other Similar Emergency Procedures"
+EC-c94859fe15,Health & Safety Report,Hazardous Substances,Incident,Shock/Toxic Atmosphere/Oxygen Deficient Atmosphere
+EC-0249cc51b7,Health & Safety Report,Hazardous Substances,Non-Safety,Opportunity for Non-Safety Related Improvement
+EC-a17cb71501,Health & Safety Report,Levels of Sound,Accident,Damage That Results in Fire
+EC-3bb8a24933,Health & Safety Report,Levels of Sound,Accident,Damage to an Elevating Device
+EC-fe90735531,Health & Safety Report,Levels of Sound,Accident,Death of an Employee
+EC-67ff03250b,Health & Safety Report,Levels of Sound,Accident,Explosion
+EC-46d689d6cb,Health & Safety Report,Levels of Sound,Accident,Permanent Impairment of A Body Function of an Employee
+EC-7ad819b92a,Health & Safety Report,Levels of Sound,Accident,Permanent or Temporary Disabling Injury
+EC-97dbc838cc,Health & Safety Report,Levels of Sound,Hazard,"Risk of Boiler or Pressure Vessel, or Elevating Device Is Damaged"
+EC-50cad297c6,Health & Safety Report,Levels of Sound,Hazard,Risk of Damage to an Elevating Device
+EC-3c97b87b85,Health & Safety Report,Levels of Sound,Hazard,Risk of Damage to Boiler/Pressure Vessel
+EC-fbbc071952,Health & Safety Report,Levels of Sound,Hazard,Risk of Death
+EC-ca9c02a168,Health & Safety Report,Levels of Sound,Hazard,Risk of Disabling Injuries (Temporary or Permanent)
+EC-231557d6e5,Health & Safety Report,Levels of Sound,Hazard,Risk of Explosion
+EC-c615143823,Health & Safety Report,Levels of Sound,Hazard,Risk of Fire or Explosion
+EC-cf8be2b548,Health & Safety Report,Levels of Sound,Hazard,Risk of First Aid
+EC-a99e25a493,Health & Safety Report,Levels of Sound,Hazard,Risk of Minor Injury
+EC-b817be3ccc,Health & Safety Report,Levels of Sound,Hazard,Risk of Permanent Disabling Injury
+EC-511455c72e,Health & Safety Report,Levels of Sound,Hazard,Risk of Permanent Impairment of A Body Function
+EC-e69c0dcf38,Health & Safety Report,Levels of Sound,Hazard,"Risk of Rescue, Revival or Other Emergency Procedures Required"
+EC-23bca0cbc5,Health & Safety Report,Levels of Sound,Hazard,Risk of Shock/Toxic Atmosphere/Oxygen Deficient Atmosphere
+EC-6bab3e3158,Health & Safety Report,Levels of Sound,Incident,"Boiler or Pressure Vessel, or Elevating Device Is Damaged"
+EC-ce98deedcb,Health & Safety Report,Levels of Sound,Incident,Disabling Injuries (Temporary or Permanent)
+EC-5c12531ab3,Health & Safety Report,Levels of Sound,Incident,Fire
+EC-496069007b,Health & Safety Report,Levels of Sound,Incident,First Aid
+EC-d324c392f1,Health & Safety Report,Levels of Sound,Incident,Minor Injury
+EC-35956925e2,Health & Safety Report,Levels of Sound,Incident,No Injuries
+EC-fa281fe1ad,Health & Safety Report,Levels of Sound,Incident,"Rescue, Revival or Other Similar Emergency Procedures"
+EC-472cf5d59b,Health & Safety Report,Levels of Sound,Incident,Shock/Toxic Atmosphere/Oxygen Deficient Atmosphere
+EC-689cfa339f,Health & Safety Report,Levels of Sound,Non-Safety,Opportunity for Non-Safety Related Improvement
+EC-091135fb5e,Health & Safety Report,Lighting,Accident,Damage That Results in Fire
+EC-b9e6ef1070,Health & Safety Report,Lighting,Accident,Damage to an Elevating Device
+EC-4726b39ab2,Health & Safety Report,Lighting,Accident,Death of an Employee
+EC-d3a12cdc70,Health & Safety Report,Lighting,Accident,Explosion
+EC-b03e5f40c8,Health & Safety Report,Lighting,Accident,Permanent Impairment of A Body Function of an Employee
+EC-93ae3f56fe,Health & Safety Report,Lighting,Accident,Permanent or Temporary Disabling Injury
+EC-4af1f9bd45,Health & Safety Report,Lighting,Hazard,"Risk of Boiler or Pressure Vessel, or Elevating Device Is Damaged"
+EC-2ec0384b55,Health & Safety Report,Lighting,Hazard,Risk of Damage to an Elevating Device
+EC-19e07c7df6,Health & Safety Report,Lighting,Hazard,Risk of Damage to Boiler/Pressure Vessel
+EC-e48e51b19d,Health & Safety Report,Lighting,Hazard,Risk of Death
+EC-8b5ca6d834,Health & Safety Report,Lighting,Hazard,Risk of Disabling Injuries (Temporary or Permanent)
+EC-a03ef2a162,Health & Safety Report,Lighting,Hazard,Risk of Explosion
+EC-17c940801c,Health & Safety Report,Lighting,Hazard,Risk of Fire or Explosion
+EC-0ca3bd77db,Health & Safety Report,Lighting,Hazard,Risk of First Aid
+EC-786cb77f40,Health & Safety Report,Lighting,Hazard,Risk of Minor Injury
+EC-1733e63483,Health & Safety Report,Lighting,Hazard,Risk of Permanent Disabling Injury
+EC-0c28d67f19,Health & Safety Report,Lighting,Hazard,Risk of Permanent Impairment of A Body Function
+EC-0de205a92c,Health & Safety Report,Lighting,Hazard,"Risk of Rescue, Revival or Other Emergency Procedures Required"
+EC-ab8f11b99a,Health & Safety Report,Lighting,Hazard,Risk of Shock/Toxic Atmosphere/Oxygen Deficient Atmosphere
+EC-ffa1e13e28,Health & Safety Report,Lighting,Incident,"Boiler or Pressure Vessel, or Elevating Device Is Damaged"
+EC-7fcb87a568,Health & Safety Report,Lighting,Incident,Disabling Injuries (Temporary or Permanent)
+EC-9337e59ac2,Health & Safety Report,Lighting,Incident,Fire
+EC-950fcf7351,Health & Safety Report,Lighting,Incident,First Aid
+EC-6186af142f,Health & Safety Report,Lighting,Incident,Minor Injury
+EC-25b3a47ef8,Health & Safety Report,Lighting,Incident,No Injuries
+EC-5359bb0821,Health & Safety Report,Lighting,Incident,"Rescue, Revival or Other Similar Emergency Procedures"
+EC-39fcd87ce7,Health & Safety Report,Lighting,Incident,Shock/Toxic Atmosphere/Oxygen Deficient Atmosphere
+EC-6f26ea390d,Health & Safety Report,Lighting,Non-Safety,Opportunity for Non-Safety Related Improvement
+EC-503f9a5a68,Health & Safety Report,Materials Handling,Accident,Damage That Results in Fire
+EC-90e9ca546b,Health & Safety Report,Materials Handling,Accident,Damage to an Elevating Device
+EC-0dc3982d1a,Health & Safety Report,Materials Handling,Accident,Death of an Employee
+EC-94d744c2ad,Health & Safety Report,Materials Handling,Accident,Explosion
+EC-b99dad683b,Health & Safety Report,Materials Handling,Accident,Permanent Impairment of A Body Function of an Employee
+EC-1c979bfe52,Health & Safety Report,Materials Handling,Accident,Permanent or Temporary Disabling Injury
+EC-2bb7843dfa,Health & Safety Report,Materials Handling,Hazard,"Risk of Boiler or Pressure Vessel, or Elevating Device Is Damaged"
+EC-375dfe9a29,Health & Safety Report,Materials Handling,Hazard,Risk of Damage to an Elevating Device
+EC-d3cffd5685,Health & Safety Report,Materials Handling,Hazard,Risk of Damage to Boiler/Pressure Vessel
+EC-986237e422,Health & Safety Report,Materials Handling,Hazard,Risk of Death
+EC-e702c493a1,Health & Safety Report,Materials Handling,Hazard,Risk of Disabling Injuries (Temporary or Permanent)
+EC-2309c9b328,Health & Safety Report,Materials Handling,Hazard,Risk of Explosion
+EC-44cfc5c910,Health & Safety Report,Materials Handling,Hazard,Risk of Fire or Explosion
+EC-3bac38e119,Health & Safety Report,Materials Handling,Hazard,Risk of First Aid
+EC-40711a720b,Health & Safety Report,Materials Handling,Hazard,Risk of Minor Injury
+EC-7c2e382d63,Health & Safety Report,Materials Handling,Hazard,Risk of Permanent Disabling Injury
+EC-51a2264168,Health & Safety Report,Materials Handling,Hazard,Risk of Permanent Impairment of A Body Function
+EC-7e44835e22,Health & Safety Report,Materials Handling,Hazard,"Risk of Rescue, Revival or Other Emergency Procedures Required"
+EC-92edb81342,Health & Safety Report,Materials Handling,Hazard,Risk of Shock/Toxic Atmosphere/Oxygen Deficient Atmosphere
+EC-152c141991,Health & Safety Report,Materials Handling,Incident,"Boiler or Pressure Vessel, or Elevating Device Is Damaged"
+EC-7b2d659472,Health & Safety Report,Materials Handling,Incident,Disabling Injuries (Temporary or Permanent)
+EC-8467d164be,Health & Safety Report,Materials Handling,Incident,Fire
+EC-425d3af595,Health & Safety Report,Materials Handling,Incident,First Aid
+EC-76e955fc99,Health & Safety Report,Materials Handling,Incident,Minor Injury
+EC-d906186a73,Health & Safety Report,Materials Handling,Incident,No Injuries
+EC-e6d5051f7e,Health & Safety Report,Materials Handling,Incident,"Rescue, Revival or Other Similar Emergency Procedures"
+EC-25f916faf4,Health & Safety Report,Materials Handling,Incident,Shock/Toxic Atmosphere/Oxygen Deficient Atmosphere
+EC-b8d814b6f4,Health & Safety Report,Materials Handling,Non-Safety,Opportunity for Non-Safety Related Improvement
+EC-f4304d17f0,Health & Safety Report,Protection Equipment & Other Preventative Measures,Accident,Damage That Results in Fire
+EC-30d128f10c,Health & Safety Report,Protection Equipment & Other Preventative Measures,Accident,Damage to an Elevating Device
+EC-5af6ff6fef,Health & Safety Report,Protection Equipment & Other Preventative Measures,Accident,Death of an Employee
+EC-a0fe45b583,Health & Safety Report,Protection Equipment & Other Preventative Measures,Accident,Explosion
+EC-f0be5e757a,Health & Safety Report,Protection Equipment & Other Preventative Measures,Accident,Permanent Impairment of A Body Function of an Employee
+EC-48c1d09b84,Health & Safety Report,Protection Equipment & Other Preventative Measures,Accident,Permanent or Temporary Disabling Injury
+EC-71a14b4d59,Health & Safety Report,Protection Equipment & Other Preventative Measures,Hazard,"Risk of Boiler or Pressure Vessel, or Elevating Device Is Damaged"
+EC-7be21730c0,Health & Safety Report,Protection Equipment & Other Preventative Measures,Hazard,Risk of Damage to an Elevating Device
+EC-9fcd2b3aa0,Health & Safety Report,Protection Equipment & Other Preventative Measures,Hazard,Risk of Damage to Boiler/Pressure Vessel
+EC-c4b431c6a2,Health & Safety Report,Protection Equipment & Other Preventative Measures,Hazard,Risk of Death
+EC-30ced5033e,Health & Safety Report,Protection Equipment & Other Preventative Measures,Hazard,Risk of Disabling Injuries (Temporary or Permanent)
+EC-3a95718db0,Health & Safety Report,Protection Equipment & Other Preventative Measures,Hazard,Risk of Explosion
+EC-af21ab1e9c,Health & Safety Report,Protection Equipment & Other Preventative Measures,Hazard,Risk of Fire or Explosion
+EC-8f53dde6eb,Health & Safety Report,Protection Equipment & Other Preventative Measures,Hazard,Risk of First Aid
+EC-63ea656849,Health & Safety Report,Protection Equipment & Other Preventative Measures,Hazard,Risk of Minor Injury
+EC-01ffcd9bf8,Health & Safety Report,Protection Equipment & Other Preventative Measures,Hazard,Risk of Permanent Disabling Injury
+EC-b9e4127704,Health & Safety Report,Protection Equipment & Other Preventative Measures,Hazard,Risk of Permanent Impairment of A Body Function
+EC-e01bd74fd8,Health & Safety Report,Protection Equipment & Other Preventative Measures,Hazard,"Risk of Rescue, Revival or Other Emergency Procedures Required"
+EC-62e5153437,Health & Safety Report,Protection Equipment & Other Preventative Measures,Hazard,Risk of Shock/Toxic Atmosphere/Oxygen Deficient Atmosphere
+EC-967a9711d8,Health & Safety Report,Protection Equipment & Other Preventative Measures,Incident,"Boiler or Pressure Vessel, or Elevating Device Is Damaged"
+EC-7d9b430f8c,Health & Safety Report,Protection Equipment & Other Preventative Measures,Incident,Disabling Injuries (Temporary or Permanent)
+EC-1a003b1784,Health & Safety Report,Protection Equipment & Other Preventative Measures,Incident,Fire
+EC-01f93584a4,Health & Safety Report,Protection Equipment & Other Preventative Measures,Incident,First Aid
+EC-ab4510bee2,Health & Safety Report,Protection Equipment & Other Preventative Measures,Incident,Minor Injury
+EC-d17f80d693,Health & Safety Report,Protection Equipment & Other Preventative Measures,Incident,No Injuries
+EC-deb38f320a,Health & Safety Report,Protection Equipment & Other Preventative Measures,Incident,"Rescue, Revival or Other Similar Emergency Procedures"
+EC-c8ac1219f4,Health & Safety Report,Protection Equipment & Other Preventative Measures,Incident,Shock/Toxic Atmosphere/Oxygen Deficient Atmosphere
+EC-db76996f1d,Health & Safety Report,Protection Equipment & Other Preventative Measures,Non-Safety,Opportunity for Non-Safety Related Improvement
+EC-9a23b5e7ae,Health & Safety Report,Sanitation,Accident,Damage That Results in Fire
+EC-c6bfc206b2,Health & Safety Report,Sanitation,Accident,Damage to an Elevating Device
+EC-af4eb9b1af,Health & Safety Report,Sanitation,Accident,Death of an Employee
+EC-979ea6914c,Health & Safety Report,Sanitation,Accident,Explosion
+EC-69046fd9f8,Health & Safety Report,Sanitation,Accident,Permanent Impairment of A Body Function of an Employee
+EC-7b41014a76,Health & Safety Report,Sanitation,Accident,Permanent or Temporary Disabling Injury
+EC-f6e740e5ea,Health & Safety Report,Sanitation,Hazard,"Risk of Boiler or Pressure Vessel, or Elevating Device Is Damaged"
+EC-c22ee87c85,Health & Safety Report,Sanitation,Hazard,Risk of Damage to an Elevating Device
+EC-9c836db425,Health & Safety Report,Sanitation,Hazard,Risk of Damage to Boiler/Pressure Vessel
+EC-65c8b2cb86,Health & Safety Report,Sanitation,Hazard,Risk of Death
+EC-73035692ef,Health & Safety Report,Sanitation,Hazard,Risk of Disabling Injuries (Temporary or Permanent)
+EC-09fab6ba3f,Health & Safety Report,Sanitation,Hazard,Risk of Explosion
+EC-718d758467,Health & Safety Report,Sanitation,Hazard,Risk of Fire or Explosion
+EC-0dcb1502e2,Health & Safety Report,Sanitation,Hazard,Risk of First Aid
+EC-c78172d614,Health & Safety Report,Sanitation,Hazard,Risk of Minor Injury
+EC-a11be48910,Health & Safety Report,Sanitation,Hazard,Risk of Permanent Disabling Injury
+EC-5fd01fa812,Health & Safety Report,Sanitation,Hazard,Risk of Permanent Impairment of A Body Function
+EC-c8a2542cf9,Health & Safety Report,Sanitation,Hazard,"Risk of Rescue, Revival or Other Emergency Procedures Required"
+EC-3dfd86c26c,Health & Safety Report,Sanitation,Hazard,Risk of Shock/Toxic Atmosphere/Oxygen Deficient Atmosphere
+EC-46b1922f45,Health & Safety Report,Sanitation,Incident,"Boiler or Pressure Vessel, or Elevating Device Is Damaged"
+EC-f22c06a552,Health & Safety Report,Sanitation,Incident,Disabling Injuries (Temporary or Permanent)
+EC-06f349f209,Health & Safety Report,Sanitation,Incident,Fire
+EC-568fa37e29,Health & Safety Report,Sanitation,Incident,First Aid
+EC-19ef93b9b1,Health & Safety Report,Sanitation,Incident,Minor Injury
+EC-ffc162ad4a,Health & Safety Report,Sanitation,Incident,No Injuries
+EC-9acb21dfd7,Health & Safety Report,Sanitation,Incident,"Rescue, Revival or Other Similar Emergency Procedures"
+EC-5bf45e4e69,Health & Safety Report,Sanitation,Incident,Shock/Toxic Atmosphere/Oxygen Deficient Atmosphere
+EC-a2fcb38fe7,Health & Safety Report,Sanitation,Non-Safety,Opportunity for Non-Safety Related Improvement
+EC-8453cdef08,Health & Safety Report,"Temporary Structure (Portable Ladders, Scaffolds etc)",Accident,Damage That Results in Fire
+EC-5f9689d013,Health & Safety Report,"Temporary Structure (Portable Ladders, Scaffolds etc)",Accident,Damage to an Elevating Device
+EC-9a47b8be41,Health & Safety Report,"Temporary Structure (Portable Ladders, Scaffolds etc)",Accident,Death of an Employee
+EC-0de0cf4dc3,Health & Safety Report,"Temporary Structure (Portable Ladders, Scaffolds etc)",Accident,Explosion
+EC-47288b9727,Health & Safety Report,"Temporary Structure (Portable Ladders, Scaffolds etc)",Accident,Permanent Impairment of A Body Function of an Employee
+EC-c17354a0d2,Health & Safety Report,"Temporary Structure (Portable Ladders, Scaffolds etc)",Accident,Permanent or Temporary Disabling Injury
+EC-82053804c8,Health & Safety Report,"Temporary Structure (Portable Ladders, Scaffolds etc)",Hazard,"Risk of Boiler or Pressure Vessel, or Elevating Device Is Damaged"
+EC-c1bee2acdb,Health & Safety Report,"Temporary Structure (Portable Ladders, Scaffolds etc)",Hazard,Risk of Damage to an Elevating Device
+EC-cd70e327c6,Health & Safety Report,"Temporary Structure (Portable Ladders, Scaffolds etc)",Hazard,Risk of Damage to Boiler/Pressure Vessel
+EC-6400764291,Health & Safety Report,"Temporary Structure (Portable Ladders, Scaffolds etc)",Hazard,Risk of Death
+EC-ae55ea045f,Health & Safety Report,"Temporary Structure (Portable Ladders, Scaffolds etc)",Hazard,Risk of Disabling Injuries (Temporary or Permanent)
+EC-caa62fa2cd,Health & Safety Report,"Temporary Structure (Portable Ladders, Scaffolds etc)",Hazard,Risk of Explosion
+EC-d1097b3822,Health & Safety Report,"Temporary Structure (Portable Ladders, Scaffolds etc)",Hazard,Risk of Fire or Explosion
+EC-641843b58e,Health & Safety Report,"Temporary Structure (Portable Ladders, Scaffolds etc)",Hazard,Risk of First Aid
+EC-2fa1c42dfc,Health & Safety Report,"Temporary Structure (Portable Ladders, Scaffolds etc)",Hazard,Risk of Minor Injury
+EC-8f03cad000,Health & Safety Report,"Temporary Structure (Portable Ladders, Scaffolds etc)",Hazard,Risk of Permanent Disabling Injury
+EC-e89d0ed7f4,Health & Safety Report,"Temporary Structure (Portable Ladders, Scaffolds etc)",Hazard,Risk of Permanent Impairment of A Body Function
+EC-6e3f60bc04,Health & Safety Report,"Temporary Structure (Portable Ladders, Scaffolds etc)",Hazard,"Risk of Rescue, Revival or Other Emergency Procedures Required"
+EC-3d08520621,Health & Safety Report,"Temporary Structure (Portable Ladders, Scaffolds etc)",Hazard,Risk of Shock/Toxic Atmosphere/Oxygen Deficient Atmosphere
+EC-6967e5cc61,Health & Safety Report,"Temporary Structure (Portable Ladders, Scaffolds etc)",Incident,"Boiler or Pressure Vessel, or Elevating Device Is Damaged"
+EC-84e348a79c,Health & Safety Report,"Temporary Structure (Portable Ladders, Scaffolds etc)",Incident,Disabling Injuries (Temporary or Permanent)
+EC-83ca744046,Health & Safety Report,"Temporary Structure (Portable Ladders, Scaffolds etc)",Incident,Fire
+EC-17f5c1c86a,Health & Safety Report,"Temporary Structure (Portable Ladders, Scaffolds etc)",Incident,First Aid
+EC-1e627bd3b9,Health & Safety Report,"Temporary Structure (Portable Ladders, Scaffolds etc)",Incident,Minor Injury
+EC-cf2a6ad69c,Health & Safety Report,"Temporary Structure (Portable Ladders, Scaffolds etc)",Incident,No Injuries
+EC-dd1a9a5fc6,Health & Safety Report,"Temporary Structure (Portable Ladders, Scaffolds etc)",Incident,"Rescue, Revival or Other Similar Emergency Procedures"
+EC-f4ea3781df,Health & Safety Report,"Temporary Structure (Portable Ladders, Scaffolds etc)",Incident,Shock/Toxic Atmosphere/Oxygen Deficient Atmosphere
+EC-a6c7b6d987,Health & Safety Report,"Temporary Structure (Portable Ladders, Scaffolds etc)",Non-Safety,Opportunity for Non-Safety Related Improvement
+EC-fe4847ddab,Health & Safety Report,Tools & Machinery,Accident,Damage That Results in Fire
+EC-b410acaa36,Health & Safety Report,Tools & Machinery,Accident,Damage to an Elevating Device
+EC-d4aaa72077,Health & Safety Report,Tools & Machinery,Accident,Death of an Employee
+EC-7949ca1d55,Health & Safety Report,Tools & Machinery,Accident,Explosion
+EC-9de53f338c,Health & Safety Report,Tools & Machinery,Accident,Permanent Impairment of A Body Function of an Employee
+EC-4bb5f698c6,Health & Safety Report,Tools & Machinery,Accident,Permanent or Temporary Disabling Injury
+EC-d2f57155a3,Health & Safety Report,Tools & Machinery,Hazard,"Risk of Boiler or Pressure Vessel, or Elevating Device Is Damaged"
+EC-ba09a0abdb,Health & Safety Report,Tools & Machinery,Hazard,Risk of Damage to an Elevating Device
+EC-dd63340e6e,Health & Safety Report,Tools & Machinery,Hazard,Risk of Damage to Boiler/Pressure Vessel
+EC-469c4468b5,Health & Safety Report,Tools & Machinery,Hazard,Risk of Death
+EC-60776dc90d,Health & Safety Report,Tools & Machinery,Hazard,Risk of Disabling Injuries (Temporary or Permanent)
+EC-14b4aa31d0,Health & Safety Report,Tools & Machinery,Hazard,Risk of Explosion
+EC-d9560828d9,Health & Safety Report,Tools & Machinery,Hazard,Risk of Fire or Explosion
+EC-4cff34d79c,Health & Safety Report,Tools & Machinery,Hazard,Risk of First Aid
+EC-e6572f3b3a,Health & Safety Report,Tools & Machinery,Hazard,Risk of Minor Injury
+EC-0731f42e1c,Health & Safety Report,Tools & Machinery,Hazard,Risk of Permanent Disabling Injury
+EC-51a5986d4e,Health & Safety Report,Tools & Machinery,Hazard,Risk of Permanent Impairment of A Body Function
+EC-9f50df7ef6,Health & Safety Report,Tools & Machinery,Hazard,"Risk of Rescue, Revival or Other Emergency Procedures Required"
+EC-382daaa97d,Health & Safety Report,Tools & Machinery,Hazard,Risk of Shock/Toxic Atmosphere/Oxygen Deficient Atmosphere
+EC-3bfed6f926,Health & Safety Report,Tools & Machinery,Incident,"Boiler or Pressure Vessel, or Elevating Device Is Damaged"
+EC-0595f6ce47,Health & Safety Report,Tools & Machinery,Incident,Disabling Injuries (Temporary or Permanent)
+EC-a5b02a9ac0,Health & Safety Report,Tools & Machinery,Incident,Fire
+EC-c5974a6735,Health & Safety Report,Tools & Machinery,Incident,First Aid
+EC-8c87dd48f0,Health & Safety Report,Tools & Machinery,Incident,Minor Injury
+EC-572f8bcb0a,Health & Safety Report,Tools & Machinery,Incident,No Injuries
+EC-089b87bbbd,Health & Safety Report,Tools & Machinery,Incident,"Rescue, Revival or Other Similar Emergency Procedures"
+EC-f1485441b6,Health & Safety Report,Tools & Machinery,Incident,Shock/Toxic Atmosphere/Oxygen Deficient Atmosphere
+EC-0ef7c26a6e,Health & Safety Report,Tools & Machinery,Non-Safety,Opportunity for Non-Safety Related Improvement
+EC-1a906cd9d3,Health & Safety Report,Violence in the Workplace,Accident,Damage That Results in Fire
+EC-4b1a678d85,Health & Safety Report,Violence in the Workplace,Accident,Damage to an Elevating Device
+EC-7b35b2e6e1,Health & Safety Report,Violence in the Workplace,Accident,Death of an Employee
+EC-adc45bfcc4,Health & Safety Report,Violence in the Workplace,Accident,Explosion
+EC-28b3c24ccc,Health & Safety Report,Violence in the Workplace,Accident,Permanent Impairment of A Body Function of an Employee
+EC-2f35769d04,Health & Safety Report,Violence in the Workplace,Accident,Permanent or Temporary Disabling Injury
+EC-0684e04e13,Health & Safety Report,Violence in the Workplace,Hazard,"Risk of Boiler or Pressure Vessel, or Elevating Device Is Damaged"
+EC-a34bdbc413,Health & Safety Report,Violence in the Workplace,Hazard,Risk of Damage to an Elevating Device
+EC-e3a792ae0a,Health & Safety Report,Violence in the Workplace,Hazard,Risk of Damage to Boiler/Pressure Vessel
+EC-28784eff98,Health & Safety Report,Violence in the Workplace,Hazard,Risk of Death
+EC-30880ec419,Health & Safety Report,Violence in the Workplace,Hazard,Risk of Disabling Injuries (Temporary or Permanent)
+EC-ebceb3fc46,Health & Safety Report,Violence in the Workplace,Hazard,Risk of Explosion
+EC-e8d96b87b4,Health & Safety Report,Violence in the Workplace,Hazard,Risk of Fire or Explosion
+EC-48b4f433e2,Health & Safety Report,Violence in the Workplace,Hazard,Risk of First Aid
+EC-6753c3503d,Health & Safety Report,Violence in the Workplace,Hazard,Risk of Minor Injury
+EC-520f243edf,Health & Safety Report,Violence in the Workplace,Hazard,Risk of Permanent Disabling Injury
+EC-0b7e5618b7,Health & Safety Report,Violence in the Workplace,Hazard,Risk of Permanent Impairment of A Body Function
+EC-9cb7b97641,Health & Safety Report,Violence in the Workplace,Hazard,"Risk of Rescue, Revival or Other Emergency Procedures Required"
+EC-450eb4ba71,Health & Safety Report,Violence in the Workplace,Hazard,Risk of Shock/Toxic Atmosphere/Oxygen Deficient Atmosphere
+EC-3809a7dfd3,Health & Safety Report,Violence in the Workplace,Incident,"Boiler or Pressure Vessel, or Elevating Device Is Damaged"
+EC-5849f8bc71,Health & Safety Report,Violence in the Workplace,Incident,Disabling Injuries (Temporary or Permanent)
+EC-cc4a534e59,Health & Safety Report,Violence in the Workplace,Incident,Fire
+EC-fd51723e3a,Health & Safety Report,Violence in the Workplace,Incident,First Aid
+EC-dd104d116c,Health & Safety Report,Violence in the Workplace,Incident,Minor Injury
+EC-a785588b79,Health & Safety Report,Violence in the Workplace,Incident,No Injuries
+EC-86551eb604,Health & Safety Report,Violence in the Workplace,Incident,"Rescue, Revival or Other Similar Emergency Procedures"
+EC-8a2bde143e,Health & Safety Report,Violence in the Workplace,Incident,Shock/Toxic Atmosphere/Oxygen Deficient Atmosphere
+EC-d9edb9b476,Health & Safety Report,Violence in the Workplace,Non-Safety,Opportunity for Non-Safety Related Improvement
+EC-b7d8c11ed4,Information Security Report,External Information Security,Customer,Account Security
+EC-5c51e53a44,Information Security Report,External Information Security,Customer,Electric Infrastructure Failure
+EC-1e23a9547b,Information Security Report,External Information Security,Customer,Environmental Threat
+EC-e162bfe6e1,Information Security Report,External Information Security,Customer,Hacking
+EC-e5a7e60d92,Information Security Report,External Information Security,Customer,Malicious Software
+EC-19b2c8faeb,Information Security Report,External Information Security,Customer,Personal Data Disclosure
+EC-158f1e8ab8,Information Security Report,External Information Security,Customer,Software Failure
+EC-d1976fcaf9,Information Security Report,External Information Security,Customer,Spoofing
+EC-2ad7ecd955,Information Security Report,External Information Security,Customer,System Interruption
+EC-a2f902db88,Information Security Report,External Information Security,Customer,System Vulnerability
+EC-a338c4644a,Information Security Report,External Information Security,Customer,Unauthorized Access
+EC-c970e4bb76,Information Security Report,External Information Security,Supplier,Account Security
+EC-0a615cfc59,Information Security Report,External Information Security,Supplier,Electric Infrastructure Failure
+EC-455c13b257,Information Security Report,External Information Security,Supplier,Environmental Threat
+EC-e8d00eeb50,Information Security Report,External Information Security,Supplier,Hacking
+EC-d7ff7d0290,Information Security Report,External Information Security,Supplier,Malicious Software
+EC-0d125aaaf1,Information Security Report,External Information Security,Supplier,Personal Data Disclosure
+EC-c837bc8a4a,Information Security Report,External Information Security,Supplier,Software Failure
+EC-e9c6519453,Information Security Report,External Information Security,Supplier,Spoofing
+EC-74b62d6379,Information Security Report,External Information Security,Supplier,System Interruption
+EC-e489556954,Information Security Report,External Information Security,Supplier,System Vulnerability
+EC-d9e2c9e428,Information Security Report,External Information Security,Supplier,Unauthorized Access
+EC-ae04f268df,Information Security Report,Internal Information Security,Administration,Account Security
+EC-0af75bea5b,Information Security Report,Internal Information Security,Administration,Electric Infrastructure Failure
+EC-8f5689b3ac,Information Security Report,Internal Information Security,Administration,Environmental Threat
+EC-a4ea668ccc,Information Security Report,Internal Information Security,Administration,Hacking
+EC-7110c6a5f7,Information Security Report,Internal Information Security,Administration,Malicious Software
+EC-2c071275d6,Information Security Report,Internal Information Security,Administration,Personal Data Disclosure
+EC-88b0552255,Information Security Report,Internal Information Security,Administration,Software Failure
+EC-39f792f098,Information Security Report,Internal Information Security,Administration,Spoofing
+EC-8dc04d443c,Information Security Report,Internal Information Security,Administration,System Interruption
+EC-d7872d6a5d,Information Security Report,Internal Information Security,Administration,System Vulnerability
+EC-941cd4a5d8,Information Security Report,Internal Information Security,Administration,Unauthorized Access
+EC-d815c2ae11,Information Security Report,Internal Information Security,Cabin Operations,Account Security
+EC-e3d831bce2,Information Security Report,Internal Information Security,Cabin Operations,Electric Infrastructure Failure
+EC-6b85011869,Information Security Report,Internal Information Security,Cabin Operations,Environmental Threat
+EC-04985569ec,Information Security Report,Internal Information Security,Cabin Operations,Hacking
+EC-890914e3e7,Information Security Report,Internal Information Security,Cabin Operations,Malicious Software
+EC-f7898d81b3,Information Security Report,Internal Information Security,Cabin Operations,Personal Data Disclosure
+EC-59275aa579,Information Security Report,Internal Information Security,Cabin Operations,Software Failure
+EC-89dce8f857,Information Security Report,Internal Information Security,Cabin Operations,Spoofing
+EC-26b505279c,Information Security Report,Internal Information Security,Cabin Operations,System Interruption
+EC-f92bd0f27a,Information Security Report,Internal Information Security,Cabin Operations,System Vulnerability
+EC-eb37d9f80c,Information Security Report,Internal Information Security,Cabin Operations,Unauthorized Access
+EC-4423bc4b63,Information Security Report,Internal Information Security,Flight Operations,Account Security
+EC-b9c573b592,Information Security Report,Internal Information Security,Flight Operations,Electric Infrastructure Failure
+EC-c784e5ada0,Information Security Report,Internal Information Security,Flight Operations,Environmental Threat
+EC-ce914086cb,Information Security Report,Internal Information Security,Flight Operations,Hacking
+EC-60f26471eb,Information Security Report,Internal Information Security,Flight Operations,Malicious Software
+EC-0eb9460952,Information Security Report,Internal Information Security,Flight Operations,Personal Data Disclosure
+EC-828e45e852,Information Security Report,Internal Information Security,Flight Operations,Software Failure
+EC-29ac92ea43,Information Security Report,Internal Information Security,Flight Operations,Spoofing
+EC-849c4d13d3,Information Security Report,Internal Information Security,Flight Operations,System Interruption
+EC-da3c63b34d,Information Security Report,Internal Information Security,Flight Operations,System Vulnerability
+EC-6866d60841,Information Security Report,Internal Information Security,Flight Operations,Unauthorized Access
+EC-c5eb15e4c8,Information Security Report,Internal Information Security,Ground Operations,Account Security
+EC-fedf07444b,Information Security Report,Internal Information Security,Ground Operations,Electric Infrastructure Failure
+EC-5ed50b9b62,Information Security Report,Internal Information Security,Ground Operations,Environmental Threat
+EC-304410868e,Information Security Report,Internal Information Security,Ground Operations,Hacking
+EC-d2099992da,Information Security Report,Internal Information Security,Ground Operations,Malicious Software
+EC-1f91dd3637,Information Security Report,Internal Information Security,Ground Operations,Personal Data Disclosure
+EC-f493d9e71a,Information Security Report,Internal Information Security,Ground Operations,Software Failure
+EC-bcef5f0540,Information Security Report,Internal Information Security,Ground Operations,Spoofing
+EC-da914c4e45,Information Security Report,Internal Information Security,Ground Operations,System Interruption
+EC-d83f6a0dd1,Information Security Report,Internal Information Security,Ground Operations,System Vulnerability
+EC-ac1173ff6e,Information Security Report,Internal Information Security,Ground Operations,Unauthorized Access
+EC-e748262ac7,Information Security Report,Internal Information Security,Maintenance Operations,Account Security
+EC-08f5eb5212,Information Security Report,Internal Information Security,Maintenance Operations,Electric Infrastructure Failure
+EC-76d91fec1f,Information Security Report,Internal Information Security,Maintenance Operations,Environmental Threat
+EC-bd0248f800,Information Security Report,Internal Information Security,Maintenance Operations,Hacking
+EC-bae8611205,Information Security Report,Internal Information Security,Maintenance Operations,Malicious Software
+EC-96e026f94a,Information Security Report,Internal Information Security,Maintenance Operations,Personal Data Disclosure
+EC-d30fd26881,Information Security Report,Internal Information Security,Maintenance Operations,Software Failure
+EC-053412bdc3,Information Security Report,Internal Information Security,Maintenance Operations,Spoofing
+EC-552c9a23f8,Information Security Report,Internal Information Security,Maintenance Operations,System Interruption
+EC-0e0e817a23,Information Security Report,Internal Information Security,Maintenance Operations,System Vulnerability
+EC-5b5c6c97cf,Information Security Report,Internal Information Security,Maintenance Operations,Unauthorized Access
+EC-2bb142107a,Maintenance Safety Report,Flight Safety,Environmental - Wildlife/Bird Strike,Birdstrike - Damage
+EC-e842f600c6,Maintenance Safety Report,Flight Safety,Environmental - Wildlife/Bird Strike,Birdstrike - No Damage
+EC-27432e843e,Maintenance Safety Report,Flight Safety,Environmental - Wildlife/Bird Strike,Wildlife Strike - Other
+EC-ebb7cff28f,Maintenance Safety Report,Ground Safety,Access to Aircraft,Access to Aircraft - Other
+EC-2fd73dae55,Maintenance Safety Report,Ground Safety,Access to Aircraft,Aircraft Steps
+EC-a68cdbfcba,Maintenance Safety Report,Ground Safety,Aircraft Ground Damage,Aircraft Damage - Found
+EC-893b1b0273,Maintenance Safety Report,Ground Safety,Aircraft Ground Damage,Aircraft Damaged by Vehicle/Equipment
+EC-ccf135738d,Maintenance Safety Report,Ground Safety,Aircraft Handling,Air Conditioning
+EC-5a7bc11bc4,Maintenance Safety Report,Ground Safety,Aircraft Handling,Air Start
+EC-b50aeb2088,Maintenance Safety Report,Ground Safety,Aircraft Handling,Aircraft Door Operation
+EC-3ab899b3c9,Maintenance Safety Report,Ground Safety,Aircraft Handling,Aircraft Handling - Other
+EC-31d1bd9a75,Maintenance Safety Report,Ground Safety,Aircraft Handling,Ballast
+EC-2eb73ca7aa,Maintenance Safety Report,Ground Safety,Aircraft Handling,Chocking
+EC-153582fe8f,Maintenance Safety Report,Ground Safety,Aircraft Handling,Coning
+EC-c6a023f2ca,Maintenance Safety Report,Ground Safety,Aircraft Handling,Control Loading System (CLS)
+EC-4dc9785d78,Maintenance Safety Report,Ground Safety,Aircraft Handling,Engine Covers
+EC-3fd1fe82d3,Maintenance Safety Report,Ground Safety,Aircraft Handling,Engine Hazard
+EC-478e9839e6,Maintenance Safety Report,Ground Safety,Aircraft Handling,FBO - Ground Equipment Unsecure
+EC-a3e874975a,Maintenance Safety Report,Ground Safety,Aircraft Handling,FBO - Ground Equipment/Vehicle Collision with Aircraft
+EC-d67366e6a7,Maintenance Safety Report,Ground Safety,Aircraft Handling,FBO - Ground Equipment/Vehicle Collision with Other (Non-Aircraft)
+EC-209f34ef8b,Maintenance Safety Report,Ground Safety,Aircraft Handling,FBO - Ground Power
+EC-a09935ecdb,Maintenance Safety Report,Ground Safety,Aircraft Handling,FBO - Incorrectly Positioned Ground Equipment
+EC-88a3832681,Maintenance Safety Report,Ground Safety,Aircraft Handling,FBO - Other
+EC-26ed99dd9d,Maintenance Safety Report,Ground Safety,Aircraft Handling,FBO Inside Safety Area
+EC-c461216675,Maintenance Safety Report,Ground Safety,Aircraft Handling,FBO Operation (Near the Aircraft)
+EC-ae50ab834d,Maintenance Safety Report,Ground Safety,Aircraft Handling,Foreign Object Debris (FOD)
+EC-ed946855c7,Maintenance Safety Report,Ground Safety,Aircraft Handling,Gear Pins
+EC-4eca0bc155,Maintenance Safety Report,Ground Safety,Aircraft Handling,GSE - Ground Equipment Unsecure
+EC-e4518ae588,Maintenance Safety Report,Ground Safety,Aircraft Handling,GSE - Ground Equipment/Vehicle Collision with Aircraft
+EC-641184afc5,Maintenance Safety Report,Ground Safety,Aircraft Handling,GSE - Ground Equipment/Vehicle Collision with Other (Non-Aircraft)
+EC-fda6d3275a,Maintenance Safety Report,Ground Safety,Aircraft Handling,GSE - Ground Power
+EC-04f3feaf4c,Maintenance Safety Report,Ground Safety,Aircraft Handling,GSE - Incorrectly Positioned Ground Equipment
+EC-5499f25111,Maintenance Safety Report,Ground Safety,Aircraft Handling,GSE - Inside Safety Area
+EC-da20dd3bf5,Maintenance Safety Report,Ground Safety,Aircraft Handling,GSE - Operation (Near the Aircraft)
+EC-0a72ceb554,Maintenance Safety Report,Ground Safety,Aircraft Handling,GSE - Other
+EC-93b69475a5,Maintenance Safety Report,Ground Safety,Aircraft Handling,Hold Locks
+EC-558f1c4405,Maintenance Safety Report,Ground Safety,Aircraft Handling,Incorrect Data
+EC-00a513b635,Maintenance Safety Report,Ground Safety,Aircraft Handling,Marshalling/Wingwalkers
+EC-71dddc13c4,Maintenance Safety Report,Ground Safety,Aircraft Handling,Pre-Arrival Actions
+EC-66addcb045,Maintenance Safety Report,Ground Safety,Aircraft Handling,Ramp/Apron Spills
+EC-6e66c79747,Maintenance Safety Report,Ground Safety,Aircraft Handling,Staff Approach Aircraft with Anti-Collision Beacon Illuminated
+EC-5f4a7c7171,Maintenance Safety Report,Ground Safety,Aircraft Handling,Stand Obstruction
+EC-0ea0c999c9,Maintenance Safety Report,Ground Safety,Aircraft Handling,Unserviceable Vehicle
+EC-78cb8c11f7,Maintenance Safety Report,Ground Safety,Aircraft Handling,Vehicle Operating Standards
+EC-bad2592e56,Maintenance Safety Report,Ground Safety,Aircraft Loading/Unloading,A/C Lock Broken
+EC-127eca5e09,Maintenance Safety Report,Ground Safety,Aircraft Loading/Unloading,A/C Lock Missing
+EC-6dd0bcc012,Maintenance Safety Report,Ground Safety,Aircraft Loading/Unloading,A/C Lock(s) Broken During Loading
+EC-bb64ac4550,Maintenance Safety Report,Ground Safety,Aircraft Loading/Unloading,Aircraft Loading/Unloading - Other
+EC-a2a879d4f6,Maintenance Safety Report,Ground Safety,Aircraft Loading/Unloading,Ballast
+EC-e7a43b6e8e,Maintenance Safety Report,Ground Safety,Aircraft Loading/Unloading,Cargo Damage (Non DGO)
+EC-8e03d379cf,Maintenance Safety Report,Ground Safety,Aircraft Loading/Unloading,Cargo Locks Not Secure - Main Locks
+EC-9cb60aad2b,Maintenance Safety Report,Ground Safety,Aircraft Loading/Unloading,Cargo Locks Not Secure - Side Locks
+EC-4683d9ee6a,Maintenance Safety Report,Ground Safety,Aircraft Loading/Unloading,Cargo Nets Not Secure
+EC-f9c1188c6c,Maintenance Safety Report,Ground Safety,Aircraft Loading/Unloading,Load Error - Loading Not in Accordance with Load Sequence
+EC-fa837d71c8,Maintenance Safety Report,Ground Safety,Aircraft Loading/Unloading,Load Error - Lower Cargo Deck - Load in Wrong Position
+EC-55cdf9cb9e,Maintenance Safety Report,Ground Safety,Aircraft Loading/Unloading,Load Error - Lower Cargo Deck - Other
+EC-7c0caaa5ed,Maintenance Safety Report,Ground Safety,Aircraft Loading/Unloading,Load Error - Lower Cargo Deck - Weight Difference
+EC-2eb2e067d9,Maintenance Safety Report,Ground Safety,Aircraft Loading/Unloading,Load Error - Main Cargo Deck - Load in Wrong Position
+EC-72ca981ca8,Maintenance Safety Report,Ground Safety,Aircraft Loading/Unloading,Load Error - Main Cargo Deck - Other
+EC-947b6b7299,Maintenance Safety Report,Ground Safety,Aircraft Loading/Unloading,Load Error - Main Cargo Deck - Weight Difference
+EC-6a5b11bd26,Maintenance Safety Report,Ground Safety,Aircraft Loading/Unloading,Load Found from Previous Sector
+EC-f9fc54b43c,Maintenance Safety Report,Ground Safety,Aircraft Loading/Unloading,Loading Errors
+EC-dc3d4d976c,Maintenance Safety Report,Ground Safety,Aircraft Loading/Unloading,Loading Irregularity
+EC-dd8854852c,Maintenance Safety Report,Ground Safety,Aircraft Loading/Unloading,Loading Paperwork - Loadplan/Loadsheet
+EC-4f835c1db1,Maintenance Safety Report,Ground Safety,Aircraft Loading/Unloading,Loading Paperwork - Locks Up Certificate
+EC-aa17dd9a1f,Maintenance Safety Report,Ground Safety,Aircraft Loading/Unloading,Loading Paperwork - Other
+EC-99bdf763ba,Maintenance Safety Report,Ground Safety,Aircraft Loading/Unloading,SOP Not Followed (Not Load Error)
+EC-79859bc07a,Maintenance Safety Report,Ground Safety,Aircraft Loading/Unloading,ULD - Build Up
+EC-43e2e8149a,Maintenance Safety Report,Ground Safety,Aircraft Loading/Unloading,ULD - Damage
+EC-54387fdfc0,Maintenance Safety Report,Ground Safety,Aircraft Loading/Unloading,ULD - Loading/Offloading
+EC-9e521b62d2,Maintenance Safety Report,Ground Safety,Aircraft Loading/Unloading,ULD - Missing Stud
+EC-a361659fd6,Maintenance Safety Report,Ground Safety,Aircraft Loading/Unloading,ULD - Net Unsecured
+EC-67f8ddad6f,Maintenance Safety Report,Ground Safety,Aircraft Loading/Unloading,ULD - Other
+EC-af81d63626,Maintenance Safety Report,Ground Safety,Aircraft Loading/Unloading,ULD - Ramp/ULD Issues
+EC-8336bd9fc4,Maintenance Safety Report,Ground Safety,Aircraft Loading/Unloading,Uncommanded Movement
+EC-f06c2d256a,Maintenance Safety Report,Ground Safety,Aircraft Loading/Unloading,Uncontained Shipment Spills
+EC-e34418645f,Maintenance Safety Report,Ground Safety,Aircraft Pushback/Towing,Aircraft Pushback/Towing - Other
+EC-3b9196e214,Maintenance Safety Report,Ground Safety,Aircraft Pushback/Towing,Communication Failure
+EC-dbd42d69a2,Maintenance Safety Report,Ground Safety,Aircraft Pushback/Towing,Engine Start Up Procedures
+EC-5c033a445b,Maintenance Safety Report,Ground Safety,Aircraft Pushback/Towing,Pushback Procedural Error
+EC-b548451079,Maintenance Safety Report,Ground Safety,Aircraft Pushback/Towing,Steering/Ground Lock Pin
+EC-fc8a721a5e,Maintenance Safety Report,Ground Safety,Aircraft Pushback/Towing,Struck by Pushed/Towed Aircraft
+EC-6cb15fa023,Maintenance Safety Report,Ground Safety,Aircraft Pushback/Towing,Towbar Shear Pin Failed
+EC-a313fb3038,Maintenance Safety Report,Ground Safety,Aircraft Pushback/Towing,Undercarriage Pin Found Installed
+EC-a2e35e5a3f,Maintenance Safety Report,Ground Safety,Aircraft Pushback/Towing,Wing Struck Object While on Tow
+EC-1549183e74,Maintenance Safety Report,Ground Safety,Ground Handling Service Standard,Aircraft Anti-Icing/De-Icing
+EC-eb0f9f9c75,Maintenance Safety Report,Ground Safety,Ground Handling Service Standard,Aircraft Chocking
+EC-f099015dad,Maintenance Safety Report,Ground Safety,Ground Handling Service Standard,Aircraft Cleaning/Disinfection
+EC-52bbb037e9,Maintenance Safety Report,Ground Safety,Ground Handling Service Standard,Boarding Bridge and Stairs
+EC-d80bb8ddd8,Maintenance Safety Report,Ground Safety,Ground Handling Service Standard,Catering
+EC-2ece43fdf1,Maintenance Safety Report,Ground Safety,Ground Handling Service Standard,Ground Handling Service Standard - Other
+EC-82579d08ba,Maintenance Safety Report,Ground Safety,Ground Handling Service Standard,Marshalling/Wingwalkers
+EC-c179e1b625,Maintenance Safety Report,Ground Safety,Ground Handling Service Standard,Person(s) Without High Visibility Vest
+EC-47fc622dfe,Maintenance Safety Report,Ground Safety,Ground Handling Service Standard,PRM Assistance
+EC-1a67db52e9,Maintenance Safety Report,Ground Safety,Ground Handling Service Standard,Ramp Handling
+EC-6e508a6936,Maintenance Safety Report,Ground Safety,Ground Handling Service Standard,Toilet and Water Servicing
+EC-fe1410a6c7,Maintenance Safety Report,Other,Human Factors/Confidential Report,Human Factors
+EC-c4c58528d5,Maintenance Safety Report,Technical Safety,Air Conditioning & Pressurization,Air Conditioning and Pressurization - Other
+EC-bc7b50f9d1,Maintenance Safety Report,Technical Safety,Air Conditioning & Pressurization,Air Conditioning Double System Failure
+EC-14c05d7d44,Maintenance Safety Report,Technical Safety,Air Conditioning & Pressurization,Air Conditioning Noise/Vibration
+EC-5376c8cea3,Maintenance Safety Report,Technical Safety,Air Conditioning & Pressurization,Air Conditioning Overheat
+EC-8c434bda5e,Maintenance Safety Report,Technical Safety,Air Conditioning & Pressurization,Auto Pressurization
+EC-8eb97bb475,Maintenance Safety Report,Technical Safety,Air Conditioning & Pressurization,Cabin Altitude Control
+EC-47be14df4d,Maintenance Safety Report,Technical Safety,Air Conditioning & Pressurization,Equipment Cooling
+EC-6571bd6a0f,Maintenance Safety Report,Technical Safety,Air Conditioning & Pressurization,Outflow Valve
+EC-1685f5a786,Maintenance Safety Report,Technical Safety,Air Conditioning & Pressurization,Pressurization Control Erratic
+EC-907fbd231d,Maintenance Safety Report,Technical Safety,Air Conditioning & Pressurization,Recirculation Fan
+EC-4ab8bf0f49,Maintenance Safety Report,Technical Safety,Air Conditioning & Pressurization,Temperature Control
+EC-97b632846e,Maintenance Safety Report,Technical Safety,APU,APU - Air Supply Contaminated
+EC-13c18cd0d0,Maintenance Safety Report,Technical Safety,APU,APU - Air Supply Pressure Low
+EC-6ad05c2522,Maintenance Safety Report,Technical Safety,APU,APU - Failure
+EC-a0c8d6f7b1,Maintenance Safety Report,Technical Safety,APU,APU - Fire
+EC-c2013a5185,Maintenance Safety Report,Technical Safety,APU,APU - Fuel Leak
+EC-a9328f3c9d,Maintenance Safety Report,Technical Safety,APU,APU - Oil Leak
+EC-88e5fec4c3,Maintenance Safety Report,Technical Safety,APU,APU - Operated Outside Limits
+EC-ab491ffdc5,Maintenance Safety Report,Technical Safety,APU,APU - Other
+EC-a512ebb517,Maintenance Safety Report,Technical Safety,APU,APU - Surge
+EC-acb2443e5a,Maintenance Safety Report,Technical Safety,APU,APU - Uncontained Failure
+EC-db237b578b,Maintenance Safety Report,Technical Safety,Autoflight,ADC/CADC
+EC-0738b5154d,Maintenance Safety Report,Technical Safety,Autoflight,Autoflight - Other
+EC-1cd7a16b93,Maintenance Safety Report,Technical Safety,Autoflight,Autoland
+EC-ffb11ad2ce,Maintenance Safety Report,Technical Safety,Autoflight,Autopilot (A/P) or Flight Director (F/D) Height Control
+EC-d17f4fb79d,Maintenance Safety Report,Technical Safety,Autoflight,Autopilot (A/P) or Flight Director (F/D) ILS Capture
+EC-14ab4d21a8,Maintenance Safety Report,Technical Safety,Autoflight,Autopilot (A/P) or Flight Director (F/D) Lateral Control
+EC-5f1b342312,Maintenance Safety Report,Technical Safety,Autoflight,Autopilot (A/P) or Flight Director (F/D) Mode Control Panel
+EC-8c5d13c766,Maintenance Safety Report,Technical Safety,Autoflight,Autopilot (A/P) or Flight Director (F/D) Pitch Up/Down
+EC-374ff8eca9,Maintenance Safety Report,Technical Safety,Autoflight,Autopilot (A/P) or Flight Director (F/D) Roll Exceedance
+EC-8fa65760d7,Maintenance Safety Report,Technical Safety,Autoflight,Autostab System
+EC-068ff28c89,Maintenance Safety Report,Technical Safety,Autoflight,Autothrottle/Autothrust
+EC-514cccfcff,Maintenance Safety Report,Technical Safety,Autoflight,Dutch Roll
+EC-167794666d,Maintenance Safety Report,Technical Safety,Autoflight,False Autoland Warnings
+EC-b80ff1cce2,Maintenance Safety Report,Technical Safety,Autoflight,False Autopilot Indications
+EC-c6b0bedb20,Maintenance Safety Report,Technical Safety,Autoflight,Total Autopilot Failure
+EC-001531eea8,Maintenance Safety Report,Technical Safety,Autoflight,Unable to Disengage Autopilot
+EC-609ab3c88e,Maintenance Safety Report,Technical Safety,Autoflight,Uncommanded Autopilot (A/P) Disconnect
+EC-7f250d2731,Maintenance Safety Report,Technical Safety,Autoflight,Unselected Autoflight Commands
+EC-b9835c57dd,Maintenance Safety Report,Technical Safety,CAMO - Aircraft Documentation,Aircraft Documentation - Other
+EC-3d6fb45a90,Maintenance Safety Report,Technical Safety,CAMO - Aircraft Documentation,Component Shop Visit Documentation
+EC-719640b4fd,Maintenance Safety Report,Technical Safety,CAMO - Aircraft Documentation,Onboard Documents
+EC-4e96c230e9,Maintenance Safety Report,Technical Safety,CAMO - Aircraft Documentation,Undocumented Repair - Incorrect Dent & Buckle Chart
+EC-7c165d9e7d,Maintenance Safety Report,Technical Safety,CAMO - Incorrect Data,E/C Compliance - Aircraft Mod Status
+EC-8738917220,Maintenance Safety Report,Technical Safety,CAMO - Incorrect Data,Incorrect Data - Other
+EC-3fa30c79f2,Maintenance Safety Report,Technical Safety,CAMO - Incorrect Data,Incorrect Time Control
+EC-0535f877e9,Maintenance Safety Report,Technical Safety,CAMO - Incorrect Data,Maintenance Work Not Recorded
+EC-aa77260e2a,Maintenance Safety Report,Technical Safety,CAMO - Incorrect Data,Missing Information - No Task Cards/Parts/Any Other Missing Data
+EC-d7d14aeb93,Maintenance Safety Report,Technical Safety,CAMO - Incorrect Data,Parts Interchangeability
+EC-4b8d8bda04,Maintenance Safety Report,Technical Safety,CAMO - Maintenance Documentation,Documentation Missing or Not Available
+EC-7c1c71d569,Maintenance Safety Report,Technical Safety,CAMO - Maintenance Documentation,Errors in Etcs
+EC-0459d57cc7,Maintenance Safety Report,Technical Safety,CAMO - Maintenance Documentation,Errors in Maintenance Documentation - Other
+EC-1c3c5aed7c,Maintenance Safety Report,Technical Safety,CAMO - Maintenance Documentation,"Errors in OEM Documentation (AMM, IPC, etc…)"
+EC-a21fb3988a,Maintenance Safety Report,Technical Safety,CAMO - Maintenance Documentation,Errors in STC Documentation (Supplements)
+EC-1e140a2bd6,Maintenance Safety Report,Technical Safety,CAMO - Maintenance Documentation,Errors in Task Cards
+EC-871d143c1e,Maintenance Safety Report,Technical Safety,CAMO - Maintenance Planning,Defect Rectification and Troubleshooting
+EC-4878a5620c,Maintenance Safety Report,Technical Safety,CAMO - Maintenance Planning,Long-Term Planning - Non-Scheduled Maintenance
+EC-016df9d727,Maintenance Safety Report,Technical Safety,CAMO - Maintenance Planning,Long-Term Planning - Scheduled Maintenance
+EC-1964bf19b7,Maintenance Safety Report,Technical Safety,CAMO - Maintenance Planning,Overdue Maintenance
+EC-1343530e09,Maintenance Safety Report,Technical Safety,CAMO - Maintenance Planning,Planning Errors - Other
+EC-c757bb2269,Maintenance Safety Report,Technical Safety,CAMO - Maintenance Planning,Short-Term Planning - Non-Scheduled Maintenance
+EC-b4ce87dfc1,Maintenance Safety Report,Technical Safety,CAMO - Maintenance Planning,Short-Term Planning - Scheduled Maintenance
+EC-612694db80,Maintenance Safety Report,Technical Safety,CAMO - Procedures,Incorrect Forms
+EC-0f6de567cf,Maintenance Safety Report,Technical Safety,CAMO - Procedures,Line/Base Maintenance Contracts
+EC-397c623889,Maintenance Safety Report,Technical Safety,CAMO - Procedures,Procedures - Other
+EC-7052a730a6,Maintenance Safety Report,Technical Safety,CAMO - Procedures,Supplier Contracts - Other
+EC-7638aae249,Maintenance Safety Report,Technical Safety,Communication Systems,Aircraft Communications Addressing and Reporting System (ACARS)
+EC-ffb360da09,Maintenance Safety Report,Technical Safety,Communication Systems,Audio Integrating System
+EC-3a29f70c4b,Maintenance Safety Report,Technical Safety,Communication Systems,Audio Select Panels
+EC-31bd575afa,Maintenance Safety Report,Technical Safety,Communication Systems,Breakthrough/Crosstalk
+EC-f89d086650,Maintenance Safety Report,Technical Safety,Communication Systems,Cockpit Voice Recorder
+EC-69f5a806d3,Maintenance Safety Report,Technical Safety,Communication Systems,Communication Systems - Other
+EC-6150db3a35,Maintenance Safety Report,Technical Safety,Communication Systems,Flight Data Recorder
+EC-a3ba05c60e,Maintenance Safety Report,Technical Safety,Communication Systems,Flight Deck Volume Control
+EC-59070b9825,Maintenance Safety Report,Technical Safety,Communication Systems,Headsets/Microphones
+EC-9fb880f516,Maintenance Safety Report,Technical Safety,Communication Systems,HF System
+EC-f3f08e3bfb,Maintenance Safety Report,Technical Safety,Communication Systems,Interphone
+EC-b2d0f5e9ce,Maintenance Safety Report,Technical Safety,Communication Systems,Loss of Communications
+EC-7b80326865,Maintenance Safety Report,Technical Safety,Communication Systems,Multiple Radio Communications Failure
+EC-862e8276cc,Maintenance Safety Report,Technical Safety,Communication Systems,Passenger Address
+EC-269c49c5ac,Maintenance Safety Report,Technical Safety,Communication Systems,Radio Communications Controller
+EC-0c6a2389d6,Maintenance Safety Report,Technical Safety,Communication Systems,Radio Interference
+EC-f205988abf,Maintenance Safety Report,Technical Safety,Communication Systems,Radio PTT Switch
+EC-4d84103766,Maintenance Safety Report,Technical Safety,Communication Systems,SATCOM
+EC-9df185c527,Maintenance Safety Report,Technical Safety,Communication Systems,Selective Calling System (SELCAL)
+EC-751b970f1f,Maintenance Safety Report,Technical Safety,Communication Systems,VHF System
+EC-f5d8028c4d,Maintenance Safety Report,Technical Safety,Defective Component,Auxiliary Power Unit (APU)
+EC-adf3f578a2,Maintenance Safety Report,Technical Safety,Defective Component,Defective Component - Other
+EC-6ee64bedf4,Maintenance Safety Report,Technical Safety,Defective Component,Electronic Flight Bag (EFB) Mounting/Charging Device
+EC-789ccc257b,Maintenance Safety Report,Technical Safety,Defective Component,Flight Data Acquisition Unit
+EC-f8de72cc60,Maintenance Safety Report,Technical Safety,Defective Component,Flight Data Recorder
+EC-16626fa51f,Maintenance Safety Report,Technical Safety,Defective Component,Propulsion
+EC-57c839053a,Maintenance Safety Report,Technical Safety,Defective Component,Structural
+EC-b1c765f47b,Maintenance Safety Report,Technical Safety,Defective Component,Systems
+EC-e3e80effdc,Maintenance Safety Report,Technical Safety,Doors,Door - Crew Access
+EC-c9c480724a,Maintenance Safety Report,Technical Safety,Doors,Door - Flight Deck
+EC-3634314b14,Maintenance Safety Report,Technical Safety,Doors,Door - Hold
+EC-fe4b713b66,Maintenance Safety Report,Technical Safety,Doors,Door - Seals
+EC-1594062185,Maintenance Safety Report,Technical Safety,Doors,Door Handle - Exterior/Interior
+EC-5f517c2e5d,Maintenance Safety Report,Technical Safety,Doors,Door/Hatch - Emergency Exit
+EC-cabdf8f5e1,Maintenance Safety Report,Technical Safety,Doors,Door/Hatch - False Warning
+EC-bda99b564e,Maintenance Safety Report,Technical Safety,Doors,Doors - Other
+EC-8ca761844f,Maintenance Safety Report,Technical Safety,Doors,Hatches/Ports
+EC-105ff6c53b,Maintenance Safety Report,Technical Safety,Doors,Main Cargo Door
+EC-df229df212,Maintenance Safety Report,Technical Safety,Electrics,Battery
+EC-0812a507cb,Maintenance Safety Report,Technical Safety,Electrics,Circuit Breaker Tripped
+EC-fc900ccf0b,Maintenance Safety Report,Technical Safety,Electrics,CSD/IDG
+EC-0fb3d21104,Maintenance Safety Report,Technical Safety,Electrics,Electrical Relay
+EC-130b740579,Maintenance Safety Report,Technical Safety,Electrics,Electrics Other
+EC-1bddf19a23,Maintenance Safety Report,Technical Safety,Electrics,Emergency/Standby Electrics
+EC-61af4123ff,Maintenance Safety Report,Technical Safety,Electrics,Multiple Electrical Failures
+EC-e743e34c3b,Maintenance Safety Report,Technical Safety,Electrics,Multiple Generator Failure
+EC-e6c90058ea,Maintenance Safety Report,Technical Safety,Electrics,Single Generator Failure
+EC-8d63e0ead0,Maintenance Safety Report,Technical Safety,Electrics,Total Electrical Failure
+EC-4f49c720d0,Maintenance Safety Report,Technical Safety,Electrics,Wiring Damage
+EC-7a600fbb26,Maintenance Safety Report,Technical Safety,Engine,EEC/FADEC
+EC-a406146d09,Maintenance Safety Report,Technical Safety,Engine,EGT Gauge Failure
+EC-7144cf700f,Maintenance Safety Report,Technical Safety,Engine,Engine - Asymmetric Power
+EC-b6bd15b0f2,Maintenance Safety Report,Technical Safety,Engine,Engine - Cowl/Panels Insecure/Detach
+EC-f21a08fbc2,Maintenance Safety Report,Technical Safety,Engine,Engine - Damage
+EC-02b63d8d2b,Maintenance Safety Report,Technical Safety,Engine,Engine - Failed to Shutdown
+EC-2e9b5ce3e1,Maintenance Safety Report,Technical Safety,Engine,Engine - Failure
+EC-df343bd85f,Maintenance Safety Report,Technical Safety,Engine,Engine - Fluctuating Power
+EC-0200de86e1,Maintenance Safety Report,Technical Safety,Engine,Engine - Fuel Leak
+EC-a7113ea23c,Maintenance Safety Report,Technical Safety,Engine,Engine - High Oil Consumption
+EC-7f5ecce553,Maintenance Safety Report,Technical Safety,Engine,Engine - Hot Start
+EC-0eb1531a0c,Maintenance Safety Report,Technical Safety,Engine,Engine - Indication
+EC-2db93d51df,Maintenance Safety Report,Technical Safety,Engine,Engine - Intake Doors/Ramps
+EC-b0bd54e699,Maintenance Safety Report,Technical Safety,Engine,Engine - Limit Exceedance
+EC-efbe11fdaa,Maintenance Safety Report,Technical Safety,Engine,Engine - Low Thrust/Power
+EC-a85b78e500,Maintenance Safety Report,Technical Safety,Engine,Engine - Oil Contamination
+EC-1c8d372d3d,Maintenance Safety Report,Technical Safety,Engine,Engine - Oil Leak
+EC-32fbd34aa6,Maintenance Safety Report,Technical Safety,Engine,Engine - Oil Overfill
+EC-3060aa3106,Maintenance Safety Report,Technical Safety,Engine,Engine - Oil Pressure
+EC-788510e7ae,Maintenance Safety Report,Technical Safety,Engine,Engine - Oil Quantity
+EC-ddc7dc56ac,Maintenance Safety Report,Technical Safety,Engine,Engine - Oil Temperature
+EC-c791ac75e6,Maintenance Safety Report,Technical Safety,Engine,Engine - Other
+EC-ee758b7bf5,Maintenance Safety Report,Technical Safety,Engine,Engine - Placard Incorrect
+EC-a5e0f9e8ef,Maintenance Safety Report,Technical Safety,Engine,Engine - Start/Ignition
+EC-2a3cab0d79,Maintenance Safety Report,Technical Safety,Engine,Engine - Surge/Stall
+EC-41638d87c2,Maintenance Safety Report,Technical Safety,Engine,Engine - Thrust Reverser Unlock/Unstow
+EC-7bdf3b89c7,Maintenance Safety Report,Technical Safety,Engine,Engine - Uncommanded Power Change
+EC-a9df436fc0,Maintenance Safety Report,Technical Safety,Engine,Engine - Uncontained Failure
+EC-578f4287eb,Maintenance Safety Report,Technical Safety,Engine,Engine - Vibration
+EC-0b0f15804c,Maintenance Safety Report,Technical Safety,Engine,EPR/Power Shortfall
+EC-6775cfcda0,Maintenance Safety Report,Technical Safety,Engine,Throttle Stagger
+EC-2b05c79b4f,Maintenance Safety Report,Technical Safety,Engine,Thrust Lever/Throttle Jam/Stiff
+EC-39411d8415,Maintenance Safety Report,Technical Safety,Fire Protection/Detection,APU - Fire Detection System
+EC-81f272bfa5,Maintenance Safety Report,Technical Safety,Fire Protection/Detection,APU - Fire False Warning
+EC-8b559c5d97,Maintenance Safety Report,Technical Safety,Fire Protection/Detection,APU - Fire Protection System
+EC-145fa23ef6,Maintenance Safety Report,Technical Safety,Fire Protection/Detection,Fire Detection System - Avionics Bay
+EC-19f15ecbfd,Maintenance Safety Report,Technical Safety,Fire Protection/Detection,Fire Detection System - Engine
+EC-844c4c6d15,Maintenance Safety Report,Technical Safety,Fire Protection/Detection,Fire Detection System - Hold
+EC-79f72d8d8c,Maintenance Safety Report,Technical Safety,Fire Protection/Detection,Fire Detection System - Toilet
+EC-f2a475aed3,Maintenance Safety Report,Technical Safety,Fire Protection/Detection,Fire Detection System - Wheel Well
+EC-5d90d14957,Maintenance Safety Report,Technical Safety,Fire Protection/Detection,Fire False Warning - Avionics Bay
+EC-c80708ec69,Maintenance Safety Report,Technical Safety,Fire Protection/Detection,Fire False Warning - Engine
+EC-167ede256b,Maintenance Safety Report,Technical Safety,Fire Protection/Detection,Fire False Warning - Hold
+EC-48294f7eb1,Maintenance Safety Report,Technical Safety,Fire Protection/Detection,Fire False Warning - Toilet
+EC-5abe71a6fe,Maintenance Safety Report,Technical Safety,Fire Protection/Detection,Fire False Warning - Wheel Well
+EC-358d101d54,Maintenance Safety Report,Technical Safety,Fire Protection/Detection,Fire Protection System - Engine
+EC-f7c0184143,Maintenance Safety Report,Technical Safety,Fire Protection/Detection,Fire Protection System - Hold
+EC-cca46c2094,Maintenance Safety Report,Technical Safety,Fire Protection/Detection,Fire Protection System - Toilet
+EC-875899851e,Maintenance Safety Report,Technical Safety,Fire Protection/Detection,Fire Protection/Detection - Other
+EC-89b9a98467,Maintenance Safety Report,Technical Safety,Fire Protection/Detection,Overhead False Warning - Engine
+EC-92535995e2,Maintenance Safety Report,Technical Safety,Flight Controls,Aileron/Aileron Trim
+EC-c63ed7c8ac,Maintenance Safety Report,Technical Safety,Flight Controls,Asymmetric/Split Flaps
+EC-0ed48bb500,Maintenance Safety Report,Technical Safety,Flight Controls,Control Column
+EC-79ec3df0a4,Maintenance Safety Report,Technical Safety,Flight Controls,Elevator/Elevator Trim
+EC-5a38793bfe,Maintenance Safety Report,Technical Safety,Flight Controls,Flap - Leading Edge
+EC-7b8cb2629e,Maintenance Safety Report,Technical Safety,Flight Controls,Flap - Trailing Edge
+EC-82703422d6,Maintenance Safety Report,Technical Safety,Flight Controls,Flight Control Computer
+EC-02ac71bf24,Maintenance Safety Report,Technical Safety,Flight Controls,Flight Controls - Other
+EC-fdfc7f6921,Maintenance Safety Report,Technical Safety,Flight Controls,Indicator Gauge
+EC-70a30d8541,Maintenance Safety Report,Technical Safety,Flight Controls,Rudder Pedal
+EC-5c51176cdb,Maintenance Safety Report,Technical Safety,Flight Controls,Rudder/Rudder Trim
+EC-8e76014d8b,Maintenance Safety Report,Technical Safety,Flight Controls,Spoiler/Speed Brake
+EC-75f78d9423,Maintenance Safety Report,Technical Safety,Flight Controls,Stabilizer Trim
+EC-d4cedf5360,Maintenance Safety Report,Technical Safety,Flight Controls,Stick Shaker
+EC-931ad62c9b,Maintenance Safety Report,Technical Safety,Flight Controls,Yaw Damper
+EC-41308077a0,Maintenance Safety Report,Technical Safety,Fuel,Fuel - Other
+EC-a1c0a027dc,Maintenance Safety Report,Technical Safety,Fuel,Fuel Contamination
+EC-58baac83aa,Maintenance Safety Report,Technical Safety,Fuel,Fuel Crossfeed Valve
+EC-52933644ae,Maintenance Safety Report,Technical Safety,Fuel,Fuel Filter
+EC-5570ee7fa4,Maintenance Safety Report,Technical Safety,Fuel,Fuel Imbalance/Distribution
+EC-5020b2f76c,Maintenance Safety Report,Technical Safety,Fuel,Fuel Leak
+EC-967158ab69,Maintenance Safety Report,Technical Safety,Fuel,Fuel Pressure
+EC-a07de1e3e0,Maintenance Safety Report,Technical Safety,Fuel,Fuel Pump
+EC-4b29572aa8,Maintenance Safety Report,Technical Safety,Fuel,Fuel Quantity Indication
+EC-4ec3f9b3a6,Maintenance Safety Report,Technical Safety,Fuel,Fuel Temperature
+EC-68967c6971,Maintenance Safety Report,Technical Safety,Fuel,Fuel Valve
+EC-8741ff65d8,Maintenance Safety Report,Technical Safety,Hydraulics,Hydraulic - Total System Loss
+EC-8ffe65170e,Maintenance Safety Report,Technical Safety,Hydraulics,Hydraulic Electric Pump
+EC-cc9b0d8bdd,Maintenance Safety Report,Technical Safety,Hydraulics,Hydraulic Fluid Temperature
+EC-dc1f9b23ee,Maintenance Safety Report,Technical Safety,Hydraulics,Hydraulic Leak
+EC-d3e3a90583,Maintenance Safety Report,Technical Safety,Hydraulics,Hydraulic Low Pressure
+EC-d0d0070d0e,Maintenance Safety Report,Technical Safety,Hydraulics,Hydraulic Low Reservoir Pressure
+EC-21f2ea7fe9,Maintenance Safety Report,Technical Safety,Hydraulics,Hydraulic Main Pump
+EC-e61b6cc085,Maintenance Safety Report,Technical Safety,Hydraulics,Hydraulic Noise
+EC-689a584088,Maintenance Safety Report,Technical Safety,Hydraulics,Hydraulic Quantity
+EC-62b78220e9,Maintenance Safety Report,Technical Safety,Hydraulics,Hydraulic Standby Pump
+EC-49b25033af,Maintenance Safety Report,Technical Safety,Hydraulics,Hydraulics - Other
+EC-608d26f3f3,Maintenance Safety Report,Technical Safety,Ice/Rain Protection,Angle of Attack (AOA) Probe Heat
+EC-e120dc3d09,Maintenance Safety Report,Technical Safety,Ice/Rain Protection,Engine Anti-Icing
+EC-4fc91d0f4e,Maintenance Safety Report,Technical Safety,Ice/Rain Protection,Engine De-Icing
+EC-7c8d886833,Maintenance Safety Report,Technical Safety,Ice/Rain Protection,Ice/Rain Protection - Other
+EC-15ae478eb9,Maintenance Safety Report,Technical Safety,Ice/Rain Protection,Pitot Heat Failure
+EC-31afeecb0d,Maintenance Safety Report,Technical Safety,Ice/Rain Protection,Rain Repellent
+EC-cfffc8dcaa,Maintenance Safety Report,Technical Safety,Ice/Rain Protection,Total Air Temperature (TAT) Probe Heat
+EC-0d9390d062,Maintenance Safety Report,Technical Safety,Ice/Rain Protection,Windscreen Heating
+EC-82ccc77d70,Maintenance Safety Report,Technical Safety,Ice/Rain Protection,Windscreen Wipers
+EC-6b3d851e4b,Maintenance Safety Report,Technical Safety,Instruments,ADI/PFD
+EC-8183963d7f,Maintenance Safety Report,Technical Safety,Instruments,Airspeed Indicator
+EC-f627c2fd40,Maintenance Safety Report,Technical Safety,Instruments,Altimeter
+EC-33780e6918,Maintenance Safety Report,Technical Safety,Instruments,CDU Failure
+EC-3ffb8b0ad6,Maintenance Safety Report,Technical Safety,Instruments,Central Warning System
+EC-6de295233e,Maintenance Safety Report,Technical Safety,Instruments,Clock
+EC-9332f0b4af,Maintenance Safety Report,Technical Safety,Instruments,EICAS/ECAM
+EC-b58b83801d,Maintenance Safety Report,Technical Safety,Instruments,Electronic Flight Instrument System
+EC-d10d7457d6,Maintenance Safety Report,Technical Safety,Instruments,Fuel Gauge Failure
+EC-a7fcee3041,Maintenance Safety Report,Technical Safety,Instruments,Horizontal Situation Indicator (HSI)
+EC-ab91d39a6b,Maintenance Safety Report,Technical Safety,Instruments,Instrument Panel
+EC-4d11722756,Maintenance Safety Report,Technical Safety,Instruments,Instruments - Other
+EC-803e71d5ed,Maintenance Safety Report,Technical Safety,Instruments,Mach Meter
+EC-1d821fe515,Maintenance Safety Report,Technical Safety,Instruments,Multiple Instrument Failures
+EC-33e812126d,Maintenance Safety Report,Technical Safety,Instruments,Pitot Probe
+EC-203e92ff42,Maintenance Safety Report,Technical Safety,Instruments,Standby Instruments
+EC-0446bc7f31,Maintenance Safety Report,Technical Safety,Instruments,Static Vents
+EC-d127837f34,Maintenance Safety Report,Technical Safety,Instruments,Vertical Speed Indicator (VSI)
+EC-d9b1d5c952,Maintenance Safety Report,Technical Safety,Landing Gear,Anti-Skid
+EC-b6f9968086,Maintenance Safety Report,Technical Safety,Landing Gear,Autobrake
+EC-cc89086a1d,Maintenance Safety Report,Technical Safety,Landing Gear,Brake Overheat
+EC-d6beb484d6,Maintenance Safety Report,Technical Safety,Landing Gear,Brakes
+EC-3f0689c641,Maintenance Safety Report,Technical Safety,Landing Gear,Gear - False Indication
+EC-421162af54,Maintenance Safety Report,Technical Safety,Landing Gear,Gear - Vibration/Shimmy
+EC-8eaa9c1ebb,Maintenance Safety Report,Technical Safety,Landing Gear,Gear Collapse
+EC-74c9776e6b,Maintenance Safety Report,Technical Safety,Landing Gear,Gear Doors Insecure
+EC-68e2d5a26b,Maintenance Safety Report,Technical Safety,Landing Gear,Gear Failed to Extend
+EC-d9cc33aeb8,Maintenance Safety Report,Technical Safety,Landing Gear,Gear Failed to Lock Down/Up
+EC-d3693d947b,Maintenance Safety Report,Technical Safety,Landing Gear,Gear Failed to Retract
+EC-85a6c0e926,Maintenance Safety Report,Technical Safety,Landing Gear,Gear Slow to Retract/Extend
+EC-c8d696471b,Maintenance Safety Report,Technical Safety,Landing Gear,Indication Lights
+EC-c4ceb6d86c,Maintenance Safety Report,Technical Safety,Landing Gear,Landing Gear - Other
+EC-6636a580e5,Maintenance Safety Report,Technical Safety,Landing Gear,Landing Gear Doors
+EC-b35d0560fd,Maintenance Safety Report,Technical Safety,Landing Gear,Landing Gear Lever
+EC-7fe089d8a3,Maintenance Safety Report,Technical Safety,Landing Gear,Nose Wheel Steering
+EC-a2ef136a4a,Maintenance Safety Report,Technical Safety,Landing Gear,Parking Brake
+EC-9af14e106a,Maintenance Safety Report,Technical Safety,Landing Gear,Tire Deflated
+EC-775626c855,Maintenance Safety Report,Technical Safety,Landing Gear,Tires/Wheels
+EC-e9727bb2a0,Maintenance Safety Report,Technical Safety,Landing Gear,Viewing Port
+EC-e939c48b53,Maintenance Safety Report,Technical Safety,Landing Gear,Warning Horn
+EC-0fcc3e586e,Maintenance Safety Report,Technical Safety,Lighting,Anti-Collision Light
+EC-6eb685a095,Maintenance Safety Report,Technical Safety,Lighting,Emergency Lights
+EC-09ffc90b9c,Maintenance Safety Report,Technical Safety,Lighting,Flight Deck/Instrument Lighting
+EC-f8360c0888,Maintenance Safety Report,Technical Safety,Lighting,Landing/Taxi Lights
+EC-8df3db8ee5,Maintenance Safety Report,Technical Safety,Lighting,Lighting - Other
+EC-d6a6515bae,Maintenance Safety Report,Technical Safety,Lighting,Lower Hold/Servicing Compartment Lights
+EC-e9d4593d06,Maintenance Safety Report,Technical Safety,Lighting,Main Cargo Deck Lighting
+EC-34221ef89f,Maintenance Safety Report,Technical Safety,Lighting,Navigation/Position Lights
+EC-3e33350999,Maintenance Safety Report,Technical Safety,Logistics,Expired Parts Available for Use
+EC-8b7057444a,Maintenance Safety Report,Technical Safety,Logistics,Incorrect Labelling of Spare Parts
+EC-00f0c66a0a,Maintenance Safety Report,Technical Safety,Logistics,Incorrect Storage of Spare Parts
+EC-57fe2b3736,Maintenance Safety Report,Technical Safety,Logistics,Logistics - Other
+EC-ab3e70a883,Maintenance Safety Report,Technical Safety,Logistics,Repair Management
+EC-3a93baa071,Maintenance Safety Report,Technical Safety,Logistics,Shipping/Transportation/Packaging
+EC-7e9dd0a8b8,Maintenance Safety Report,Technical Safety,Logistics,Stores and Inventory Management
+EC-ad26cdfc07,Maintenance Safety Report,Technical Safety,Logistics,Stores Equipment
+EC-087939e26e,Maintenance Safety Report,Technical Safety,Logistics,Unserviceable Spare Part
+EC-80e693d4fd,Maintenance Safety Report,Technical Safety,Maintenance Event,Acceptance and Storage of Tools/Components
+EC-566f2bdf66,Maintenance Safety Report,Technical Safety,Maintenance Event,Airplane/Equipment Damage Event
+EC-5ff8709765,Maintenance Safety Report,Technical Safety,Maintenance Event,Component Workshop Events
+EC-dc8a851849,Maintenance Safety Report,Technical Safety,Maintenance Event,Fault Isolation/Troubleshooting Event
+EC-2cd442ddbf,Maintenance Safety Report,Technical Safety,Maintenance Event,Foreign Object Damage/Debris Control Event
+EC-bfd7a264bb,Maintenance Safety Report,Technical Safety,Maintenance Event,Inspection/Test/Servicing Event
+EC-ee3cfec620,Maintenance Safety Report,Technical Safety,Maintenance Event,Installation Event
+EC-f0c7fa3256,Maintenance Safety Report,Technical Safety,Maintenance Event,Planning and Control Event
+EC-4a0b64d275,Maintenance Safety Report,Technical Safety,Maintenance Event,Removal Event
+EC-6c245fca91,Maintenance Safety Report,Technical Safety,Maintenance Event,Repair Event
+EC-6b6e2d4556,Maintenance Safety Report,Technical Safety,Maintenance Event,Use of Tools and Equipment Event
+EC-cdd9583f08,Maintenance Safety Report,Technical Safety,Navigation Systems,Air Data Computing (ADC) System
+EC-39e0be10c1,Maintenance Safety Report,Technical Safety,Navigation Systems,CDU/MCDU
+EC-60707fc15d,Maintenance Safety Report,Technical Safety,Navigation Systems,Distance Measuring Equipment (DME)
+EC-826cd020bf,Maintenance Safety Report,Technical Safety,Navigation Systems,EGPWS/GPWS Failure
+EC-1bb0ee5e35,Maintenance Safety Report,Technical Safety,Navigation Systems,FMS/FMC
+EC-b9c3004872,Maintenance Safety Report,Technical Safety,Navigation Systems,Global Positioning System (GPS)
+EC-d959dac9c3,Maintenance Safety Report,Technical Safety,Navigation Systems,ILS/MLS
+EC-2b7a0d8e70,Maintenance Safety Report,Technical Safety,Navigation Systems,INS/IRS
+EC-b8588dda28,Maintenance Safety Report,Technical Safety,Navigation Systems,Map Shift
+EC-4a5fac2f76,Maintenance Safety Report,Technical Safety,Navigation Systems,Navigation Systems - Other
+EC-c9f0b046ab,Maintenance Safety Report,Technical Safety,Navigation Systems,Radio Altimeter
+EC-839096320a,Maintenance Safety Report,Technical Safety,Navigation Systems,TCAS Failure
+EC-862db5cae6,Maintenance Safety Report,Technical Safety,Navigation Systems,Transponder
+EC-0388280b22,Maintenance Safety Report,Technical Safety,Navigation Systems,Very High Frequency Omnirange Station (VOR)
+EC-8fbe4724f6,Maintenance Safety Report,Technical Safety,Navigation Systems,Weather Radar
+EC-feec518539,Maintenance Safety Report,Technical Safety,Oxygen Equipment,Crew Mask
+EC-4534bf508d,Maintenance Safety Report,Technical Safety,Oxygen Equipment,Crew Oxygen
+EC-14ce3bc82e,Maintenance Safety Report,Technical Safety,Oxygen Equipment,Jumpseat Mask
+EC-3a723399e1,Maintenance Safety Report,Technical Safety,Oxygen Equipment,Jumpseat Oxygen
+EC-e5390bae35,Maintenance Safety Report,Technical Safety,Oxygen Equipment,Oxygen - Leak
+EC-7caa0bda73,Maintenance Safety Report,Technical Safety,Oxygen Equipment,Oxygen - Low Quantity
+EC-93ffd60c00,Maintenance Safety Report,Technical Safety,Oxygen Equipment,Oxygen Equipment - Other
+EC-67d68c6828,Maintenance Safety Report,Technical Safety,Oxygen Equipment,Portable Oxygen
+EC-4d97520281,Maintenance Safety Report,Technical Safety,Pneumatics,Bleed Valve
+EC-359ded83d2,Maintenance Safety Report,Technical Safety,Pneumatics,Duct - Contaminated
+EC-c361eb6a7c,Maintenance Safety Report,Technical Safety,Pneumatics,Duct - Failure
+EC-ffded2f0f0,Maintenance Safety Report,Technical Safety,Pneumatics,Duct - Leak
+EC-5b83b2c7c2,Maintenance Safety Report,Technical Safety,Pneumatics,Duct - Overheat
+EC-3c3f285a01,Maintenance Safety Report,Technical Safety,Pneumatics,Pneumatics - Other
+EC-f540162a70,Maintenance Safety Report,Technical Safety,Pneumatics,Strut Overheat
+EC-23d3fdf01a,Maintenance Safety Report,Technical Safety,Pneumatics,Valve Failure
+EC-ff94facf05,Maintenance Safety Report,Technical Safety,Pneumatics,Wing/Body Overheat
+EC-20164a1b81,Maintenance Safety Report,Technical Safety,Safety/Emergency Equipment,Crash/Fire Axe
+EC-85e6204868,Maintenance Safety Report,Technical Safety,Safety/Emergency Equipment,Emergency Locator Transmitter (ELT)
+EC-47217cae7e,Maintenance Safety Report,Technical Safety,Safety/Emergency Equipment,Escape Rope
+EC-40caadfd7b,Maintenance Safety Report,Technical Safety,Safety/Emergency Equipment,Escape Slide/Raft
+EC-feeb42b9bd,Maintenance Safety Report,Technical Safety,Safety/Emergency Equipment,Flashlight/Torch
+EC-0045bad5c3,Maintenance Safety Report,Technical Safety,Safety/Emergency Equipment,Lifejackets
+EC-90e3fd4656,Maintenance Safety Report,Technical Safety,Safety/Emergency Equipment,Medical Kit/First Aid Kit
+EC-82c0a5ae78,Maintenance Safety Report,Technical Safety,Safety/Emergency Equipment,Portable Fire Extinguishers
+EC-6838abc8d0,Maintenance Safety Report,Technical Safety,Safety/Emergency Equipment,Protective Breathing Equipment (PBE) / Smoke Hood
+EC-632bf18b8c,Maintenance Safety Report,Technical Safety,Safety/Emergency Equipment,Safety Equipment - Other
+EC-497ba644c0,Maintenance Safety Report,Technical Safety,Safety/Emergency Equipment,Safety Equipment Incorrectly Stowed
+EC-50998f2a50,Maintenance Safety Report,Technical Safety,Safety/Emergency Equipment,Safety Equipment Missing
+EC-d39a4ad4b7,Maintenance Safety Report,Technical Safety,Safety/Emergency Equipment,Safety Equipment of Incorrect Type
+EC-aa47f84996,Maintenance Safety Report,Technical Safety,Safety/Emergency Equipment,Seats and Seatbelts
+EC-14aab40a79,Maintenance Safety Report,Technical Safety,Sensor Failure,Angle of Attack (AOA) Sensor Failure
+EC-bb491334ed,Maintenance Safety Report,Technical Safety,Sensor Failure,Sensor Failure -Other
+EC-597ef1f5f5,Maintenance Safety Report,Technical Safety,Structures,Cowl/Panels Insecure/Detached
+EC-ad8f46621c,Maintenance Safety Report,Technical Safety,Structures,Crew Rest Facility
+EC-7d61a66006,Maintenance Safety Report,Technical Safety,Structures,Door and Door Area
+EC-ddcd7f794e,Maintenance Safety Report,Technical Safety,Structures,Elevator
+EC-771846e622,Maintenance Safety Report,Technical Safety,Structures,Fuselage
+EC-da349858c9,Maintenance Safety Report,Technical Safety,Structures,Hold
+EC-5a61c5084e,Maintenance Safety Report,Technical Safety,Structures,Horizontal Stabilizer
+EC-4e7dcec45b,Maintenance Safety Report,Technical Safety,Structures,Interior and Exterior Finishes
+EC-19f8dd6d8c,Maintenance Safety Report,Technical Safety,Structures,Landing Gear
+EC-8b7fae2aac,Maintenance Safety Report,Technical Safety,Structures,Main Cargo Deck Floor
+EC-587110d007,Maintenance Safety Report,Technical Safety,Structures,Nacelle/Pylon
+EC-5dcafbb563,Maintenance Safety Report,Technical Safety,Structures,Radome
+EC-ca31661668,Maintenance Safety Report,Technical Safety,Structures,Rudder
+EC-7cbd4611c5,Maintenance Safety Report,Technical Safety,Structures,Stabilizer
+EC-8197a2f1d5,Maintenance Safety Report,Technical Safety,Structures,Structures - Other
+EC-40ddda8528,Maintenance Safety Report,Technical Safety,Structures,Tail Scrape Damage
+EC-919fb304d1,Maintenance Safety Report,Technical Safety,Structures,Vertical Stabilizer
+EC-221954c59c,Maintenance Safety Report,Technical Safety,Structures,Wings
+EC-1d6fddac65,Maintenance Safety Report,Technical Safety,Water/Waste,Blue Ice Shed from Aircraft
+EC-d5f527d057,Maintenance Safety Report,Technical Safety,Water/Waste,Evidence of Blue Ice
+EC-e85c8d81b9,Maintenance Safety Report,Technical Safety,Water/Waste,Potable Water Contaminated
+EC-d61ab75c63,Maintenance Safety Report,Technical Safety,Water/Waste,Potable Water Leak
+EC-62abddea3f,Maintenance Safety Report,Technical Safety,Water/Waste,Toilet Fluid Leak
+EC-7211c16319,Maintenance Safety Report,Technical Safety,Water/Waste,Toilets Full/Inoperative
+EC-ada36d40bc,Maintenance Safety Report,Technical Safety,Water/Waste,Water/Waste - Other
+EC-5e086b8d2f,Maintenance Safety Report,Technical Safety,Windows,Flight Deck Window Crack/Craze/Delam
+EC-8a1abb4927,Maintenance Safety Report,Technical Safety,Windows,Window - Dirty/Obscured
+EC-d0e6434481,Maintenance Safety Report,Technical Safety,Windows,Window - Leak
+EC-fdd7e672e3,Maintenance Safety Report,Technical Safety,Windows,Window - Other
+EC-869bdbd66c,Maintenance Safety Report,Technical Safety,Windows,Window - Overheat
+EC-b73efd46df,Maintenance Safety Report,Technical Safety,Windows,Window - Seals
+EC-5508a5b670,OCC Safety Report,Flight Safety,Documentation/Data,Flight Plan
+EC-eb4189d5ff,OCC Safety Report,Flight Safety,Documentation/Data,MEL/CDL
+EC-eae7736d6c,OCC Safety Report,Flight Safety,Documentation/Data,Meteorological Data
+EC-031ebcfd52,OCC Safety Report,Flight Safety,Documentation/Data,NOTAM
+EC-6f18bb47c7,OCC Safety Report,OCC Safety,Crew Control,Communication Issues - Cabin Crew
+EC-89dafaa9cd,OCC Safety Report,OCC Safety,Crew Control,Communication Issues - Flight Crew
+EC-f56b0941a1,OCC Safety Report,OCC Safety,Crew Control,Communication Issues - Organizational
+EC-308f4f3a2e,OCC Safety Report,OCC Safety,Crew Control,Crew Control - Other
+EC-396d203ae5,OCC Safety Report,OCC Safety,Crew Control,Hardware Issues
+EC-b8b6fdd65b,OCC Safety Report,OCC Safety,Crew Control,IT Issues
+EC-66fd438d73,OCC Safety Report,OCC Safety,Fatigue Report,OCC Fatigue
+EC-1b38fbc196,OCC Safety Report,OCC Safety,Flight Dispatch and Ops Control,Communication Issues - Flight Crew
+EC-cd39314111,OCC Safety Report,OCC Safety,Flight Dispatch and Ops Control,Communication Issues - Organizational
+EC-ed98057429,OCC Safety Report,OCC Safety,Flight Dispatch and Ops Control,Data Maintenance
+EC-6076532ab0,OCC Safety Report,OCC Safety,Flight Dispatch and Ops Control,DSP - Other
+EC-41f0e95cbe,OCC Safety Report,OCC Safety,Flight Dispatch and Ops Control,Hardware Issues
+EC-9fd8a5682d,OCC Safety Report,OCC Safety,Flight Dispatch and Ops Control,IT Issues
+EC-f9b5123eba,OCC Safety Report,OCC Safety,Flight Dispatch and Ops Control,Workload Issues
+EC-c47f066cae,OCC Safety Report,OCC Safety,Operations Coordination,Communication Issues - Flight Crew
+EC-d1d9fbc707,OCC Safety Report,OCC Safety,Operations Coordination,Communication Issues - Organizational
+EC-50566b1245,OCC Safety Report,OCC Safety,Operations Coordination,Flight Tracking Issues
+EC-b627a79beb,OCC Safety Report,OCC Safety,Operations Coordination,Hardware Issues
+EC-022485e749,OCC Safety Report,OCC Safety,Operations Coordination,IT Issues
+EC-9f456ec326,OCC Safety Report,OCC Safety,Operations Coordination,Operations Coordination - Other
+EC-77cca7f7f0,OCC Safety Report,OCC Safety,Training,Training
+EC-3de6c4abd5,OCC Safety Report,Other,Human Factors/Confidential Report,Human Factors
+EC-5c4a11246b,OCC Safety Report,Other,Miscellaneous,Miscellaneous
+EC-797eb252c0,Security Report,Bomb Threat,Bomb Threat,Bomb Threat - Electronic or Hand Written
+EC-9707181408,Security Report,Bomb Threat,Bomb Threat,Bomb Threat - on Board
+EC-948c37f628,Security Report,Bomb Threat,Bomb Threat,Bomb Threat - on Ground
+EC-801b71e492,Security Report,Bomb Threat,Bomb Threat,Via Telephone
+EC-41e6380d76,Security Report,Flight Security,Access to Aircraft/Airport,Air Bridge Door Open
+EC-561902ddab,Security Report,Flight Security,Access to Aircraft/Airport,Aircraft Security Check
+EC-9e41cde804,Security Report,Flight Security,Access to Aircraft/Airport,Airport Security
+EC-1bafdd9be0,Security Report,Flight Security,Access to Aircraft/Airport,Stowaway
+EC-89a4f7b066,Security Report,Flight Security,Procedures,Passenger Boarded - with Prohibited Items
+EC-0bf649a41b,Security Report,Flight Security,Procedures,Poor Security Procedures
+EC-c2e653e22d,Security Report,Flight Security,Procedures,Prohibited Article - Weapons
+EC-f496767ac7,Security Report,Flight Security,Procedures,Security Procedural Error
+EC-6f26ecd9e0,Security Report,Flight Security,Suspicious Objects,Suspicious Object in the Cabin
+EC-14a7dff25c,Security Report,Flight Security,Suspicious Objects,Suspicious Object in the Flight Deck
+EC-d3ab31f799,Security Report,Flight Security,Unruly/Disruptive Behavior,Intoxication - Confirmed
+EC-7130e6d1fc,Security Report,Flight Security,Unruly/Disruptive Behavior,Intoxication - Suspected
+EC-7618338d31,Security Report,Flight Security,Unruly/Disruptive Behavior,Life Threatening Behavior
+EC-e10708c2e9,Security Report,Flight Security,Unruly/Disruptive Behavior,Non-Compliance - Bassinet/Cradle/Cot
+EC-2b16093058,Security Report,Flight Security,Unruly/Disruptive Behavior,Non-Compliance - Cabin Baggage
+EC-7b7ef86446,Security Report,Flight Security,Unruly/Disruptive Behavior,Non-Compliance - Consuming Own Alcohol
+EC-35ac00409d,Security Report,Flight Security,Unruly/Disruptive Behavior,Non-Compliance - Electronic Devices (PED) Policy
+EC-6dbbb24f50,Security Report,Flight Security,Unruly/Disruptive Behavior,Non-Compliance - Fasten Seatbelts
+EC-88df3abc74,Security Report,Flight Security,Unruly/Disruptive Behavior,Non-Compliance - Flight Deck Intrusion
+EC-a1ac5da9cf,Security Report,Flight Security,Unruly/Disruptive Behavior,Non-Compliance - Infant/Child Restraint
+EC-c211953fb5,Security Report,Flight Security,Unruly/Disruptive Behavior,Non-Compliance - Seat Recline
+EC-b7ef9e243b,Security Report,Flight Security,Unruly/Disruptive Behavior,Non-Compliance - Smoking E-Cigarette/Vaporizer
+EC-f6e9c87d7f,Security Report,Flight Security,Unruly/Disruptive Behavior,Non-Compliance - Smoking in Cabin
+EC-1237b0c3ad,Security Report,Flight Security,Unruly/Disruptive Behavior,Non-Compliance - Smoking in Toilet/Lavatory
+EC-5b8fa271c3,Security Report,Flight Security,Unruly/Disruptive Behavior,Physically Abusive - Assault of Crew Member
+EC-e5c6e2056a,Security Report,Flight Security,Unruly/Disruptive Behavior,Physically Abusive - Assault of Passenger
+EC-88dfeb4004,Security Report,Flight Security,Unruly/Disruptive Behavior,Physically Abusive - Attempt to Open Door/Exit
+EC-9580214310,Security Report,Flight Security,Unruly/Disruptive Behavior,Physically Abusive - Physical Aggression
+EC-e728dae6c4,Security Report,Flight Security,Unruly/Disruptive Behavior,Physically Abusive - Property Damage
+EC-357e129d7f,Security Report,Flight Security,Unruly/Disruptive Behavior,Physically Abusive - Sexual Harassment
+EC-f3bd9233e2,Security Report,Flight Security,Unruly/Disruptive Behavior,Verbally Abusive - Dissatisfaction
+EC-9051eba916,Security Report,Flight Security,Unruly/Disruptive Behavior,Verbally Abusive - Inappropriate Verbal Behavior
+EC-946995c390,Security Report,Ground Security,Access to Aircraft/Airport,Air Bridge Door Open
+EC-e4235426f1,Security Report,Ground Security,Access to Aircraft/Airport,Aircraft Security Check
+EC-af60ecaf5c,Security Report,Ground Security,Access to Aircraft/Airport,Airport Security
+EC-5e8eae3c17,Security Report,Ground Security,Access to Aircraft/Airport,Stowaway
+EC-8d86bc6ef2,Security Report,Ground Security,Access to Aircraft/Airport,Unattended Aircraft
+EC-ea55d73e1a,Security Report,Ground Security,Access to Aircraft/Airport,Unauthorized Access
+EC-8c14e0a04a,Security Report,Ground Security,Procedures,Passenger Boarded - with Prohibited Items
+EC-76a8321205,Security Report,Ground Security,Procedures,Passenger Boarded Incorrect Aircraft
+EC-bd6d7685d3,Security Report,Ground Security,Procedures,Passenger Tried to Board with Prohibited Items
+EC-dc2cff56fe,Security Report,Ground Security,Procedures,Poor Security Procedures
+EC-19c88797eb,Security Report,Ground Security,Procedures,Questions at Check-in
+EC-c1a2015e6d,Security Report,Ground Security,Procedures,Secure Area
+EC-d6b25d4bfb,Security Report,Ground Security,Procedures,Security Identification
+EC-9783156801,Security Report,Ground Security,Screening,Cargo Screening
+EC-b8b70b1a32,Security Report,Ground Security,Screening,Hold Baggage Screening
+EC-045f57b063,Security Report,Ground Security,Screening,Unreconciled Baggage on Aircraft
+EC-3c6e108381,Security Report,Ground Security,Suspicious Objects,Suspicious Object in the Terminal (Airside)
+EC-9d88377681,Security Report,Ground Security,Suspicious Objects,Suspicious Object in the Terminal (Landside)

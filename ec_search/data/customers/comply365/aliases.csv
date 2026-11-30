@@ -1,0 +1,559 @@
+level,label,lang,term
+0,General Safety Concern,EN,safety concern
+0,General Safety Concern,EN,hazard report
+0,General Safety Concern,EN,safety observation
+0,General Safety Concern,EN,voluntary safety report
+0,General Safety Concern,DE,Sicherheitsbedenken
+0,General Safety Concern,DE,Gefahrenmeldung
+0,General Safety Concern,DE,Sicherheitsbeobachtung
+0,General Safety Concern,DE,freiwillige Meldung
+0,Health & Safety Report,EN,workplace safety
+0,Health & Safety Report,EN,occupational safety
+0,Health & Safety Report,EN,work accident
+0,Health & Safety Report,DE,Arbeitssicherheit
+0,Health & Safety Report,DE,Arbeitsunfall
+0,Health & Safety Report,DE,Unfallmeldung
+0,OCC Safety Report,EN,operations control report
+0,OCC Safety Report,EN,OCC report
+0,OCC Safety Report,EN,ops control occurrence
+0,OCC Safety Report,EN,dispatch occurrence
+0,OCC Safety Report,EN,crew control report
+0,OCC Safety Report,DE,OCC Meldung
+0,OCC Safety Report,DE,Betriebsleitstelle
+0,OCC Safety Report,DE,Flugbetriebszentrale
+0,OCC Safety Report,DE,Dispatch Meldung
+0,OCC Safety Report,DE,Einsatzsteuerung
+1,Cargo Safety,EN,cargo handling safety
+1,Cargo Safety,EN,freight safety
+1,Cargo Safety,EN,cargo occurrence
+1,Cargo Safety,EN,air freight
+1,Cargo Safety,EN,cargo warehouse
+1,Cargo Safety,DE,Frachtsicherheit
+1,Cargo Safety,DE,Frachtabfertigung
+1,Cargo Safety,DE,Luftfracht
+1,Cargo Safety,DE,Frachtvorfall
+1,Cargo Safety,DE,Frachtlager
+1,OCC Safety,EN,operations control
+1,OCC Safety,EN,ops control
+1,OCC Safety,EN,flight operations centre
+1,OCC Safety,EN,dispatch
+1,OCC Safety,DE,Betriebssteuerung
+1,OCC Safety,DE,Flugbetriebssteuerung
+1,OCC Safety,DE,Leitstelle
+1,OCC Safety,DE,Dispatch
+1,Boilers/Pressure Vessels,EN,boiler
+1,Boilers/Pressure Vessels,EN,pressure vessel
+1,Boilers/Pressure Vessels,EN,compressed air tank
+1,Boilers/Pressure Vessels,EN,gas cylinder
+1,Boilers/Pressure Vessels,EN,autoclave
+1,Boilers/Pressure Vessels,DE,Kessel
+1,Boilers/Pressure Vessels,DE,Druckbehälter
+1,Boilers/Pressure Vessels,DE,Druckluftbehälter
+1,Boilers/Pressure Vessels,DE,Gasflasche
+1,Boilers/Pressure Vessels,DE,Dampfkessel
+1,Building,EN,building defect
+1,Building,EN,premises
+1,Building,EN,facility damage
+1,Building,EN,hangar building
+1,Building,EN,office building
+1,Building,DE,Gebäude
+1,Building,DE,Gebäudeschaden
+1,Building,DE,Räumlichkeiten
+1,Building,DE,Hangargebäude
+1,Building,DE,Bürogebäude
+1,Electrical Safety,EN,electric shock
+1,Electrical Safety,EN,electrocution
+1,Electrical Safety,EN,live wire
+1,Electrical Safety,EN,exposed wiring
+1,Electrical Safety,EN,faulty socket
+1,Electrical Safety,EN,electrical hazard
+1,Electrical Safety,DE,Stromschlag
+1,Electrical Safety,DE,elektrischer Schlag
+1,Electrical Safety,DE,freiliegende Kabel
+1,Electrical Safety,DE,defekte Steckdose
+1,Electrical Safety,DE,Elektrogefahr
+1,Elevating Devices,EN,forklift
+1,Elevating Devices,EN,scissor lift
+1,Elevating Devices,EN,hoist
+1,Elevating Devices,EN,aerial work platform
+1,Elevating Devices,EN,cherry picker
+1,Elevating Devices,EN,building elevator
+1,Elevating Devices,DE,Aufzug
+1,Elevating Devices,DE,Hebebühne
+1,Elevating Devices,DE,Gabelstapler
+1,Elevating Devices,DE,Scherenhebebühne
+1,Elevating Devices,DE,Hebezeug
+1,Elevating Devices,DE,Arbeitsbühne
+1,Hazardous Substances,EN,chemical exposure
+1,Hazardous Substances,EN,toxic fumes
+1,Hazardous Substances,EN,COSHH
+1,Hazardous Substances,EN,solvent
+1,Hazardous Substances,EN,chemical spill
+1,Hazardous Substances,EN,asbestos
+1,Hazardous Substances,DE,Gefahrstoff
+1,Hazardous Substances,DE,Chemikalien
+1,Hazardous Substances,DE,Chemikalienexposition
+1,Hazardous Substances,DE,giftige Dämpfe
+1,Hazardous Substances,DE,Lösungsmittel
+1,Hazardous Substances,DE,Asbest
+1,Levels of Sound,EN,noise exposure
+1,Levels of Sound,EN,excessive noise
+1,Levels of Sound,EN,hearing protection
+1,Levels of Sound,EN,loud noise
+1,Levels of Sound,EN,decibel
+1,Levels of Sound,DE,Lärm
+1,Levels of Sound,DE,Lärmbelastung
+1,Levels of Sound,DE,Gehörschutz
+1,Levels of Sound,DE,Lautstärke
+1,Levels of Sound,DE,Dezibel
+1,Materials Handling,EN,manual handling
+1,Materials Handling,EN,lifting injury
+1,Materials Handling,EN,heavy lifting
+1,Materials Handling,EN,back strain
+1,Materials Handling,EN,carrying loads
+1,Materials Handling,DE,manuelle Handhabung
+1,Materials Handling,DE,schweres Heben
+1,Materials Handling,DE,Rückenverletzung
+1,Materials Handling,DE,Lastenhandhabung
+1,Materials Handling,DE,Tragen von Lasten
+1,Protection Equipment & Other Preventative Measures,EN,PPE
+1,Protection Equipment & Other Preventative Measures,EN,personal protective equipment
+1,Protection Equipment & Other Preventative Measures,EN,safety shoes
+1,Protection Equipment & Other Preventative Measures,EN,high-vis vest
+1,Protection Equipment & Other Preventative Measures,EN,protective gloves
+1,Protection Equipment & Other Preventative Measures,EN,ear defenders
+1,Protection Equipment & Other Preventative Measures,DE,PSA
+1,Protection Equipment & Other Preventative Measures,DE,persönliche Schutzausrüstung
+1,Protection Equipment & Other Preventative Measures,DE,Sicherheitsschuhe
+1,Protection Equipment & Other Preventative Measures,DE,Warnweste
+1,Protection Equipment & Other Preventative Measures,DE,Schutzhandschuhe
+1,Sanitation,EN,hygiene
+1,Sanitation,EN,washroom
+1,Sanitation,EN,toilet facilities
+1,Sanitation,EN,cleanliness
+1,Sanitation,EN,sanitary facilities
+1,Sanitation,DE,Hygiene
+1,Sanitation,DE,Sanitäranlagen
+1,Sanitation,DE,Waschraum
+1,Sanitation,DE,Sauberkeit
+1,Sanitation,DE,Toilettenanlage
+1,"Temporary Structure (Portable Ladders, Scaffolds etc)",EN,ladder
+1,"Temporary Structure (Portable Ladders, Scaffolds etc)",EN,scaffold
+1,"Temporary Structure (Portable Ladders, Scaffolds etc)",EN,scaffolding
+1,"Temporary Structure (Portable Ladders, Scaffolds etc)",EN,fall from height
+1,"Temporary Structure (Portable Ladders, Scaffolds etc)",EN,step ladder
+1,"Temporary Structure (Portable Ladders, Scaffolds etc)",EN,work at height
+1,"Temporary Structure (Portable Ladders, Scaffolds etc)",DE,Leiter
+1,"Temporary Structure (Portable Ladders, Scaffolds etc)",DE,Gerüst
+1,"Temporary Structure (Portable Ladders, Scaffolds etc)",DE,Baugerüst
+1,"Temporary Structure (Portable Ladders, Scaffolds etc)",DE,Absturz
+1,"Temporary Structure (Portable Ladders, Scaffolds etc)",DE,Stehleiter
+1,"Temporary Structure (Portable Ladders, Scaffolds etc)",DE,Arbeiten in der Höhe
+1,Tools & Machinery,EN,machinery
+1,Tools & Machinery,EN,power tool
+1,Tools & Machinery,EN,machine guard
+1,Tools & Machinery,EN,rotating parts
+1,Tools & Machinery,EN,workshop machine
+1,Tools & Machinery,EN,hand tool injury
+1,Tools & Machinery,DE,Maschinen
+1,Tools & Machinery,DE,Elektrowerkzeug
+1,Tools & Machinery,DE,Maschinenschutz
+1,Tools & Machinery,DE,Werkstattmaschine
+1,Tools & Machinery,DE,Handwerkzeug
+1,Violence in the Workplace,EN,workplace violence
+1,Violence in the Workplace,EN,assault on staff
+1,Violence in the Workplace,EN,threat against employee
+1,Violence in the Workplace,EN,harassment
+1,Violence in the Workplace,EN,aggression towards staff
+1,Violence in the Workplace,DE,Gewalt am Arbeitsplatz
+1,Violence in the Workplace,DE,Übergriff auf Mitarbeiter
+1,Violence in the Workplace,DE,Bedrohung Mitarbeiter
+1,Violence in the Workplace,DE,Belästigung
+1,Violence in the Workplace,DE,Aggression
+1,Bomb Threat,EN,bomb hoax
+1,Bomb Threat,EN,IED
+1,Bomb Threat,EN,explosive device
+1,Bomb Threat,DE,Sprengsatz
+1,Bomb Threat,DE,Bombenalarm
+1,Bomb Threat,DE,Sprengstoff
+1,Flight Security,EN,aviation security
+1,Flight Security,EN,AVSEC
+1,Flight Security,EN,inflight security
+1,Flight Security,EN,aircraft security
+1,Flight Security,EN,unlawful interference
+1,Flight Security,DE,Luftsicherheit
+1,Flight Security,DE,AVSEC
+1,Flight Security,DE,Sicherheit an Bord
+1,Flight Security,DE,unrechtmäßiger Eingriff
+1,Flight Security,DE,Flugzeugsicherung
+1,Ground Security,EN,airport security
+1,Ground Security,EN,ramp security
+1,Ground Security,EN,airside security
+1,Ground Security,EN,terminal security
+1,Ground Security,EN,security breach
+1,Ground Security,DE,Flughafensicherheit
+1,Ground Security,DE,Vorfeldsicherheit
+1,Ground Security,DE,Sicherheitsbereich
+1,Ground Security,DE,Terminalsicherheit
+1,Ground Security,DE,Sicherheitsverstoß
+2,Environmental - Other External,EN,external threat
+2,Environmental - Other External,EN,external hazard
+2,Environmental - Other External,EN,external influence
+2,Environmental - Other External,DE,äußere Einflüsse
+2,Environmental - Other External,DE,externe Gefahr
+2,Environmental - Other External,DE,Fremdeinwirkung
+2,Environmental - Weather,EN,adverse weather
+2,Environmental - Weather,EN,severe weather
+2,Environmental - Weather,EN,meteorological conditions
+2,Environmental - Weather,EN,WX
+2,Environmental - Weather,DE,Wetter
+2,Environmental - Weather,DE,Unwetter
+2,Environmental - Weather,DE,Wetterbedingungen
+2,Environmental - Weather,DE,Schlechtwetter
+2,Environmental - Wildlife/Bird Strike,EN,wildlife hazard
+2,Environmental - Wildlife/Bird Strike,EN,animal strike
+2,Environmental - Wildlife/Bird Strike,EN,wildlife
+2,Environmental - Wildlife/Bird Strike,DE,Wildtier
+2,Environmental - Wildlife/Bird Strike,DE,Tierschlag
+2,Environmental - Wildlife/Bird Strike,DE,Wildtiergefahr
+2,Access to Aircraft,EN,boarding stairs
+2,Access to Aircraft,EN,airstairs
+2,Access to Aircraft,EN,passenger steps
+2,Access to Aircraft,EN,aircraft access
+2,Access to Aircraft,EN,jet bridge
+2,Access to Aircraft,DE,Fluggasttreppe
+2,Access to Aircraft,DE,Treppe
+2,Access to Aircraft,DE,Zugang zum Flugzeug
+2,Access to Aircraft,DE,Fluggastbrücke
+2,Aircraft Ground Damage,EN,ground damage
+2,Aircraft Ground Damage,EN,ramp damage
+2,Aircraft Ground Damage,EN,GSE collision
+2,Aircraft Ground Damage,EN,ground collision
+2,Aircraft Ground Damage,DE,Bodenschaden
+2,Aircraft Ground Damage,DE,Vorfeldschaden
+2,Aircraft Ground Damage,DE,Kollision am Boden
+2,Aircraft Ground Damage,DE,Rampenschaden
+2,Aircraft Handling,EN,ground handling
+2,Aircraft Handling,EN,ramp handling
+2,Aircraft Handling,EN,turnaround
+2,Aircraft Handling,EN,below wing
+2,Aircraft Handling,DE,Bodenabfertigung
+2,Aircraft Handling,DE,Vorfeldabfertigung
+2,Aircraft Handling,DE,Flugzeugabfertigung
+2,Aircraft Handling,DE,Turnaround
+2,Aircraft Loading/Unloading,EN,loading
+2,Aircraft Loading/Unloading,EN,unloading
+2,Aircraft Loading/Unloading,EN,offloading
+2,Aircraft Loading/Unloading,EN,baggage loading
+2,Aircraft Loading/Unloading,EN,hold loading
+2,Aircraft Loading/Unloading,EN,load error
+2,Aircraft Loading/Unloading,DE,Beladung
+2,Aircraft Loading/Unloading,DE,Entladung
+2,Aircraft Loading/Unloading,DE,Gepäckverladung
+2,Aircraft Loading/Unloading,DE,Frachtraumbeladung
+2,Aircraft Loading/Unloading,DE,Ladefehler
+2,Aircraft Servicing,EN,catering
+2,Aircraft Servicing,EN,aircraft cleaning
+2,Aircraft Servicing,EN,water servicing
+2,Aircraft Servicing,EN,lavatory servicing
+2,Aircraft Servicing,EN,refuelling
+2,Aircraft Servicing,DE,Catering
+2,Aircraft Servicing,DE,Flugzeugreinigung
+2,Aircraft Servicing,DE,Wasserservice
+2,Aircraft Servicing,DE,Toilettenservice
+2,Aircraft Servicing,DE,Betankung
+2,Human Factors/Confidential Report,EN,confidential report
+2,Human Factors/Confidential Report,EN,just culture
+2,Human Factors/Confidential Report,EN,anonymous report
+2,Human Factors/Confidential Report,DE,vertrauliche Meldung
+2,Human Factors/Confidential Report,DE,anonyme Meldung
+2,Human Factors/Confidential Report,DE,Just Culture
+2,Human Factors/Confidential Report,DE,menschlicher Faktor
+2,Air Conditioning & Pressurization,EN,ATA 21
+2,Air Conditioning & Pressurization,EN,cabin altitude
+2,Air Conditioning & Pressurization,EN,pack failure
+2,Air Conditioning & Pressurization,DE,Kabinendruck
+2,Air Conditioning & Pressurization,DE,Druckverlust
+2,Air Conditioning & Pressurization,DE,Pack Ausfall
+2,Autoflight,EN,ATA 22
+2,Autoflight,EN,autothrust
+2,Autoflight,EN,autopilot fault
+2,Autoflight,DE,Autopilot Störung
+2,Autoflight,DE,Flugregelung
+2,Autoflight,DE,Autoschub
+2,Communication Systems,EN,ATA 23
+2,Communication Systems,EN,radio failure
+2,Communication Systems,EN,interphone
+2,Communication Systems,DE,Funkausfall
+2,Communication Systems,DE,Kommunikationssystem
+2,Communication Systems,DE,Bordsprechanlage
+2,Defective Component,EN,defective part
+2,Defective Component,EN,faulty component
+2,Defective Component,EN,unserviceable part
+2,Defective Component,EN,component failure
+2,Defective Component,DE,defektes Bauteil
+2,Defective Component,DE,fehlerhaftes Teil
+2,Defective Component,DE,Bauteilausfall
+2,Defective Component,DE,unbrauchbares Teil
+2,Electrics,EN,ATA 24
+2,Electrics,EN,electrical fault
+2,Electrics,EN,power loss
+2,Electrics,DE,Elektrik
+2,Electrics,DE,Elektrikfehler
+2,Electrics,DE,Stromausfall
+2,Fire Protection/Detection,EN,ATA 26
+2,Fire Protection/Detection,EN,fire warning
+2,Fire Protection/Detection,EN,fire loop
+2,Fire Protection/Detection,DE,Feuerwarnung
+2,Fire Protection/Detection,DE,Brandmelder
+2,Fire Protection/Detection,DE,Feuermeldeschleife
+2,Hydraulics,EN,ATA 29
+2,Hydraulics,EN,hydraulic leak
+2,Hydraulics,EN,hydraulic loss
+2,Hydraulics,DE,Hydraulik
+2,Hydraulics,DE,Hydraulikverlust
+2,Hydraulics,DE,Hydraulikleck
+2,Ice/Rain Protection,EN,ATA 30
+2,Ice/Rain Protection,EN,window heat
+2,Ice/Rain Protection,EN,wiper
+2,Ice/Rain Protection,DE,Enteisung
+2,Ice/Rain Protection,DE,Scheibenheizung
+2,Ice/Rain Protection,DE,Scheibenwischer
+2,Instruments,EN,ATA 31
+2,Instruments,EN,display failure
+2,Instruments,EN,indication fault
+2,Instruments,DE,Instrumente
+2,Instruments,DE,Anzeigefehler
+2,Instruments,DE,Displayausfall
+2,Oxygen Equipment,EN,ATA 35
+2,Oxygen Equipment,EN,oxygen bottle
+2,Oxygen Equipment,EN,PBE
+2,Oxygen Equipment,DE,Sauerstoffmaske
+2,Oxygen Equipment,DE,Sauerstoffflasche
+2,Oxygen Equipment,DE,Atemschutzhaube
+2,Pneumatics,EN,ATA 36
+2,Pneumatics,EN,bleed leak
+2,Pneumatics,EN,bleed fault
+2,Pneumatics,DE,Zapfluftleck
+2,Pneumatics,DE,Pneumatik
+2,Pneumatics,DE,Zapfluftfehler
+2,Safety/Emergency Equipment,EN,fire extinguisher
+2,Safety/Emergency Equipment,EN,life vest
+2,Safety/Emergency Equipment,EN,ELT
+2,Safety/Emergency Equipment,EN,emergency equipment fault
+2,Safety/Emergency Equipment,DE,Notausrüstung
+2,Safety/Emergency Equipment,DE,Feuerlöscher
+2,Safety/Emergency Equipment,DE,Schwimmweste
+2,Safety/Emergency Equipment,DE,Notsender
+2,Sensor Failure,EN,pitot failure
+2,Sensor Failure,EN,AOA sensor
+2,Sensor Failure,EN,probe heat
+2,Sensor Failure,DE,Pitotrohr
+2,Sensor Failure,DE,Anstellwinkelsensor
+2,Sensor Failure,DE,Sondenheizung
+2,Structures,EN,ATA 51-57
+2,Structures,EN,crack
+2,Structures,EN,corrosion
+2,Structures,EN,dent
+2,Structures,DE,Struktur
+2,Structures,DE,Riss
+2,Structures,DE,Korrosion
+2,Structures,DE,Delle
+2,Water/Waste,EN,ATA 38
+2,Water/Waste,EN,toilet blocked
+2,Water/Waste,EN,water leak
+2,Water/Waste,DE,Toilette verstopft
+2,Water/Waste,DE,Wasserleck
+2,Water/Waste,DE,Abwasser
+2,Windows,EN,ATA 56
+2,Windows,EN,cracked windscreen
+2,Windows,EN,window crack
+2,Windows,DE,Fensterriss
+2,Windows,DE,Windschutzscheibe gerissen
+2,Windows,DE,Scheibe gesprungen
+2,CAMO - Contracts,EN,maintenance contract
+2,CAMO - Contracts,EN,supplier contract
+2,CAMO - Contracts,EN,service level agreement
+2,CAMO - Contracts,EN,contracted maintenance
+2,CAMO - Contracts,DE,Wartungsvertrag
+2,CAMO - Contracts,DE,Lieferantenvertrag
+2,CAMO - Contracts,DE,Dienstleistungsvertrag
+2,CAMO - Contracts,DE,Fremdinstandhaltung
+2,CAMO - Incorrect Data,EN,incorrect maintenance data
+2,CAMO - Incorrect Data,EN,wrong records
+2,CAMO - Incorrect Data,EN,data entry error
+2,CAMO - Incorrect Data,EN,airworthiness records
+2,CAMO - Incorrect Data,EN,mod status
+2,CAMO - Incorrect Data,DE,falsche Wartungsdaten
+2,CAMO - Incorrect Data,DE,fehlerhafte Aufzeichnungen
+2,CAMO - Incorrect Data,DE,Dateneingabefehler
+2,CAMO - Incorrect Data,DE,Lufttüchtigkeitsaufzeichnungen
+2,CAMO - Maintenance Documentation,EN,maintenance documentation
+2,CAMO - Maintenance Documentation,EN,task card error
+2,CAMO - Maintenance Documentation,EN,AMM error
+2,CAMO - Maintenance Documentation,EN,technical documentation
+2,CAMO - Maintenance Documentation,EN,manual error
+2,CAMO - Maintenance Documentation,DE,Wartungsdokumentation
+2,CAMO - Maintenance Documentation,DE,Arbeitskarte fehlerhaft
+2,CAMO - Maintenance Documentation,DE,Handbuchfehler
+2,CAMO - Maintenance Documentation,DE,technische Dokumentation
+2,CAMO - Procedures,EN,CAME
+2,CAMO - Procedures,EN,CAMO procedure
+2,CAMO - Procedures,EN,engineering procedure
+2,CAMO - Procedures,EN,procedure deviation
+2,CAMO - Procedures,DE,CAMO Verfahren
+2,CAMO - Procedures,DE,Verfahrensabweichung
+2,CAMO - Procedures,DE,Engineering Verfahren
+2,Cargo Trucking,EN,road feeder service
+2,Cargo Trucking,EN,RFS
+2,Cargo Trucking,EN,truck transport
+2,Cargo Trucking,EN,cargo truck
+2,Cargo Trucking,DE,Luftfrachtersatzverkehr
+2,Cargo Trucking,DE,LKW Transport
+2,Cargo Trucking,DE,Straßentransport Fracht
+2,Cargo Trucking,DE,Trucking
+2,Accident,EN,workplace accident
+2,Accident,EN,serious injury
+2,Accident,EN,fatality
+2,Accident,DE,Arbeitsunfall
+2,Accident,DE,schwere Verletzung
+2,Accident,DE,Todesfall
+2,Hazard,EN,unsafe condition
+2,Hazard,EN,potential risk
+2,Hazard,EN,hazard identification
+2,Hazard,DE,Gefährdung
+2,Hazard,DE,Gefahrenquelle
+2,Hazard,DE,unsicherer Zustand
+2,Incident,EN,minor injury
+2,Incident,EN,first aid case
+2,Incident,EN,workplace incident
+2,Incident,DE,leichte Verletzung
+2,Incident,DE,Erste Hilfe
+2,Incident,DE,Arbeitsplatzvorfall
+2,Non-Safety,EN,improvement suggestion
+2,Non-Safety,EN,suggestion
+2,Non-Safety,EN,non-safety improvement
+2,Non-Safety,DE,Verbesserungsvorschlag
+2,Non-Safety,DE,Anregung
+2,Logistics,EN,spare parts
+2,Logistics,EN,stores
+2,Logistics,EN,inventory
+2,Logistics,EN,parts shipping
+2,Logistics,DE,Ersatzteile
+2,Logistics,DE,Lager
+2,Logistics,DE,Lagerbestand
+2,Logistics,DE,Teileversand
+2,Maintenance Event,EN,maintenance error
+2,Maintenance Event,EN,MEDA
+2,Maintenance Event,EN,maintenance occurrence
+2,Maintenance Event,EN,installation error
+2,Maintenance Event,DE,Wartungsfehler
+2,Maintenance Event,DE,Instandhaltungsereignis
+2,Maintenance Event,DE,Einbaufehler
+2,Crew Control,EN,crew scheduling
+2,Crew Control,EN,crew planning
+2,Crew Control,EN,rostering
+2,Crew Control,EN,crewing
+2,Crew Control,DE,Crew Einsatzplanung
+2,Crew Control,DE,Dienstplan
+2,Crew Control,DE,Besatzungsplanung
+2,Crew Control,DE,Crewing
+2,Flight Dispatch and Ops Control,EN,flight dispatch
+2,Flight Dispatch and Ops Control,EN,flight planning
+2,Flight Dispatch and Ops Control,EN,dispatcher
+2,Flight Dispatch and Ops Control,EN,ops control
+2,Flight Dispatch and Ops Control,DE,Flugdispatch
+2,Flight Dispatch and Ops Control,DE,Flugplanung
+2,Flight Dispatch and Ops Control,DE,Flugdienstberatung
+2,Flight Dispatch and Ops Control,DE,Dispatcher
+2,Operations Coordination,EN,ops coordination
+2,Operations Coordination,EN,flight following
+2,Operations Coordination,EN,movement control
+2,Operations Coordination,EN,flight tracking
+2,Operations Coordination,DE,Betriebskoordination
+2,Operations Coordination,DE,Flugverfolgung
+2,Operations Coordination,DE,Flugüberwachung
+2,Bomb Threat,EN,bomb hoax
+2,Bomb Threat,EN,IED
+2,Bomb Threat,EN,explosive device
+2,Bomb Threat,DE,Sprengsatz
+2,Bomb Threat,DE,Bombenalarm
+2,Bomb Threat,DE,Sprengstoff
+2,Access to Aircraft/Airport,EN,unauthorized access
+2,Access to Aircraft/Airport,EN,airside access
+2,Access to Aircraft/Airport,EN,security breach
+2,Access to Aircraft/Airport,EN,perimeter breach
+2,Access to Aircraft/Airport,DE,unbefugter Zutritt
+2,Access to Aircraft/Airport,DE,Sicherheitsverletzung
+2,Access to Aircraft/Airport,DE,Zugang Sicherheitsbereich
+2,Procedures,EN,security procedure
+2,Procedures,EN,security lapse
+2,Procedures,EN,prohibited items
+2,Procedures,DE,Sicherheitsverfahren
+2,Procedures,DE,Sicherheitsfehler
+2,Procedures,DE,verbotene Gegenstände
+2,Suspicious Objects,EN,suspicious item
+2,Suspicious Objects,EN,unattended bag
+2,Suspicious Objects,EN,suspicious package
+2,Suspicious Objects,EN,unattended baggage
+2,Suspicious Objects,DE,verdächtiger Gegenstand
+2,Suspicious Objects,DE,herrenloses Gepäck
+2,Suspicious Objects,DE,verdächtiges Paket
+2,Screening,EN,security screening
+2,Screening,EN,x-ray screening
+2,Screening,EN,baggage screening
+2,Screening,EN,security check
+2,Screening,DE,Sicherheitskontrolle
+2,Screening,DE,Röntgenkontrolle
+2,Screening,DE,Gepäckkontrolle
+3,Take-off Clearance Canceled,EN,takeoff clearance canceled
+3,Take-off Clearance Canceled,EN,take-off clearance revoked
+3,Take-off Clearance Canceled,EN,ATC cancelled takeoff
+3,Take-off Clearance Canceled,EN,stop takeoff instruction
+3,Take-off Clearance Canceled,EN,clearance cancelled on runway
+3,Take-off Clearance Canceled,DE,Startfreigabe widerrufen
+3,Take-off Clearance Canceled,DE,Startfreigabe annulliert
+3,Take-off Clearance Canceled,DE,Startfreigabe aufgehoben
+3,Take-off Clearance Canceled,DE,Start abgebrochen ATC
+3,Ground Proximity,EN,ground proximity warning
+3,Ground Proximity,EN,GPWS warning
+3,Ground Proximity,EN,EGPWS alert
+3,Ground Proximity,EN,terrain warning
+3,Ground Proximity,EN,pull up warning
+3,Ground Proximity,EN,TAWS alert
+3,Ground Proximity,EN,sink rate warning
+3,Ground Proximity,EN,too low terrain
+3,Ground Proximity,EN,CFIT risk
+3,Ground Proximity,EN,terrain closure
+3,Ground Proximity,DE,Bodenannäherungswarnung
+3,Ground Proximity,DE,GPWS Warnung
+3,Ground Proximity,DE,Geländewarnung
+3,Ground Proximity,DE,Pull Up Warnung
+3,Ground Proximity,DE,Sinkrate Warnung
+3,Ground Proximity,DE,Bodennähe
+3,Return to Stand - Other,EN,return to gate
+3,Return to Stand - Other,EN,back to stand
+3,Return to Stand - Other,EN,taxi back
+3,Return to Stand - Other,EN,return to parking position
+3,Return to Stand - Other,EN,return to blocks
+3,Return to Stand - Other,DE,Rückkehr zur Parkposition
+3,Return to Stand - Other,DE,Rückkehr zum Gate
+3,Return to Stand - Other,DE,zurück zur Position
+3,Return to Stand - Other,DE,Rückrollen
+3,Uncommanded Autopilot (A/P) Disconnect,EN,autopilot dropped out
+3,Uncommanded Autopilot (A/P) Disconnect,EN,AP trip off
+3,Uncommanded Autopilot (A/P) Disconnect,EN,autopilot kicked off
+3,Uncommanded Autopilot (A/P) Disconnect,EN,unexpected autopilot disengagement
+3,Uncommanded Autopilot (A/P) Disconnect,EN,uncommanded AP disengage
+3,Uncommanded Autopilot (A/P) Disconnect,EN,A/P disconnect
+3,Uncommanded Autopilot (A/P) Disconnect,DE,Autopilot ungewollt abgeschaltet
+3,Uncommanded Autopilot (A/P) Disconnect,DE,Autopilot Abschaltung
+3,Uncommanded Autopilot (A/P) Disconnect,DE,AP Trennung
+3,Uncommanded Autopilot (A/P) Disconnect,DE,Autopilot ausgefallen
+3,Fire Fighting - Other,EN,other fire fighting
+3,Fire Fighting - Other,EN,firefighting procedure
+3,Fire Fighting - Other,EN,extinguisher discharged
+3,Fire Fighting - Other,EN,onboard fire response
+3,Fire Fighting - Other,DE,Brandbekämpfung sonstiges
+3,Fire Fighting - Other,DE,Feuerlöscher eingesetzt
+3,Fire Fighting - Other,DE,Löscheinsatz an Bord

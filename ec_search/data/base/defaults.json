@@ -1,0 +1,30 @@
+{
+ "level_names": [
+  "Kind of Report",
+  "Area of Occurrence",
+  "Type of Occurrence",
+  "Event Classification"
+ ],
+ "languages": [
+  "EN",
+  "DE",
+  "ES"
+ ],
+ "invalid_values": {
+  "0": [
+   "Actual Topics / Feedback",
+   "Custom Forms",
+   "Dispatch FRA / MUC",
+   "Fallback",
+   "Homebase",
+   "Miscellaneous",
+   "Why - Exclude from ECs",
+   "more"
+  ],
+  "1": [
+   "Cosmic"
+  ]
+ },
+ "max_words": 3,
+ "max_freq": 20
+}

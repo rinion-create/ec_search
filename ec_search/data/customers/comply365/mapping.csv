@@ -1,0 +1,32 @@
+level,label,concept_id
+0,General Safety Concern,l0.common-safety-report
+0,Health & Safety Report,l0.health-and-safety-report
+1,Hazardous Substances,l3.hazardous-toxic-substances
+1,Bomb Threat,l3.bomb-threat-unlawful-interference
+2,Environmental - Weather,l3.weather
+2,Environmental - Wildlife/Bird Strike,l3.bird-strike
+2,Aircraft Ground Damage,l1.aircraft-damage
+2,Aircraft Servicing,l2.servicing
+2,Human Factors/Confidential Report,l3.human-factors
+2,Air Conditioning & Pressurization,l1.ata-21-air-conditioning-pressurisation-system
+2,Autoflight,l3.autoflight-system
+2,Communication Systems,l1.ata-23-communications
+2,Defective Component,l2.component
+2,Electrics,l1.ata-24-electrical-power
+2,Fire Protection/Detection,l1.ata-26-fire-protection
+2,Hydraulics,l1.ata-29-hydraulic-power
+2,Ice/Rain Protection,l1.ata-30-ice-rain-protection
+2,Instruments,l1.ata-31-instruments
+2,Oxygen Equipment,l1.ata-35-oxygen
+2,Pneumatics,l1.ata-36-pneumatics
+2,Safety/Emergency Equipment,l1.cabin-safety-emergency-equipment
+2,Sensor Failure,l1.ata-22-sensor-failure
+2,Structures,l1.ata-51-ata-57-structure
+2,Water/Waste,l1.ata-38-water-waste
+2,Windows,l1.ata-56-windows
+2,CAMO - Maintenance Planning,l1.maintenance-planning
+2,Bomb Threat,l3.bomb-threat-unlawful-interference
+3,Take-off Clearance Canceled,l3.take-off-clearance-cancelled
+3,Return to Stand - Other,l3.return-to-stand
+3,Uncommanded Autopilot (A/P) Disconnect,l3.uncommand-autopilot-a-p-disconnect
+3,Fire Fighting - Other,l3.fire-fighting
