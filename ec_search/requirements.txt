@@ -1,4 +1,2 @@
-streamlit
-pandas
-openpyxl
-rapidfuzz
+-e .
+streamlit>=1.50
